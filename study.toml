@@ -21,7 +21,7 @@ checker_resolutions = [24, 42]
 poisson = 0.30
 
 [models]
-cli = "C:/Users/nbbll/AppData/Local/OpenAI/Codex/bin/5449c1f0f26f1f98/codex.exe"
+cli = "codex"
 cli_version = "codex-cli 0.167.0-alpha.3.2"
 repair = "gpt-6.1-sol"
 repair_effort = "high"

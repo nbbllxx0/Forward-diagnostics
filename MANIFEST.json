@@ -1,4 +1,7 @@
 {
+  "release_tag": "v1.0.0",
+  "file_count": 131,
+  "total_bytes": 16995539,
   "files": [
     {
       "path": ".gitignore",
@@ -52,8 +55,8 @@
     },
     {
       "path": "data/live_baseline/runs/full/availability.md",
-      "bytes": 605,
-      "sha256": "668e452e04c76b6005f04ed8517f7ebd595dff528dec74dc554c3578fb00d68f"
+      "bytes": 716,
+      "sha256": "d50ec4305a4461fdf2ddb8713317c4cbe8694a4c98b73266551bfe30e69899b7"
     },
     {
       "path": "data/live_baseline/runs/full/decisions.jsonl",
@@ -397,8 +400,8 @@
     },
     {
       "path": "figures/Fig1.pdf",
-      "bytes": 99893,
-      "sha256": "efbe93cb5d3778e7cfa3d487623359c04e8f3e6ec1579cd91cf9dc0d24107137"
+      "bytes": 99494,
+      "sha256": "8f90eab2557869509db484489075caca6038c10a3e6446c191de5d92a1e18d6f"
     },
     {
       "path": "figures/Fig10.pdf",
@@ -647,14 +650,13 @@
     },
     {
       "path": "study.toml",
-      "bytes": 863,
-      "sha256": "a3f3dc6888f760f33f68d9606168a748356a8a2269b24382cbcc36aee19a3464"
+      "bytes": 796,
+      "sha256": "e5df5911dd15c4256583a2eb7d30f895fd65df596efdab5aeefe6d57e5e51640"
     },
     {
       "path": "tools/unpack_episodes.py",
       "bytes": 584,
       "sha256": "773f331809ecf91c02df9e105f6db8ff9c1a878e9fcbe5119e5570e8988b8dbe"
     }
-  ],
-  "count": 131
+  ]
 }
