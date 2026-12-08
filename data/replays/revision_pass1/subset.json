@@ -1,0 +1,25 @@
+{
+  "metrics": {
+    "verified_handoff_rate": 0.3,
+    "paired_verified_handoff_gain": 21.67,
+    "decision_failure_and_timeout_rate": 0.85
+  },
+  "per_dataset": {
+    "airfoil": {
+      "verified_handoff_rate": 0.8,
+      "paired_verified_handoff_gain": 60.0,
+      "decision_failure_and_timeout_rate": 0.55
+    },
+    "cell": {
+      "verified_handoff_rate": 0.1,
+      "paired_verified_handoff_gain": 5.0,
+      "decision_failure_and_timeout_rate": 0.95
+    },
+    "linkage": {
+      "verified_handoff_rate": 0.0,
+      "paired_verified_handoff_gain": 0.0,
+      "decision_failure_and_timeout_rate": 1.0
+    }
+  },
+  "notes": "Fast deterministic screening summary over frozen canonical logs (zero LLM calls); see results/revision.json for B3, B4, B5."
+}

@@ -1,0 +1,557 @@
+{
+  "measured_units": {
+    "airfoil": {
+      "forward_active_minutes": 2.895166689995676e-05,
+      "checker_active_minutes": 0.0003008966666432874,
+      "forward_cpu_seconds": 0.0,
+      "checker_cpu_seconds": 0.015625,
+      "mechanics_solves": 3,
+      "eligible_cost_unit": true
+    },
+    "cell": {
+      "forward_active_minutes": 0.0007449866665410809,
+      "checker_active_minutes": 0.0025994783332862425,
+      "forward_cpu_seconds": 0.046875,
+      "checker_cpu_seconds": 0.15625,
+      "mechanics_solves": 3,
+      "eligible_cost_unit": true
+    },
+    "linkage": {
+      "forward_active_minutes": 2.680000034160912e-06,
+      "checker_active_minutes": 1.340000017080456e-06,
+      "forward_cpu_seconds": 0.0,
+      "checker_cpu_seconds": 0.0,
+      "mechanics_solves": 2,
+      "eligible_cost_unit": true
+    }
+  },
+  "mechanics_events": {
+    "airfoil": {
+      "forward": {
+        "result": {
+          "circulation": -0.22688914804949656,
+          "response": [
+            0.4537782960989931
+          ],
+          "equation_residual": 5.134781488891349e-16,
+          "panels": 128,
+          "converged": true,
+          "operable": true,
+          "levels": [
+            {
+              "circulation": -0.22688914804949656,
+              "response": [
+                0.4537782960989931
+              ],
+              "equation_residual": 5.134781488891349e-16,
+              "panels": 128,
+              "converged": true,
+              "operable": true
+            }
+          ],
+          "mechanics_solves": 1
+        },
+        "event": {
+          "event_id": "e000003",
+          "stage": "pilot_mechanics",
+          "kind": "forward",
+          "active_minutes": 2.895166689995676e-05,
+          "host_cpu_seconds": 0.0,
+          "gpu_seconds": 0,
+          "fees_usd": 0,
+          "scalar_minutes": 2.895166689995676e-05,
+          "task": "airfoil",
+          "solver_cpu_seconds": 0,
+          "converged": true,
+          "mechanics_solves": 1
+        }
+      },
+      "checker": {
+        "result": {
+          "status": "solved",
+          "levels": [
+            {
+              "circulation": -0.2259768987227712,
+              "response": [
+                0.4519537974455424
+              ],
+              "equation_residual": 3.3306690738754696e-15,
+              "panels": 256,
+              "converged": true,
+              "operable": true
+            },
+            {
+              "circulation": -0.2259899115456125,
+              "response": [
+                0.451979823091225
+              ],
+              "equation_residual": 5.329070518200751e-15,
+              "panels": 384,
+              "converged": true,
+              "operable": true
+            }
+          ],
+          "mechanics_solves": 2,
+          "CL_resolution_difference": 2.602564568254806e-05,
+          "response": [
+            0.451979823091225
+          ]
+        },
+        "event": {
+          "event_id": "e000004",
+          "stage": "pilot_mechanics",
+          "kind": "checker",
+          "active_minutes": 0.0003008966666432874,
+          "host_cpu_seconds": 0.015625,
+          "gpu_seconds": 0,
+          "fees_usd": 0,
+          "scalar_minutes": 0.0003008966666432874,
+          "task": "airfoil",
+          "solver_cpu_seconds": 0,
+          "converged": true,
+          "mechanics_solves": 2
+        }
+      }
+    },
+    "cell": {
+      "forward": {
+        "result": {
+          "response": [
+            0.07955970444239045,
+            0.10908111398273396,
+            0.056956125451973254
+          ],
+          "converged": true,
+          "residual": 1.0559328523060835e-15,
+          "raster_fraction": 0.3158284023668639,
+          "mechanics_solves": 1
+        },
+        "event": {
+          "event_id": "e000005",
+          "stage": "pilot_mechanics",
+          "kind": "forward",
+          "active_minutes": 0.0007449866665410809,
+          "host_cpu_seconds": 0.046875,
+          "gpu_seconds": 0,
+          "fees_usd": 0,
+          "scalar_minutes": 0.0007449866665410809,
+          "task": "cell",
+          "solver_cpu_seconds": 0,
+          "converged": true,
+          "mechanics_solves": 1
+        }
+      },
+      "checker": {
+        "result": {
+          "status": "solved",
+          "levels": [
+            {
+              "response": [
+                0.09859759745562516,
+                0.11027248805631266,
+                0.061010596335064365
+              ],
+              "converged": true,
+              "residual": 1.3180831451277857e-15,
+              "reciprocity_error": 1.942890293094024e-16,
+              "area": 0.3319777865032119,
+              "triangles": 1492
+            },
+            {
+              "response": [
+                0.09747496215895254,
+                0.10908229479434497,
+                0.06058649579324733
+              ],
+              "converged": true,
+              "residual": 3.4743149041577677e-15,
+              "reciprocity_error": 4.163336342344337e-17,
+              "area": 0.3319777865032125,
+              "triangles": 3724
+            }
+          ],
+          "mechanics_solves": 2,
+          "response": [
+            0.09747496215895254,
+            0.10908229479434497,
+            0.06058649579324733
+          ]
+        },
+        "event": {
+          "event_id": "e000006",
+          "stage": "pilot_mechanics",
+          "kind": "checker",
+          "active_minutes": 0.0025994783332862425,
+          "host_cpu_seconds": 0.15625,
+          "gpu_seconds": 0,
+          "fees_usd": 0,
+          "scalar_minutes": 0.0025994783332862425,
+          "task": "cell",
+          "solver_cpu_seconds": 0,
+          "converged": true,
+          "mechanics_solves": 2
+        }
+      }
+    },
+    "linkage": {
+      "forward": {
+        "result": {
+          "response": [
+            0.3573483534237089,
+            0.41051868954948334,
+            0.37962109166121827,
+            0.4718032314897117,
+            0.3540654161526368,
+            0.5094794798634653,
+            0.29079675428581897,
+            0.5150539779466875,
+            0.2127267175842365,
+            0.4863169337745547,
+            0.14344625557625731,
+            0.4301602776723316,
+            0.09982177688240068,
+            0.3616921463344539,
+            0.08940444624026772,
+            0.2992288740186653,
+            0.11160179714550808,
+            0.25894403728698673,
+            0.1604377253232433,
+            0.251763839480228,
+            0.22685275625859586,
+            0.28114794416300337,
+            0.29869848389462345,
+            0.34006537998457503
+          ],
+          "converged": true,
+          "operable": true,
+          "transmission_angles": [
+            62.09081263908979,
+            94.28471167677544
+          ],
+          "mechanics_solves": 1
+        },
+        "event": {
+          "event_id": "e000007",
+          "stage": "pilot_mechanics",
+          "kind": "forward",
+          "active_minutes": 2.680000034160912e-06,
+          "host_cpu_seconds": 0.0,
+          "gpu_seconds": 0,
+          "fees_usd": 0,
+          "scalar_minutes": 2.680000034160912e-06,
+          "task": "linkage",
+          "solver_cpu_seconds": 0,
+          "converged": true,
+          "mechanics_solves": 1
+        }
+      },
+      "checker": {
+        "result": {
+          "status": "solved",
+          "response": [
+            0.35734835342370885,
+            0.41051868954948334,
+            0.3796210916612183,
+            0.4718032314897118,
+            0.3540654161526369,
+            0.5094794798634653,
+            0.290796754285819,
+            0.5150539779466875,
+            0.21272671758423645,
+            0.48631693377455487,
+            0.14344625557625737,
+            0.4301602776723318,
+            0.09982177688240071,
+            0.3616921463344538,
+            0.0894044462402678,
+            0.29922887401866544,
+            0.111601797145508,
+            0.25894403728698673,
+            0.16043772532324332,
+            0.25176383948022807,
+            0.22685275625859602,
+            0.28114794416300337,
+            0.2986984838946234,
+            0.34006537998457503
+          ],
+          "transmission_angles": [
+            62.09081263908979,
+            94.28471167677544
+          ],
+          "loop_residual": 3.3306690738754696e-16,
+          "mechanics_solves": 1
+        },
+        "event": {
+          "event_id": "e000008",
+          "stage": "pilot_mechanics",
+          "kind": "checker",
+          "active_minutes": 1.340000017080456e-06,
+          "host_cpu_seconds": 0.0,
+          "gpu_seconds": 0,
+          "fees_usd": 0,
+          "scalar_minutes": 1.340000017080456e-06,
+          "task": "linkage",
+          "solver_cpu_seconds": 0,
+          "converged": true,
+          "mechanics_solves": 1
+        }
+      }
+    }
+  },
+  "model_timing": {
+    "calls": 3,
+    "access": "available",
+    "isolation_pass": true,
+    "transport": "chatgpt-plan-responses/1",
+    "samples": {
+      "aware": {
+        "request_id": "dev-v2-timing-aware",
+        "admitted": true,
+        "decision": {
+          "action": "stop",
+          "evidence": "g0",
+          "nominate": "g0"
+        },
+        "event": {
+          "event_id": "e000021",
+          "stage": "model_timing",
+          "kind": "aware",
+          "active_minutes": 0.059648256666696396,
+          "host_cpu_seconds": 0.0,
+          "gpu_seconds": 0,
+          "fees_usd": 0,
+          "scalar_minutes": 0.059648256666696396,
+          "request_id": "dev-v2-timing-aware",
+          "model_id": "gpt-6.1-sol",
+          "effort": "high",
+          "transport": "chatgpt-plan-responses/1",
+          "model_calls": 1,
+          "client_cpu_seconds": 0.0,
+          "input_tokens": 1491,
+          "output_tokens": 102,
+          "cached_input_tokens": 0
+        }
+      },
+      "blind": {
+        "request_id": "dev-v2-timing-blind",
+        "admitted": true,
+        "decision": {
+          "action": "stop",
+          "evidence": "g0",
+          "nominate": "g0"
+        },
+        "event": {
+          "event_id": "e000022",
+          "stage": "model_timing",
+          "kind": "blind",
+          "active_minutes": 0.2081777666666312,
+          "host_cpu_seconds": 0.171875,
+          "gpu_seconds": 0,
+          "fees_usd": 0,
+          "scalar_minutes": 0.2081777666666312,
+          "request_id": "dev-v2-timing-blind",
+          "model_id": "gpt-6.1-sol",
+          "effort": "high",
+          "transport": "chatgpt-plan-responses/1",
+          "model_calls": 1,
+          "client_cpu_seconds": 0.171875,
+          "input_tokens": 1150,
+          "output_tokens": 405,
+          "cached_input_tokens": 0
+        }
+      },
+      "recipe": {
+        "request_id": "dev-v2-timing-recipe",
+        "admitted": true,
+        "decision": {
+          "degree": 2,
+          "fit_intercept": true,
+          "ridge_penalty": 1.0,
+          "standardize": true
+        },
+        "event": {
+          "event_id": "e000023",
+          "stage": "model_timing",
+          "kind": "recipe",
+          "active_minutes": 0.08588702833343026,
+          "host_cpu_seconds": 0.171875,
+          "gpu_seconds": 0,
+          "fees_usd": 0,
+          "scalar_minutes": 0.08588702833343026,
+          "request_id": "dev-v2-timing-recipe",
+          "model_id": "gpt-6-astra",
+          "effort": "low",
+          "transport": "chatgpt-plan-responses/1",
+          "model_calls": 1,
+          "client_cpu_seconds": 0.171875,
+          "input_tokens": 185,
+          "output_tokens": 66,
+          "cached_input_tokens": 0
+        }
+      }
+    },
+    "local_probe": "runs\\dev-v2\\reproduction\\host\\local_preflight.json"
+  },
+  "empty_transaction": {
+    "event_id": "e000002",
+    "stage": "pilot_mechanics",
+    "kind": "empty_transaction",
+    "active_minutes": 1.650000437318037e-07,
+    "host_cpu_seconds": 0.0,
+    "gpu_seconds": 0,
+    "fees_usd": 0,
+    "scalar_minutes": 1.650000437318037e-07
+  },
+  "stages": {
+    "airfoil_reference": {
+      "active_minutes": 0.0013589950001914985,
+      "host_cpu_seconds": 0.0625,
+      "solver_cpu_seconds": 0,
+      "cli_cpu_seconds": 0,
+      "gpu_seconds": 0,
+      "fees_usd": 0,
+      "model_calls": 0,
+      "mechanics_solves": 12,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "sessions_with_input_tokens": 0,
+      "sessions_with_output_tokens": 0
+    },
+    "cap_calibration": {
+      "active_minutes": 0.019823690000096865,
+      "host_cpu_seconds": 1.125,
+      "solver_cpu_seconds": 0,
+      "cli_cpu_seconds": 0,
+      "gpu_seconds": 0,
+      "fees_usd": 0,
+      "model_calls": 0,
+      "mechanics_solves": 48,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "sessions_with_input_tokens": 0,
+      "sessions_with_output_tokens": 0
+    },
+    "model_timing": {
+      "active_minutes": 0.35371305166675787,
+      "host_cpu_seconds": 0.34375,
+      "solver_cpu_seconds": 0,
+      "cli_cpu_seconds": 0,
+      "gpu_seconds": 0,
+      "fees_usd": 0,
+      "model_calls": 3,
+      "mechanics_solves": 0,
+      "input_tokens": 2826,
+      "output_tokens": 573,
+      "sessions_with_input_tokens": 3,
+      "sessions_with_output_tokens": 3
+    },
+    "numerical_screen": {
+      "active_minutes": 0.2472180999980387,
+      "host_cpu_seconds": 14.1875,
+      "solver_cpu_seconds": 0,
+      "cli_cpu_seconds": 0,
+      "gpu_seconds": 0,
+      "fees_usd": 0,
+      "model_calls": 0,
+      "mechanics_solves": 229,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "sessions_with_input_tokens": 0,
+      "sessions_with_output_tokens": 0
+    },
+    "pilot_mechanics": {
+      "active_minutes": 0.0036784983334655404,
+      "host_cpu_seconds": 0.21875,
+      "solver_cpu_seconds": 0,
+      "cli_cpu_seconds": 0,
+      "gpu_seconds": 0,
+      "fees_usd": 0,
+      "model_calls": 0,
+      "mechanics_solves": 8,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "sessions_with_input_tokens": 0,
+      "sessions_with_output_tokens": 0
+    },
+    "pilot_seed_labels": {
+      "active_minutes": 0.006252941665782904,
+      "host_cpu_seconds": 0.390625,
+      "solver_cpu_seconds": 0,
+      "cli_cpu_seconds": 0,
+      "gpu_seconds": 0,
+      "fees_usd": 0,
+      "model_calls": 0,
+      "mechanics_solves": 24,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "sessions_with_input_tokens": 0,
+      "sessions_with_output_tokens": 0
+    },
+    "seed_preparation": {
+      "active_minutes": 0.0003178700001929731,
+      "host_cpu_seconds": 0.015625,
+      "solver_cpu_seconds": 0,
+      "cli_cpu_seconds": 0,
+      "gpu_seconds": 0,
+      "fees_usd": 0,
+      "model_calls": 0,
+      "mechanics_solves": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "sessions_with_input_tokens": 0,
+      "sessions_with_output_tokens": 0
+    },
+    "validation_fixtures": {
+      "active_minutes": 0.0014646099999178356,
+      "host_cpu_seconds": 0.09375,
+      "solver_cpu_seconds": 0,
+      "cli_cpu_seconds": 0,
+      "gpu_seconds": 0,
+      "fees_usd": 0,
+      "model_calls": 0,
+      "mechanics_solves": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "sessions_with_input_tokens": 0,
+      "sessions_with_output_tokens": 0
+    },
+    "witness": {
+      "active_minutes": 0.050247953332776284,
+      "host_cpu_seconds": 2.9375,
+      "solver_cpu_seconds": 0,
+      "cli_cpu_seconds": 0,
+      "gpu_seconds": 0,
+      "fees_usd": 0,
+      "model_calls": 0,
+      "mechanics_solves": 40,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "sessions_with_input_tokens": 0,
+      "sessions_with_output_tokens": 0
+    }
+  },
+  "author_hours": null,
+  "historical_pilot": {
+    "source": "runs/dev/pilot_costs.json",
+    "totals": {
+      "active_minutes": 34.756390506665326,
+      "host_cpu_seconds": 17.359375,
+      "scalar_minutes": 34.756390506665326,
+      "gpu_seconds": 0,
+      "fees_usd": 0,
+      "solver_cpu_seconds": 1993.171875
+    },
+    "airfoil_attempts": {
+      "event_ids": [
+        "e000003",
+        "e000004",
+        "e000005",
+        "e000006",
+        "e000011",
+        "e000012"
+      ],
+      "active_minutes": 34.42838333333324,
+      "cpu_seconds": 1993.171875
+    }
+  }
+}

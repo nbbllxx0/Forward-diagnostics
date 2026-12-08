@@ -1,0 +1,85 @@
+task,family,n,model_key,label,provider,regime,aware_pass,blind_pass
+airfoil,positive,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,strict,7,3
+airfoil,positive,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,decoupled,10,9
+airfoil,positive,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,strict,9,9
+airfoil,positive,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,decoupled,9,9
+airfoil,positive,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,strict,8,1
+airfoil,positive,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,decoupled,9,9
+airfoil,positive,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,strict,8,2
+airfoil,positive,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,decoupled,9,1
+airfoil,positive,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,strict,4,1
+airfoil,positive,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,decoupled,9,9
+airfoil,positive,10,gemini4_neon_low,Gemini 4 Neon (low),Google,strict,4,1
+airfoil,positive,10,gemini4_neon_low,Gemini 4 Neon (low),Google,decoupled,9,9
+airfoil,positive,10,numerical,numerical,Reference,strict,9,9
+airfoil,positive,10,learned,learned,Reference,strict,7,7
+airfoil,negative,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,strict,9,1
+airfoil,negative,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,decoupled,10,7
+airfoil,negative,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,strict,10,7
+airfoil,negative,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,decoupled,10,7
+airfoil,negative,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,strict,8,0
+airfoil,negative,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,decoupled,10,7
+airfoil,negative,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,strict,10,0
+airfoil,negative,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,decoupled,10,3
+airfoil,negative,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,strict,5,2
+airfoil,negative,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,decoupled,10,7
+airfoil,negative,10,gemini4_neon_low,Gemini 4 Neon (low),Google,strict,3,1
+airfoil,negative,10,gemini4_neon_low,Gemini 4 Neon (low),Google,decoupled,10,7
+airfoil,negative,10,numerical,numerical,Reference,strict,10,10
+airfoil,negative,10,learned,learned,Reference,strict,9,9
+cell,positive,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,strict,2,0
+cell,positive,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,decoupled,2,1
+cell,positive,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,strict,2,1
+cell,positive,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,decoupled,2,1
+cell,positive,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,strict,0,2
+cell,positive,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,decoupled,3,2
+cell,positive,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,strict,0,0
+cell,positive,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,decoupled,2,0
+cell,positive,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,strict,0,0
+cell,positive,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,decoupled,2,1
+cell,positive,10,gemini4_neon_low,Gemini 4 Neon (low),Google,strict,0,0
+cell,positive,10,gemini4_neon_low,Gemini 4 Neon (low),Google,decoupled,3,1
+cell,positive,10,numerical,numerical,Reference,strict,1,1
+cell,positive,10,learned,learned,Reference,strict,2,2
+cell,negative,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,strict,0,1
+cell,negative,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,decoupled,0,1
+cell,negative,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,strict,0,1
+cell,negative,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,decoupled,0,1
+cell,negative,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,strict,0,0
+cell,negative,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,decoupled,0,0
+cell,negative,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,strict,0,0
+cell,negative,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,decoupled,0,0
+cell,negative,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,strict,0,0
+cell,negative,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,decoupled,0,1
+cell,negative,10,gemini4_neon_low,Gemini 4 Neon (low),Google,strict,0,0
+cell,negative,10,gemini4_neon_low,Gemini 4 Neon (low),Google,decoupled,0,1
+cell,negative,10,numerical,numerical,Reference,strict,0,0
+cell,negative,10,learned,learned,Reference,strict,0,0
+linkage,low,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,strict,0,0
+linkage,low,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,decoupled,8,0
+linkage,low,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,strict,8,0
+linkage,low,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,decoupled,9,1
+linkage,low,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,strict,0,0
+linkage,low,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,decoupled,5,1
+linkage,low,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,strict,0,0
+linkage,low,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,decoupled,4,0
+linkage,low,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,strict,0,0
+linkage,low,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,decoupled,7,0
+linkage,low,10,gemini4_neon_low,Gemini 4 Neon (low),Google,strict,0,0
+linkage,low,10,gemini4_neon_low,Gemini 4 Neon (low),Google,decoupled,9,0
+linkage,low,10,numerical,numerical,Reference,strict,6,6
+linkage,low,10,learned,learned,Reference,strict,6,6
+linkage,high,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,strict,0,0
+linkage,high,10,gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,decoupled,7,0
+linkage,high,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,strict,8,0
+linkage,high,10,gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,decoupled,8,0
+linkage,high,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,strict,0,0
+linkage,high,10,claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,decoupled,5,5
+linkage,high,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,strict,0,0
+linkage,high,10,claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,decoupled,6,0
+linkage,high,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,strict,0,0
+linkage,high,10,gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,decoupled,6,1
+linkage,high,10,gemini4_neon_low,Gemini 4 Neon (low),Google,strict,0,0
+linkage,high,10,gemini4_neon_low,Gemini 4 Neon (low),Google,decoupled,7,2
+linkage,high,10,numerical,numerical,Reference,strict,5,5
+linkage,high,10,learned,learned,Reference,strict,5,5

@@ -1,0 +1,25 @@
+model_key,label,provider,regime,arm,n_targets,total_calls,invalid_calls,admitted_calls,admitted_invalid_calls,null_d1,null_d2,double_restart,ck2_nonom_explicit_null
+gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,strict,aware,60,72,1,72,1,0,0,0,0
+gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,strict,blind,60,107,1,107,1,0,0,39,0
+gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,decoupled,aware,60,111,0,111,0,0,0,0,0
+gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,decoupled,blind,60,120,0,120,0,0,0,58,0
+gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,strict,aware,60,111,0,106,0,0,0,0,0
+gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,strict,blind,60,120,0,120,0,0,0,59,0
+gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,decoupled,aware,60,111,0,111,0,0,0,0,0
+gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,decoupled,blind,60,120,0,120,0,0,0,59,0
+claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,strict,aware,60,108,0,74,0,0,1,0,1
+claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,strict,blind,60,119,33,62,20,5,2,2,2
+claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,decoupled,aware,60,108,0,108,0,0,1,0,1
+claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,decoupled,blind,60,119,33,119,33,5,2,2,2
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,strict,aware,60,102,0,87,0,4,3,0,3
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,strict,blind,60,120,0,108,0,53,53,31,52
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,decoupled,aware,60,102,0,102,0,4,3,0,3
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,decoupled,blind,60,120,0,120,0,53,53,31,53
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,strict,aware,60,106,3,60,0,0,0,0,0
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,strict,blind,60,120,36,60,19,0,0,36,0
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,decoupled,aware,60,106,3,106,3,0,0,0,0
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,decoupled,blind,60,120,36,120,36,0,0,36,0
+gemini4_neon_low,Gemini 4 Neon (low),Google,strict,aware,60,103,0,60,0,0,0,0,0
+gemini4_neon_low,Gemini 4 Neon (low),Google,strict,blind,60,120,30,60,15,0,0,36,0
+gemini4_neon_low,Gemini 4 Neon (low),Google,decoupled,aware,60,103,0,103,0,0,0,0,0
+gemini4_neon_low,Gemini 4 Neon (low),Google,decoupled,blind,60,120,30,120,30,0,0,36,0

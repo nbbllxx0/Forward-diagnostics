@@ -1,0 +1,411 @@
+{
+  "multiplier": 1.5,
+  "empty_transaction": "e000002",
+  "conversion_rate": null,
+  "tasks": {
+    "airfoil": {
+      "status": "calibrated",
+      "caps": [
+        0.09033927000054973,
+        0.18021673250077583
+      ],
+      "workloads": [
+        {
+          "checkpoint": 1,
+          "mechanics_event_ids": [
+            "e000034",
+            "e000035",
+            "e000058",
+            "e000036",
+            "e000046",
+            "e000037",
+            "e000038",
+            "e000039",
+            "e000040",
+            "e000041",
+            "e000042",
+            "e000043",
+            "e000044",
+            "e000045"
+          ],
+          "measured_mechanics_minutes": 0.0005779233336700903,
+          "component_minutes": {
+            "seed_bundle": 8.96500011246341e-06,
+            "initial_forward": 3.064500003044183e-05,
+            "checker": 0.0002953800001705531,
+            "transaction": 4.822666645244077e-05,
+            "probes": 0.00017264000028565838,
+            "trials": 2.2066666618532813e-05
+          },
+          "attempted_forward_evaluations": 10,
+          "independent_checks": 1,
+          "verification_solves": 2,
+          "fees_usd": 0,
+          "model_event_ids": [
+            "e000021"
+          ],
+          "model_minutes": 0.059648256666696396,
+          "cap": 0.09033927000054973
+        },
+        {
+          "checkpoint": 2,
+          "mechanics_event_ids": [
+            "e000034",
+            "e000035",
+            "e000058",
+            "e000036",
+            "e000046",
+            "e000037",
+            "e000038",
+            "e000039",
+            "e000040",
+            "e000041",
+            "e000042",
+            "e000043",
+            "e000044",
+            "e000045",
+            "e000047",
+            "e000057",
+            "e000048",
+            "e000049",
+            "e000050",
+            "e000051",
+            "e000052",
+            "e000053",
+            "e000054",
+            "e000055",
+            "e000056"
+          ],
+          "measured_mechanics_minutes": 0.0008479750004577606,
+          "component_minutes": {
+            "seed_bundle": 8.96500011246341e-06,
+            "initial_forward": 3.064500003044183e-05,
+            "checker": 0.0002953800001705531,
+            "transaction": 0.00010527166644654553,
+            "probes": 0.000363856667051247,
+            "trials": 4.3856666646509745e-05
+          },
+          "attempted_forward_evaluations": 19,
+          "independent_checks": 1,
+          "verification_solves": 2,
+          "fees_usd": 0,
+          "model_event_ids": [
+            "e000021",
+            "e000021"
+          ],
+          "model_minutes": 0.11929651333339279,
+          "cap": 0.18021673250077583
+        }
+      ],
+      "calibration": {
+        "seed_bundle": [
+          "e000034"
+        ],
+        "initial_forward": [
+          "e000035"
+        ],
+        "checker": [
+          "e000058"
+        ],
+        "steps": [
+          {
+            "transaction": [
+              "e000036",
+              "e000046"
+            ],
+            "probes": [
+              "e000037",
+              "e000038",
+              "e000039",
+              "e000040",
+              "e000041",
+              "e000042",
+              "e000043",
+              "e000044"
+            ],
+            "trials": [
+              "e000045"
+            ]
+          },
+          {
+            "transaction": [
+              "e000047",
+              "e000057"
+            ],
+            "probes": [
+              "e000048",
+              "e000049",
+              "e000050",
+              "e000051",
+              "e000052",
+              "e000053",
+              "e000054",
+              "e000055"
+            ],
+            "trials": [
+              "e000056"
+            ]
+          }
+        ]
+      }
+    },
+    "cell": {
+      "status": "calibrated",
+      "caps": [
+        0.10915848249969712,
+        0.20874233999966235
+      ],
+      "workloads": [
+        {
+          "checkpoint": 1,
+          "mechanics_event_ids": [
+            "e000149",
+            "e000150",
+            "e000165",
+            "e000151",
+            "e000157",
+            "e000152",
+            "e000153",
+            "e000154",
+            "e000155",
+            "e000156"
+          ],
+          "measured_mechanics_minutes": 0.013124064999768354,
+          "component_minutes": {
+            "seed_bundle": 3.1646666563271235e-05,
+            "initial_forward": 0.0007557733331244284,
+            "checker": 0.006826366666791728,
+            "transaction": 5.131833313498646e-05,
+            "probes": 0.004171646666751864,
+            "trials": 0.0012873133334020774
+          },
+          "attempted_forward_evaluations": 6,
+          "independent_checks": 1,
+          "verification_solves": 2,
+          "fees_usd": 0,
+          "model_event_ids": [
+            "e000021"
+          ],
+          "model_minutes": 0.059648256666696396,
+          "cap": 0.10915848249969712
+        },
+        {
+          "checkpoint": 2,
+          "mechanics_event_ids": [
+            "e000149",
+            "e000150",
+            "e000165",
+            "e000151",
+            "e000157",
+            "e000152",
+            "e000153",
+            "e000154",
+            "e000155",
+            "e000156",
+            "e000158",
+            "e000164",
+            "e000159",
+            "e000160",
+            "e000161",
+            "e000162",
+            "e000163"
+          ],
+          "measured_mechanics_minutes": 0.01986504666638211,
+          "component_minutes": {
+            "seed_bundle": 3.1646666563271235e-05,
+            "initial_forward": 0.0007557733331244284,
+            "checker": 0.006826366666791728,
+            "transaction": 0.00011632499954430386,
+            "probes": 0.009501260000251933,
+            "trials": 0.0026336750001064503
+          },
+          "attempted_forward_evaluations": 11,
+          "independent_checks": 1,
+          "verification_solves": 2,
+          "fees_usd": 0,
+          "model_event_ids": [
+            "e000021",
+            "e000021"
+          ],
+          "model_minutes": 0.11929651333339279,
+          "cap": 0.20874233999966235
+        }
+      ],
+      "calibration": {
+        "seed_bundle": [
+          "e000149"
+        ],
+        "initial_forward": [
+          "e000150"
+        ],
+        "checker": [
+          "e000165"
+        ],
+        "steps": [
+          {
+            "transaction": [
+              "e000151",
+              "e000157"
+            ],
+            "probes": [
+              "e000152",
+              "e000153",
+              "e000154",
+              "e000155"
+            ],
+            "trials": [
+              "e000156"
+            ]
+          },
+          {
+            "transaction": [
+              "e000158",
+              "e000164"
+            ],
+            "probes": [
+              "e000159",
+              "e000160",
+              "e000161",
+              "e000162"
+            ],
+            "trials": [
+              "e000163"
+            ]
+          }
+        ]
+      }
+    },
+    "linkage": {
+      "status": "calibrated",
+      "caps": [
+        0.08964752749998296,
+        0.17927753500007385
+      ],
+      "workloads": [
+        {
+          "checkpoint": 1,
+          "mechanics_event_ids": [
+            "e000329",
+            "e000330",
+            "e000347",
+            "e000331",
+            "e000338",
+            "e000332",
+            "e000333",
+            "e000334",
+            "e000335",
+            "e000336",
+            "e000337"
+          ],
+          "measured_mechanics_minutes": 0.00011676166662558292,
+          "component_minutes": {
+            "seed_bundle": 6.679999933112412e-06,
+            "initial_forward": 4.400000034365803e-06,
+            "checker": 2.4683332109513384e-06,
+            "transaction": 8.390666650181326e-05,
+            "probes": 1.6401666895641637e-05,
+            "trials": 2.905000049698477e-06
+          },
+          "attempted_forward_evaluations": 7,
+          "independent_checks": 1,
+          "verification_solves": 1,
+          "fees_usd": 0,
+          "model_event_ids": [
+            "e000021"
+          ],
+          "model_minutes": 0.059648256666696396,
+          "cap": 0.08964752749998296
+        },
+        {
+          "checkpoint": 2,
+          "mechanics_event_ids": [
+            "e000329",
+            "e000330",
+            "e000347",
+            "e000331",
+            "e000338",
+            "e000332",
+            "e000333",
+            "e000334",
+            "e000335",
+            "e000336",
+            "e000337",
+            "e000339",
+            "e000346",
+            "e000340",
+            "e000341",
+            "e000342",
+            "e000343",
+            "e000344",
+            "e000345"
+          ],
+          "measured_mechanics_minutes": 0.0002218433333230981,
+          "component_minutes": {
+            "seed_bundle": 6.679999933112412e-06,
+            "initial_forward": 4.400000034365803e-06,
+            "checker": 2.4683332109513384e-06,
+            "transaction": 0.0001689716666684641,
+            "probes": 3.3440000212673715e-05,
+            "trials": 5.883333263530707e-06
+          },
+          "attempted_forward_evaluations": 13,
+          "independent_checks": 1,
+          "verification_solves": 1,
+          "fees_usd": 0,
+          "model_event_ids": [
+            "e000021",
+            "e000021"
+          ],
+          "model_minutes": 0.11929651333339279,
+          "cap": 0.17927753500007385
+        }
+      ],
+      "calibration": {
+        "seed_bundle": [
+          "e000329"
+        ],
+        "initial_forward": [
+          "e000330"
+        ],
+        "checker": [
+          "e000347"
+        ],
+        "steps": [
+          {
+            "transaction": [
+              "e000331",
+              "e000338"
+            ],
+            "probes": [
+              "e000332",
+              "e000333",
+              "e000334",
+              "e000335",
+              "e000336"
+            ],
+            "trials": [
+              "e000337"
+            ]
+          },
+          {
+            "transaction": [
+              "e000339",
+              "e000346"
+            ],
+            "probes": [
+              "e000340",
+              "e000341",
+              "e000342",
+              "e000343",
+              "e000344"
+            ],
+            "trials": [
+              "e000345"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "cap_formula": "1.5 times measured seed bundle, initial forward, one or two reference decision steps, and one check"
+}

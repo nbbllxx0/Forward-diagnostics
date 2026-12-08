@@ -1,0 +1,104 @@
+{
+  "algorithmic_replay_parity_on_v3_sol61_ledger": {
+    "episodes_checked": 168,
+    "checkpoint_handoffs_checked": 336,
+    "exact_status_matches": 336,
+    "exact_verified_pass_matches": 336,
+    "exact_stop_cause_matches": 336,
+    "status_parity_pct": 100.0,
+    "pass_parity_pct": 100.0,
+    "mismatches": []
+  },
+  "live_vs_fresh_reconstructed_parity_71_cutoff_episodes": {
+    "episodes_compared": 71,
+    "live_strict_verified_pass_by_arm": {
+      "aware": 11,
+      "blind": 3
+    },
+    "reconstructed_strict_verified_pass_by_arm": {
+      "aware": 9,
+      "blind": 1
+    },
+    "pass_agreement_count": 65,
+    "pass_agreement_pct": 91.55,
+    "exact_status_agreement_count": 34,
+    "pass_differences": [
+      {
+        "target_id": "target-003",
+        "task": "airfoil",
+        "arm": "blind",
+        "live_status": "verified_pass",
+        "live_deploy_s": 8.64,
+        "replay_strict_status": "over_cap_handoff",
+        "replay_strict_deploy_s": 15.88,
+        "replay_d1_s": 5.93
+      },
+      {
+        "target_id": "target-007",
+        "task": "airfoil",
+        "arm": "blind",
+        "live_status": "verified_pass",
+        "live_deploy_s": 7.58,
+        "replay_strict_status": "over_cap_handoff",
+        "replay_strict_deploy_s": 13.91,
+        "replay_d1_s": 5.34
+      },
+      {
+        "target_id": "target-010",
+        "task": "airfoil",
+        "arm": "aware",
+        "live_status": "verified_pass",
+        "live_deploy_s": 8.11,
+        "replay_strict_status": "no_nomination",
+        "replay_strict_deploy_s": 19.39,
+        "replay_d1_s": 19.38
+      },
+      {
+        "target_id": "target-019",
+        "task": "airfoil",
+        "arm": "aware",
+        "live_status": "verified_pass",
+        "live_deploy_s": 7.4,
+        "replay_strict_status": "over_cap_handoff",
+        "replay_strict_deploy_s": 11.33,
+        "replay_d1_s": 5.43
+      },
+      {
+        "target_id": "target-024",
+        "task": "cell",
+        "arm": "aware",
+        "live_status": "verified_pass",
+        "live_deploy_s": 8.83,
+        "replay_strict_status": "no_nomination",
+        "replay_strict_deploy_s": 17.34,
+        "replay_d1_s": 17.07
+      },
+      {
+        "target_id": "target-041",
+        "task": "linkage",
+        "arm": "aware",
+        "live_status": "no_nomination",
+        "live_deploy_s": 35.31,
+        "replay_strict_status": "verified_pass",
+        "replay_strict_deploy_s": 7.58,
+        "replay_d1_s": 7.58
+      }
+    ],
+    "implied_full60_aware_pass_if_reconstructed": 16,
+    "implied_full60_blind_pass_if_reconstructed": 3
+  },
+  "extension_models_rescorer_1x_self_parity": {
+    "gpt6_astra_medium": {
+      "exact_matches": 240,
+      "total": 240
+    },
+    "claude_opus_5_5_high": {
+      "exact_matches": 240,
+      "total": 240
+    },
+    "claude_sonnet_5_5_high": {
+      "exact_matches": 240,
+      "total": 240
+    }
+  }
+}

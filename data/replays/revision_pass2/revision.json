@@ -1,0 +1,158 @@
+{
+  "B1": {
+    "metrics": {
+      "simultaneous_kl_rows_beating_numerical_2step": 0,
+      "simultaneous_kl_rows_beating_learned_2step": 0,
+      "simultaneous_kl_rows_beating_frozen_learned_inverse": 0,
+      "simultaneous_kl_rows_beating_multistart_numerical": 0,
+      "total_model_regime_rows": 8,
+      "primary_gpt61_strict_aware_pass_of_60": 18,
+      "numerical_2step_pass_of_60": 31,
+      "learned_2step_pass_of_60": 29,
+      "frozen_learned_inverse_pass_of_60": 37,
+      "unbounded_numerical_20step_pass_of_60": 40,
+      "multistart_numerical_ceiling_pass_of_60": 43,
+      "best_agent_gpt6_astra_decoupled_pass_of_60": 38,
+      "astra_decoupled_vs_matched_walltime_numerical_at_10s_fwd_pp": 13.33,
+      "sol61_decoupled_vs_matched_walltime_numerical_at_10s_fwd_pp": 6.67
+    },
+    "per_dataset": {
+      "airfoil": {
+        "numerical_2step_pass_of_20": 19,
+        "learned_2step_pass_of_20": 16,
+        "frozen_learned_inverse_pass_of_20": 20,
+        "unbounded_numerical_20step_pass_of_20": 19,
+        "multistart_numerical_ceiling_pass_of_20": 20,
+        "gpt61_strict_aware_pass_of_20": 16,
+        "gpt6_astra_decoupled_aware_pass_of_20": 19
+      },
+      "cell": {
+        "numerical_2step_pass_of_20": 1,
+        "learned_2step_pass_of_20": 2,
+        "frozen_learned_inverse_pass_of_20": 2,
+        "unbounded_numerical_20step_pass_of_20": 1,
+        "multistart_numerical_ceiling_pass_of_20": 3,
+        "gpt61_strict_aware_pass_of_20": 2,
+        "gpt6_astra_decoupled_aware_pass_of_20": 2
+      },
+      "linkage": {
+        "numerical_2step_pass_of_20": 11,
+        "learned_2step_pass_of_20": 11,
+        "frozen_learned_inverse_pass_of_20": 15,
+        "unbounded_numerical_20step_pass_of_20": 20,
+        "multistart_numerical_ceiling_pass_of_20": 20,
+        "gpt61_strict_aware_pass_of_20": 0,
+        "gpt6_astra_decoupled_aware_pass_of_20": 17
+      }
+    },
+    "notes": "Course/framing blocker B1 requires an explicit author/course decision. New experiments on genuinely expensive 10-60 s/solve forward solvers were NOT executed because (i) replacing the registered micro-solvers modifies the fixed evaluation protocol and benchmark suite, and (ii) evaluating 60 targets x 2 arms x 2 decisions requires 240 live LLM calls per model (960 across 4 models), exceeding the 50-call unapproved batch limit. Instead, deterministic zero-LLM-call analysis on the registered 60-target benchmark confirms: 0/8 model x regime rows beat any deterministic/frozen incumbent under simultaneous Bernoulli-KL 95% bounds; unmodified numerical_policy without the 2-step cap reaches 40/60 (39/40 non-cell) and time-matched multi-start numerical reaches 43/60 (40/40 non-cell, 100% on airfoils+linkages in <0.1 s), exceeding every tested LLM agent even in the latency-decoupled regime (best: GPT-6-Astra 38/60, 36/40 non-cell). Under simulated expensive forward-solve scaling (t_fwd = 10 s/solve, where 2-call LLM overhead yields 0 extra forward evals for Astra and 1 for Sol), matched-wall-time numerical_policy matches/ties or trails only modestly (Astra decoupled 38/60 vs matched-wall-time numerical 30/60, +13.3 pp, McNemar p=0.007812). The empirical evidence strongly supports reframing the manuscript as an empirical diagnostic evaluation study matching AEI evaluation precedents. Full tables saved to results/b1_head_to_head_evidence.{json,csv} and results/b1_solver_budget_crossover.csv."
+  },
+  "B3": {
+    "metrics": {
+      "cell_probe_delta_width": 0.0034,
+      "cell_pixel_pitch_hv": 0.019231,
+      "cell_pitch_over_delta_w_hv": 5.656,
+      "cell_symmetric_transition_spacing_over_delta_w_hv": 11.312,
+      "g0_zero_probe_rate_pct": 82.5,
+      "g0_zero_hv_probe_rate_pct": 77.5,
+      "g0_zero_diag_probe_rate_pct": 87.5,
+      "g0_full_rank3_rate_pct": 0.0,
+      "g0_cond_exceeds_1e4_of_20": 20,
+      "g0_median_raster_vs_mesh": 0.01449,
+      "g0_exceeds_0p010_tol_of_20": 16,
+      "g0_median_verifier_guard": 0.00184,
+      "g0_g1_combined_zero_probe_rate_pct": 84.4,
+      "exact_truth_forward_pass_of_20": 6,
+      "exact_truth_false_reject_of_20": 14,
+      "exact_truth_median_fwd_residual": 1.2776,
+      "exact_truth_median_raster_vs_mesh": 0.01278,
+      "multistart_verified_pass_of_20": 3,
+      "multistart_fwd_le_1_of_20": 7,
+      "multistart_fwd_le_1_but_ver_fail": 6,
+      "multistart_fwd_gt_1_but_ver_pass": 2
+    },
+    "per_dataset": {
+      "airfoil": {
+        "n_targets": 20,
+        "tolerance": 0.02,
+        "truth_fwd_pass_count": 20,
+        "truth_fwd_pass_pct": 100.0,
+        "truth_median_norm_gap": 0.0802,
+        "truth_max_norm_gap": 0.187,
+        "g0_median_norm_gap": 0.0962,
+        "g0_max_norm_gap": 0.1497
+      },
+      "cell": {
+        "n_targets": 20,
+        "tolerance": 0.01,
+        "truth_fwd_pass_count": 6,
+        "truth_fwd_pass_pct": 30.0,
+        "truth_median_norm_gap": 1.2776,
+        "truth_max_norm_gap": 2.2526,
+        "g0_median_norm_gap": 1.449,
+        "g0_max_norm_gap": 2.3749
+      },
+      "linkage": {
+        "n_targets": 20,
+        "tolerance": 0.015,
+        "truth_fwd_pass_count": 20,
+        "truth_fwd_pass_pct": 100.0,
+        "truth_median_norm_gap": 0.0,
+        "truth_max_norm_gap": 0.0,
+        "g0_median_norm_gap": 0.0,
+        "g0_max_norm_gap": 0.0
+      }
+    },
+    "notes": "Complete 20-target (target-021..040) rib-cell discretization & probe pathology diagnosis completed with zero LLM calls and no protocol changes. Mechanism: (1) On the 52x52 binary raster, strip-width perturbation delta_w = 0.04 * 0.085 = 0.0034 is 5.66x smaller than the horizontal/vertical pixel pitch (1/52 = 0.01923) and 11.31x smaller than the symmetric two-row transition spacing (2/52 = 0.03846), collapsing the continuous [0.035, 0.120] H/V width interval to just 3 discrete pixel-thickness plateaus (2, 4, or 6 pixels). Consequently, 66/80 (82.5%) of g0 probes (77.5% H/V, 87.5% diag) and 135/160 (84.4%) of g0+g1 probes produce exact zero change, yielding 0/20 full-rank-3 Jacobians at g0 and 20/20 exceeding maximum_condition=10000. (2) Forward-to-verifier discretization mismatch |y_raster(52) - y_mesh(42)| has median 0.0145 at g0 (exceeding the entire 0.010 tolerance on 16/20 targets), while the cut-cell refinement guard |y_mesh(42) - y_mesh(24)| is well-behaved (median 0.00184). (3) Crucially, even at the exact ground-truth witness geometries from witnesses.jsonl, the 52x52 raster forward solver falsely rejects 14/20 (70.0%) true solutions as forward failures (max_res > 1.0; median 1.278), compared to 0/20 false rejections on airfoils (median normalized gap 0.0802) and linkages (0.0000). Full per-target table and sensitivity sweeps saved to results/b3_rib_cell_diagnostics.json, results/b3_rib_cell_per_target.csv, results/b3_probe_step_sensitivity.csv, and results/b3_raster_resolution_sensitivity.csv."
+  },
+  "B4": {
+    "metrics": {
+      "replay_parity_matches": 1438,
+      "replay_parity_checks": 1438,
+      "sonnet_blind_null_d1_of_60": 53,
+      "sonnet_blind_null_d2_of_60": 53,
+      "astra_blind_double_restart_of_60": 59,
+      "sol61_decoupled_blind_double_restart_of_60": 58,
+      "sonnet_blind_double_restart_of_60": 31,
+      "opus_blind_all168_invalid_calls": 43,
+      "opus_blind_all168_total_calls": 166,
+      "sol61_strict_aware_ck1_overcap_time_of_60": 57,
+      "sol61_strict_aware_ck2_overcap_time_of_60": 34,
+      "sonnet_dec_recorded_gain_pp": 45.0,
+      "sonnet_dec_recorded_kl96_lo": 10.45,
+      "sonnet_dec_cf1_null_to_best_gain_pp": 15.0,
+      "sonnet_dec_cf1_null_to_best_kl96_lo": -15.65,
+      "sonnet_dec_cf1_null_to_best_mcnemar_p": 0.022461,
+      "sonnet_dec_cf1b_null_to_latest_gain_pp": 21.67,
+      "sonnet_dec_cf1b_null_to_latest_kl96_lo": -14.01,
+      "sonnet_str_recorded_gain_pp": 26.67,
+      "sonnet_str_cf1_null_to_best_gain_pp": 16.67,
+      "opus_dec_cf2_any_nonom_to_best_gain_pp": 8.33,
+      "opus_dec_cf2_any_nonom_to_best_mcnemar_p": 0.125
+    },
+    "per_dataset": {
+      "airfoil": {
+        "sonnet_dec_aware_recorded": 19,
+        "sonnet_dec_blind_recorded": 4,
+        "sonnet_dec_aware_cf1_null_to_best": 19,
+        "sonnet_dec_blind_cf1_null_to_best": 19,
+        "sonnet_dec_blind_cf1b_null_to_latest": 15
+      },
+      "cell": {
+        "sonnet_dec_aware_recorded": 2,
+        "sonnet_dec_blind_recorded": 0,
+        "sonnet_dec_aware_cf1_null_to_best": 2,
+        "sonnet_dec_blind_cf1_null_to_best": 2,
+        "sonnet_dec_blind_cf1b_null_to_latest": 2
+      },
+      "linkage": {
+        "sonnet_dec_aware_recorded": 10,
+        "sonnet_dec_blind_recorded": 0,
+        "sonnet_dec_aware_cf1_null_to_best": 10,
+        "sonnet_dec_blind_cf1_null_to_best": 1,
+        "sonnet_dec_blind_cf1b_null_to_latest": 1
+      }
+    },
+    "notes": "Exact trace reanalysis and deterministic counterfactual fallback sensitivity completed across all 4 models x 2 arms x 2 regimes (bit-for-bit replay parity: 1438/1438 non-null handoffs). Key behavioral confounds quantified: (1) Explicit `nominate: null` abstentions: masked Claude Sonnet 5.5 had 0 invalid replies and 0 timeouts yet output `nominate: null` on 53/60 canonical targets at D1 and 53/60 at D2 (47/60 at both; 57/60 ck2 no_nomination in strict, 53/60 in decoupled). (2) Repeated-restart no-ops (`restart` at D1 and `restart` again at D2, which executes zero new forward solves): masked GPT-6-Astra 59/60, masked GPT-6.1-Sol decoupled 58/60 (39/60 strict), masked Claude Sonnet 5.5 31/60, masked Claude Opus 5.5 2/60; 0/60 across all 4 aware arms. (3) Invalid JSON replies: masked Claude Opus 5.5 had 43/166 across all 168 episodes (33/119 canonical) vs 0/145 aware. (4) Single-sample (3.579 s) cap miscalibration: GPT-6.1-Sol strict aware overran lower cap on 57/60 targets and higher cap on 34/60 targets (blind: 30/60 lower, 37/60 higher). (5) Counterfactual fallback isolating abstention from design quality: replacing explicit `nominate: null` with the best evaluated candidate (CF1) collapses Claude Sonnet 5.5 decoupled aware-vs-masked gain from +45.0 pp (8-row KL 95% CI [+10.4, +69.3]) to +15.0 pp (blind jumps 4/60 -> 22/60; aware 31/60 -> 31/60; 8-row KL [-15.7, +41.8], McNemar p=0.022461); even under diagnostic-free latest-evaluated fallback (CF1b, zero residual leakage into blind arm), Sonnet decoupled blind jumps 4/60 -> 18/60, reducing gain to +21.7 pp (8-row KL [-14.0, +51.2]). Full tables saved to results/b4_abstention_and_counterfactuals.json, results/b4_abstention_restart_audit.csv, results/b4_counterfactual_fallback.csv, and results/b4_per_target_counterfactuals.csv."
+  }
+}

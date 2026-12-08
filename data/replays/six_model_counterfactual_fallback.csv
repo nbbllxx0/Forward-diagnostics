@@ -1,0 +1,25 @@
+model_key,label,regime,variant,aware_pass,blind_pass,gain_pp
+gpt61_sol_high,GPT-6.1-Sol (high),strict,recorded_original,18,5,21.67
+gpt61_sol_high,GPT-6.1-Sol (high),strict,cf1b_null_to_latest_evaluated,18,5,21.67
+gpt61_sol_high,GPT-6.1-Sol (high),decoupled,recorded_original,37,18,31.67
+gpt61_sol_high,GPT-6.1-Sol (high),decoupled,cf1b_null_to_latest_evaluated,37,18,31.67
+gpt6_astra_medium,GPT-6-Astra (medium),strict,recorded_original,37,18,31.67
+gpt6_astra_medium,GPT-6-Astra (medium),strict,cf1b_null_to_latest_evaluated,37,18,31.67
+gpt6_astra_medium,GPT-6-Astra (medium),decoupled,recorded_original,38,19,31.67
+gpt6_astra_medium,GPT-6-Astra (medium),decoupled,cf1b_null_to_latest_evaluated,38,19,31.67
+claude_opus_5_5_high,Claude Opus 5.5 (high),strict,recorded_original,16,3,21.67
+claude_opus_5_5_high,Claude Opus 5.5 (high),strict,cf1b_null_to_latest_evaluated,16,3,21.67
+claude_opus_5_5_high,Claude Opus 5.5 (high),decoupled,recorded_original,32,24,13.33
+claude_opus_5_5_high,Claude Opus 5.5 (high),decoupled,cf1b_null_to_latest_evaluated,32,24,13.33
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),strict,recorded_original,18,2,26.67
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),strict,cf1b_null_to_latest_evaluated,18,5,21.67
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),decoupled,recorded_original,31,4,45.0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),decoupled,cf1b_null_to_latest_evaluated,31,18,21.67
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),strict,recorded_original,9,3,10.0
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),strict,cf1b_null_to_latest_evaluated,9,3,10.0
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),decoupled,recorded_original,34,19,25.0
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),decoupled,cf1b_null_to_latest_evaluated,34,19,25.0
+gemini4_neon_low,Gemini 4 Neon (low),strict,recorded_original,7,2,8.33
+gemini4_neon_low,Gemini 4 Neon (low),strict,cf1b_null_to_latest_evaluated,7,2,8.33
+gemini4_neon_low,Gemini 4 Neon (low),decoupled,recorded_original,38,20,30.0
+gemini4_neon_low,Gemini 4 Neon (low),decoupled,cf1b_null_to_latest_evaluated,38,20,30.0

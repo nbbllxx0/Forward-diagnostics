@@ -1,0 +1,13 @@
+model_key,label,provider,arm,verified,q25_s,median_s,q75_s
+gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,aware,18,9.20044,12.21593,16.80116
+gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,blind,5,11.21008,12.68778,18.71788
+gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,aware,37,7.04411,8.30081,9.19595
+gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,blind,18,6.71656,7.17831,7.79905
+claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,aware,16,8.64508,10.32759,12.17196
+claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,blind,3,12.1898,14.64401,17.47685
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,aware,18,5.22435,10.54631,14.84112
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,blind,2,12.10592,13.31695,14.72628
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,aware,9,13.05269,15.19038,17.71015
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,blind,3,15.0961,18.78891,33.79482
+gemini4_neon_low,Gemini 4 Neon (low),Google,aware,7,13.46037,15.91041,19.27505
+gemini4_neon_low,Gemini 4 Neon (low),Google,blind,2,12.53278,17.66733,32.67333

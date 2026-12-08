@@ -1,0 +1,148 @@
+{
+  "transport": "chatgpt-plan-scored-development/1",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "timeout_seconds": 60,
+  "maximum_issued_decisions": 20,
+  "fee_basis": "ChatGPT subscription",
+  "incremental_fees_usd": 0,
+  "fresh_context": "one new stateless HTTP request and clean client per issued decision",
+  "deadline": "monotonic process lifetime including streamed reads, with termination at deadline",
+  "adjudication": "unchanged common trajectory and independent checker, exact model and effort, one valid structured decision",
+  "cost": "measured serialized policy wall time including transport; shared aware reference reserve; only high cap controls dispatch",
+  "decision_reserve_minutes": 0.059648256666696396,
+  "target_selection": "exploratory, includes three observed same-start recovery cases; opposite seed order within airfoils and cells",
+  "episodes": [
+    {
+      "target_id": "dev-airfoil-02",
+      "task": "airfoil",
+      "arm_order": [
+        "aware",
+        "blind"
+      ],
+      "seed_source": "inverse_fit",
+      "bundle_hash": "348bcdd117f94aed5e6960aa42bfcbb612d58608518befabce03a98d7d4871f9",
+      "public_caps_minutes": [
+        0.09033927000054973,
+        0.18021673250077583
+      ]
+    },
+    {
+      "target_id": "dev-airfoil-03",
+      "task": "airfoil",
+      "arm_order": [
+        "blind",
+        "aware"
+      ],
+      "seed_source": "catalogue",
+      "bundle_hash": "088927b84a8e3a13ac0e077e653b47906531ff7e836d1f97fb6461184c2f150c",
+      "public_caps_minutes": [
+        0.09033927000054973,
+        0.18021673250077583
+      ]
+    },
+    {
+      "target_id": "dev-cell-01",
+      "task": "cell",
+      "arm_order": [
+        "aware",
+        "blind"
+      ],
+      "seed_source": "catalogue",
+      "bundle_hash": "513e8dce6e84d7791bd684053c85153199a0bd3d00e91c96edb8e62d3396e2d4",
+      "public_caps_minutes": [
+        0.10915848249969712,
+        0.20874233999966235
+      ]
+    },
+    {
+      "target_id": "dev-cell-02",
+      "task": "cell",
+      "arm_order": [
+        "blind",
+        "aware"
+      ],
+      "seed_source": "inverse_fit",
+      "bundle_hash": "7ec4d9c0364b0a98053190c700139047541b8f41dcae7f22fe38dd6c5a0ecaca",
+      "public_caps_minutes": [
+        0.10915848249969712,
+        0.20874233999966235
+      ]
+    },
+    {
+      "target_id": "dev-linkage-03",
+      "task": "linkage",
+      "arm_order": [
+        "aware",
+        "blind"
+      ],
+      "seed_source": "catalogue",
+      "bundle_hash": "132fd3915eeecb72984db21ff50f2e4c825d3587a11582d3a4f387e7f932a045",
+      "public_caps_minutes": [
+        0.08964752749998296,
+        0.17927753500007385
+      ]
+    }
+  ],
+  "controls": [
+    "numerical",
+    "learned",
+    "frozen_forward_surrogate"
+  ],
+  "source_sha256": {
+    "targets.jsonl": "e22e9bf2543986ecaa728c06ffc06fad01f6ffb99837517044feb985d5ddf276",
+    "starts.jsonl": "ae1bf4af1df15c1f0e40a678bd1f5d3b69b0a53ec855868d2a42219bb28ffe0c",
+    "budget.json": "bc839ecc8be689fbca0add21124a1d59b5ae3243302d8333fd274f2638ee985a",
+    "ledger.jsonl": "d9920776f4fab856a2050b29b5356f61550a803554942251cf03cb717f290e94",
+    "seed_labels.jsonl": "99783c2bf5474fde905b11a6614f541b7b8f9036dcee84b57352b50cd30818fd",
+    "handoffs.jsonl": "5865cf5ef83aecf4e0971eb184ea2265d101d6d869d8e70c915c192e4a9515b2",
+    "decisions.jsonl": "5fccf275d12151e577a664e2fccf206dd868547e3eabc71647b0c9cc422ee5c1",
+    "replay.jsonl": "1ff001b49d4a285686555f11b76d44bf024eab11f034b863dd844d2c4bdab6b2",
+    "protocol_freeze.json": "a28224e9efc802469af8692d783f68bc7936b1f5b01c826e56663d3d5574e171",
+    "surrogate/frozen.json": "af97f05a75cc3ef28a01f52881cced5845b9e9bed9fa363be31022596bd3abe8",
+    "surrogate/training.jsonl": "382e39a84f83863cc829cf78adf001679aa8f37f9cf6d82d8b3928c5c99574d5",
+    "surrogate/costs.json": "26f1338cf4b394f3652b7b4cef14b372577e8bf870655d4edbb600f10717a0e2",
+    "host/requests.json": "e88a622d9cf059a090774b898d97eac29c69e9ef9bbb2c6d2d13e7b310047f21",
+    "host/plan_sessions/dev-v2-timing-aware.json": "b4a0eb38d28b5206304869a1d919da7c81a31589c7fa458dbe6c5368b2d3d3b3",
+    "host/plan_sessions/dev-v2-timing-blind.json": "0fc45c2de37f179482b8dea2b9ac3dec059cd982a9df8aafb412ac9df191e2fe",
+    "host/plan_sessions/dev-v2-timing-recipe.json": "26355be49037bf8ab45a2b15da380ce9884f76b19dc7c2d4984cd1d3a2c19b66"
+  },
+  "settings_sha256": "a3f3dc6888f760f33f68d9606168a748356a8a2269b24382cbcc36aee19a3464",
+  "instructions_hash": "e714ff4e5f0caa476420d0912b80d5e0ada9229b96157e57a14cb04cb8501eb9",
+  "schema_hash": "7da39a572ecd0074bac675f001c75e0c2161beaf0f34ded9e5eb3b118851b2c6",
+  "code_sha256": {
+    "__init__.py": "5416d6cdefbb5c0ccd2e95a53966b5bebcac1eff471951e4385267bdd7861942",
+    "__main__.py": "b598f5a764237795da9c238715a305b4b49f4ca998152d930b9d8d53fc7dae3c",
+    "airfoil.py": "b8f797c56ba95731eb05ca4ca60c584e6ca53546e7db0bc40cf386a60043212b",
+    "cell_check.py": "45eaade44e59bd6cd892d568f3b1664c3d16dc1f83613dbb6cce1e00dc5a090a",
+    "cell_forward.py": "9392ce8a81ad8c7ff56802c99278e73b800c251c0fe3509f2d4cc471bc560010",
+    "controller.py": "7f8871ffc33163be9109313841e7ff94581b5708b3b3f5044e04ff6dae328014",
+    "development_selector.py": "0927c94c07803187422c6c81ed8574d1a4746c3db0365ad4296c7b54f9b500fe",
+    "fixtures.py": "135c8f9d831c7e00dd7fcdfa3f679e510646dd1f33573bc1f2cb2b440e4f9038",
+    "frozen_surrogate.py": "3fe9f3c082ed9c35e8080e17633e51ed9b41344edd33a9ddb7ac4a5e338e53d3",
+    "geometry.py": "2b3dcb20803c840e6aaa53210b95f54c4fb55deabf57529ac9381e5c2e5f1654",
+    "harness.py": "1ac84620571f344c06725eb028819a2c7390d1e6917a10be35a9dbd48c353e59",
+    "host_runner.py": "8ed5aa23d84db63c1dc2a89f2fd076255bea276dbdb9063a55a2c6d7814435fe",
+    "lift_validation.py": "a17562c19c371f3174d2cfe45e47ee8b90dc747e662ace66b9bf52a1991f9bd7",
+    "linkage.py": "68bf05283e2dcbc1eb53e7c77ba73e9f466957325ee360960eead2d36e6d0a0a",
+    "model.py": "aeab4e90f6debf67047e8e074cffe63d5b121edd2ea5e3fdbdc3d5cfe100dbf6",
+    "packet.py": "4e6d41c758520de648321201c9bf91169010a24e97d1c48cef921cc5ab8ef4eb",
+    "panel.py": "11e7400ad8d8abb3b3c52350939d6b29a6e1f9dca0c9c8493189f42ea7cfce0e",
+    "physics.py": "61b1dc9646673ff83bf6e8986e3617299d88c2d281bf5ed6bfb750207592c857",
+    "pilot.py": "7e5942d9731c585f5a6c65bbde4735fbd2aced1c6ce716b612d1e1c38ec416dd",
+    "plan_signin.py": "9601b393d2e2a515cfa9fc594f951f5103b83f21d4b322a21cc3517e0b118742",
+    "plan_status.py": "029d1e7f6dd89cc8576e7236966161000504ee678cea33bcc0c14684991b95bc",
+    "plan_transport.py": "0bd6e951d7b0a002133e72d0d37b02525a0badcceaf143f9d212365498fd81bb",
+    "precision.py": "ed74027745958691ad16353b397bfee58bb185136277e8efc0a62bb4f5b98613",
+    "replay_audit.py": "b56502811f1f94b3a8ba7525b1b8e43fff6ff42483dd4e88b3cf205be30b4f7b",
+    "results.py": "4c46cb62a2adb81bd2ccf98ad2ab65c246cbaf5ab48602687318a80ca1926e5f",
+    "scored_development.py": "efca1bc6017dc20f475dd2eeaf8273156fa1bc8906ed76e978bad5e7a5eb2671",
+    "scored_fixtures.py": "8162c483d2447ae5f1c8d89e67d5abce9c8fdb5ddd71fb08481007e9d3970fd3",
+    "scored_transport.py": "0c3f4f9faf663a1d4aa2e811b2f3f088a7603e72755caeb9d97e4c05c930c84b",
+    "su2.py": "9f9c41c0770a0dc1569f2c78a5de5911a9bf418e18ebf59c2076927ed2bc3d14",
+    "targets.py": "76b1116bdb24cc29f0ac736fe21724ba122d726a4b041f599fdc206de1ae18e6",
+    "vortex_check.py": "b9fc2ffdd2ae294e929d390ce00937bd49d3620b6681b7f8ea68843e85e377f8"
+  },
+  "fixtures_sha256": "f72299fb9113eed298abd3026ec6b9d21c5717861554772b9b854f19da4d2512",
+  "selector_sha256": "a70baaa1db2378e6f0499d75902d70793dbfa36006f9682f0108c6f7395a857e"
+}

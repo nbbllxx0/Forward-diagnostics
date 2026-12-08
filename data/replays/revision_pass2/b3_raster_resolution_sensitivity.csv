@@ -1,0 +1,4 @@
+raster_n,pixel_pitch,truth_median_raster_vs_mesh,truth_max_raster_vs_mesh,truth_forward_pass_count,n_targets,truth_forward_pass_pct,mean_solve_ms
+52,0.01923,0.01278,0.02253,6,20,30.0,43.82
+104,0.00962,0.00688,0.01291,15,20,75.0,243.47
+156,0.00641,0.00473,0.00879,20,20,100.0,826.55

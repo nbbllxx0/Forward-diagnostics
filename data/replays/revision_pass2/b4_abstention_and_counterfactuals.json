@@ -1,0 +1,2445 @@
+{
+  "calibration_reserve_seconds": 3.5789,
+  "replay_parity": {
+    "checks": 1438,
+    "matches": 1438
+  },
+  "all_168_extension_summary": {
+    "gpt6_astra_medium": {
+      "aware": {
+        "episodes": 84,
+        "total_calls": 151,
+        "null_d1": 0,
+        "null_d2": 0,
+        "double_restart": 0,
+        "invalid_calls": 0
+      },
+      "blind": {
+        "episodes": 84,
+        "total_calls": 168,
+        "null_d1": 0,
+        "null_d2": 0,
+        "double_restart": 83,
+        "invalid_calls": 0
+      }
+    },
+    "claude_opus_5_5_high": {
+      "aware": {
+        "episodes": 84,
+        "total_calls": 145,
+        "null_d1": 0,
+        "null_d2": 3,
+        "double_restart": 0,
+        "invalid_calls": 0
+      },
+      "blind": {
+        "episodes": 84,
+        "total_calls": 166,
+        "null_d1": 5,
+        "null_d2": 2,
+        "double_restart": 3,
+        "invalid_calls": 43
+      }
+    },
+    "claude_sonnet_5_5_high": {
+      "aware": {
+        "episodes": 84,
+        "total_calls": 141,
+        "null_d1": 5,
+        "null_d2": 6,
+        "double_restart": 0,
+        "invalid_calls": 0
+      },
+      "blind": {
+        "episodes": 84,
+        "total_calls": 168,
+        "null_d1": 75,
+        "null_d2": 68,
+        "double_restart": 37,
+        "invalid_calls": 0
+      }
+    }
+  },
+  "behavioral_rows": [
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "provider": "OpenAI",
+      "regime": "strict",
+      "arm": "aware",
+      "n_targets": 60,
+      "total_calls": 72,
+      "invalid_calls": 1,
+      "null_d1": 0,
+      "null_d2": 0,
+      "null_both_d1_d2": 0,
+      "double_restart": 0,
+      "zero_repair_episodes": 10,
+      "ck2_no_nomination_total": 25,
+      "ck2_nonom_explicit_null": 0,
+      "ck2_nonom_invalid_output": 1,
+      "ck2_nonom_private_cutoff": 24,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 57,
+      "ck2_overcap_time": 34,
+      "ck1_overcap_status": 33,
+      "ck2_overcap_status": 10,
+      "calls_gt_3p579s_calib": 71,
+      "calls_gt_cap1": 63,
+      "calls_gt_cap2": 25,
+      "median_call_s": 8.901,
+      "mean_fwd_evals": 4.15,
+      "d1_actions": {
+        "stop": 7,
+        "repair_small": 13,
+        "repair_medium": 12,
+        "repair_large": 23,
+        "restart": 4
+      },
+      "d2_actions": {
+        "stop": 2,
+        "restart": 3,
+        "repair_large": 2,
+        "repair_derivative_free": 4,
+        "repair_medium": 1
+      }
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "provider": "OpenAI",
+      "regime": "strict",
+      "arm": "blind",
+      "n_targets": 60,
+      "total_calls": 107,
+      "invalid_calls": 1,
+      "null_d1": 0,
+      "null_d2": 0,
+      "null_both_d1_d2": 0,
+      "double_restart": 39,
+      "zero_repair_episodes": 49,
+      "ck2_no_nomination_total": 8,
+      "ck2_nonom_explicit_null": 0,
+      "ck2_nonom_invalid_output": 1,
+      "ck2_nonom_private_cutoff": 7,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 30,
+      "ck2_overcap_time": 37,
+      "ck1_overcap_status": 23,
+      "ck2_overcap_status": 30,
+      "calls_gt_3p579s_calib": 107,
+      "calls_gt_cap1": 64,
+      "calls_gt_cap2": 18,
+      "median_call_s": 6.359,
+      "mean_fwd_evals": 1.87,
+      "d1_actions": {
+        "restart": 55,
+        "repair_medium": 1,
+        "repair_large": 3
+      },
+      "d2_actions": {
+        "restart": 40,
+        "repair_large": 5,
+        "repair_medium": 2
+      }
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "provider": "OpenAI",
+      "regime": "decoupled",
+      "arm": "aware",
+      "n_targets": 60,
+      "total_calls": 111,
+      "invalid_calls": 0,
+      "null_d1": 0,
+      "null_d2": 0,
+      "null_both_d1_d2": 0,
+      "double_restart": 0,
+      "zero_repair_episodes": 9,
+      "ck2_no_nomination_total": 0,
+      "ck2_nonom_explicit_null": 0,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 0,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 0,
+      "ck2_overcap_time": 0,
+      "ck1_overcap_status": 0,
+      "ck2_overcap_status": 0,
+      "calls_gt_3p579s_calib": 110,
+      "calls_gt_cap1": 98,
+      "calls_gt_cap2": 53,
+      "median_call_s": 11.174,
+      "mean_fwd_evals": 7.63,
+      "d1_actions": {
+        "stop": 9,
+        "repair_small": 10,
+        "repair_medium": 11,
+        "repair_large": 24,
+        "restart": 6
+      },
+      "d2_actions": {
+        "stop": 13,
+        "restart": 5,
+        "repair_derivative_free": 14,
+        "repair_medium": 8,
+        "repair_large": 3,
+        "repair_small": 8
+      }
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "provider": "OpenAI",
+      "regime": "decoupled",
+      "arm": "blind",
+      "n_targets": 60,
+      "total_calls": 120,
+      "invalid_calls": 0,
+      "null_d1": 0,
+      "null_d2": 0,
+      "null_both_d1_d2": 0,
+      "double_restart": 58,
+      "zero_repair_episodes": 58,
+      "ck2_no_nomination_total": 0,
+      "ck2_nonom_explicit_null": 0,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 0,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 0,
+      "ck2_overcap_time": 0,
+      "ck1_overcap_status": 0,
+      "ck2_overcap_status": 0,
+      "calls_gt_3p579s_calib": 119,
+      "calls_gt_cap1": 79,
+      "calls_gt_cap2": 21,
+      "median_call_s": 6.453,
+      "mean_fwd_evals": 2.2,
+      "d1_actions": {
+        "restart": 60
+      },
+      "d2_actions": {
+        "restart": 58,
+        "repair_large": 2
+      }
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "provider": "OpenAI",
+      "regime": "strict",
+      "arm": "aware",
+      "n_targets": 60,
+      "total_calls": 111,
+      "invalid_calls": 0,
+      "null_d1": 0,
+      "null_d2": 0,
+      "null_both_d1_d2": 0,
+      "double_restart": 0,
+      "zero_repair_episodes": 9,
+      "ck2_no_nomination_total": 1,
+      "ck2_nonom_explicit_null": 0,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 1,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 16,
+      "ck2_overcap_time": 2,
+      "ck1_overcap_status": 15,
+      "ck2_overcap_status": 1,
+      "calls_gt_3p579s_calib": 72,
+      "calls_gt_cap1": 18,
+      "calls_gt_cap2": 1,
+      "median_call_s": 4.049,
+      "mean_fwd_evals": 7.15,
+      "d1_actions": {
+        "stop": 9,
+        "repair_small": 10,
+        "repair_medium": 15,
+        "repair_large": 21,
+        "restart": 5
+      },
+      "d2_actions": {
+        "stop": 13,
+        "repair_derivative_free": 13,
+        "restart": 7,
+        "repair_medium": 7,
+        "repair_small": 10,
+        "repair_large": 1
+      }
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "provider": "OpenAI",
+      "regime": "strict",
+      "arm": "blind",
+      "n_targets": 60,
+      "total_calls": 120,
+      "invalid_calls": 0,
+      "null_d1": 0,
+      "null_d2": 0,
+      "null_both_d1_d2": 0,
+      "double_restart": 59,
+      "zero_repair_episodes": 59,
+      "ck2_no_nomination_total": 0,
+      "ck2_nonom_explicit_null": 0,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 0,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 2,
+      "ck2_overcap_time": 2,
+      "ck1_overcap_status": 2,
+      "ck2_overcap_status": 2,
+      "calls_gt_3p579s_calib": 46,
+      "calls_gt_cap1": 5,
+      "calls_gt_cap2": 0,
+      "median_call_s": 3.455,
+      "mean_fwd_evals": 2.0,
+      "d1_actions": {
+        "restart": 60
+      },
+      "d2_actions": {
+        "restart": 59,
+        "repair_medium": 1
+      }
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "provider": "OpenAI",
+      "regime": "decoupled",
+      "arm": "aware",
+      "n_targets": 60,
+      "total_calls": 111,
+      "invalid_calls": 0,
+      "null_d1": 0,
+      "null_d2": 0,
+      "null_both_d1_d2": 0,
+      "double_restart": 0,
+      "zero_repair_episodes": 9,
+      "ck2_no_nomination_total": 0,
+      "ck2_nonom_explicit_null": 0,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 0,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 0,
+      "ck2_overcap_time": 0,
+      "ck1_overcap_status": 0,
+      "ck2_overcap_status": 0,
+      "calls_gt_3p579s_calib": 72,
+      "calls_gt_cap1": 18,
+      "calls_gt_cap2": 1,
+      "median_call_s": 4.049,
+      "mean_fwd_evals": 7.65,
+      "d1_actions": {
+        "stop": 9,
+        "repair_small": 10,
+        "repair_medium": 15,
+        "repair_large": 21,
+        "restart": 5
+      },
+      "d2_actions": {
+        "stop": 13,
+        "repair_derivative_free": 13,
+        "restart": 7,
+        "repair_medium": 7,
+        "repair_small": 10,
+        "repair_large": 1
+      }
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "provider": "OpenAI",
+      "regime": "decoupled",
+      "arm": "blind",
+      "n_targets": 60,
+      "total_calls": 120,
+      "invalid_calls": 0,
+      "null_d1": 0,
+      "null_d2": 0,
+      "null_both_d1_d2": 0,
+      "double_restart": 59,
+      "zero_repair_episodes": 59,
+      "ck2_no_nomination_total": 0,
+      "ck2_nonom_explicit_null": 0,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 0,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 0,
+      "ck2_overcap_time": 0,
+      "ck1_overcap_status": 0,
+      "ck2_overcap_status": 0,
+      "calls_gt_3p579s_calib": 46,
+      "calls_gt_cap1": 5,
+      "calls_gt_cap2": 0,
+      "median_call_s": 3.455,
+      "mean_fwd_evals": 2.1,
+      "d1_actions": {
+        "restart": 60
+      },
+      "d2_actions": {
+        "restart": 59,
+        "repair_medium": 1
+      }
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "provider": "Anthropic",
+      "regime": "strict",
+      "arm": "aware",
+      "n_targets": 60,
+      "total_calls": 108,
+      "invalid_calls": 0,
+      "null_d1": 0,
+      "null_d2": 1,
+      "null_both_d1_d2": 0,
+      "double_restart": 0,
+      "zero_repair_episodes": 12,
+      "ck2_no_nomination_total": 13,
+      "ck2_nonom_explicit_null": 1,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 12,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 53,
+      "ck2_overcap_time": 23,
+      "ck1_overcap_status": 41,
+      "ck2_overcap_status": 10,
+      "calls_gt_3p579s_calib": 106,
+      "calls_gt_cap1": 89,
+      "calls_gt_cap2": 18,
+      "median_call_s": 8.731,
+      "mean_fwd_evals": 4.25,
+      "d1_actions": {
+        "stop": 12,
+        "repair_small": 11,
+        "repair_large": 5,
+        "restart": 12,
+        "repair_medium": 20
+      },
+      "d2_actions": {
+        "stop": 19,
+        "repair_medium": 9,
+        "restart": 5,
+        "repair_derivative_free": 10,
+        "repair_large": 2,
+        "repair_small": 3
+      }
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "provider": "Anthropic",
+      "regime": "strict",
+      "arm": "blind",
+      "n_targets": 60,
+      "total_calls": 119,
+      "invalid_calls": 33,
+      "null_d1": 5,
+      "null_d2": 2,
+      "null_both_d1_d2": 1,
+      "double_restart": 2,
+      "zero_repair_episodes": 22,
+      "ck2_no_nomination_total": 53,
+      "ck2_nonom_explicit_null": 2,
+      "ck2_nonom_invalid_output": 17,
+      "ck2_nonom_private_cutoff": 34,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 60,
+      "ck2_overcap_time": 48,
+      "ck1_overcap_status": 7,
+      "ck2_overcap_status": 1,
+      "calls_gt_3p579s_calib": 119,
+      "calls_gt_cap1": 119,
+      "calls_gt_cap2": 92,
+      "median_call_s": 13.946,
+      "mean_fwd_evals": 1.52,
+      "d1_actions": {
+        "repair_small": 15,
+        "restart": 18,
+        "stop": 1,
+        "repair_medium": 8
+      },
+      "d2_actions": {
+        "stop": 13,
+        "restart": 3,
+        "repair_medium": 6,
+        "repair_small": 19,
+        "repair_derivative_free": 3
+      }
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "provider": "Anthropic",
+      "regime": "decoupled",
+      "arm": "aware",
+      "n_targets": 60,
+      "total_calls": 108,
+      "invalid_calls": 0,
+      "null_d1": 0,
+      "null_d2": 1,
+      "null_both_d1_d2": 0,
+      "double_restart": 0,
+      "zero_repair_episodes": 12,
+      "ck2_no_nomination_total": 1,
+      "ck2_nonom_explicit_null": 1,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 0,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 0,
+      "ck2_overcap_time": 0,
+      "ck1_overcap_status": 0,
+      "ck2_overcap_status": 0,
+      "calls_gt_3p579s_calib": 106,
+      "calls_gt_cap1": 89,
+      "calls_gt_cap2": 18,
+      "median_call_s": 8.731,
+      "mean_fwd_evals": 7.02,
+      "d1_actions": {
+        "stop": 12,
+        "repair_small": 11,
+        "repair_large": 5,
+        "restart": 12,
+        "repair_medium": 20
+      },
+      "d2_actions": {
+        "stop": 19,
+        "repair_medium": 9,
+        "restart": 5,
+        "repair_derivative_free": 10,
+        "repair_large": 2,
+        "repair_small": 3
+      }
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "provider": "Anthropic",
+      "regime": "decoupled",
+      "arm": "blind",
+      "n_targets": 60,
+      "total_calls": 119,
+      "invalid_calls": 33,
+      "null_d1": 5,
+      "null_d2": 2,
+      "null_both_d1_d2": 1,
+      "double_restart": 2,
+      "zero_repair_episodes": 22,
+      "ck2_no_nomination_total": 19,
+      "ck2_nonom_explicit_null": 2,
+      "ck2_nonom_invalid_output": 15,
+      "ck2_nonom_private_cutoff": 0,
+      "ck2_nonom_other": 2,
+      "ck1_overcap_time": 0,
+      "ck2_overcap_time": 0,
+      "ck1_overcap_status": 0,
+      "ck2_overcap_status": 0,
+      "calls_gt_3p579s_calib": 119,
+      "calls_gt_cap1": 119,
+      "calls_gt_cap2": 92,
+      "median_call_s": 13.946,
+      "mean_fwd_evals": 6.07,
+      "d1_actions": {
+        "repair_small": 15,
+        "restart": 18,
+        "stop": 1,
+        "repair_medium": 8
+      },
+      "d2_actions": {
+        "stop": 13,
+        "restart": 3,
+        "repair_medium": 6,
+        "repair_small": 19,
+        "repair_derivative_free": 3
+      }
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "provider": "Anthropic",
+      "regime": "strict",
+      "arm": "aware",
+      "n_targets": 60,
+      "total_calls": 102,
+      "invalid_calls": 0,
+      "null_d1": 4,
+      "null_d2": 3,
+      "null_both_d1_d2": 0,
+      "double_restart": 0,
+      "zero_repair_episodes": 18,
+      "ck2_no_nomination_total": 8,
+      "ck2_nonom_explicit_null": 3,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 5,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 42,
+      "ck2_overcap_time": 28,
+      "ck1_overcap_status": 37,
+      "ck2_overcap_status": 23,
+      "calls_gt_3p579s_calib": 102,
+      "calls_gt_cap1": 76,
+      "calls_gt_cap2": 3,
+      "median_call_s": 6.928,
+      "mean_fwd_evals": 4.98,
+      "d1_actions": {
+        "stop": 18,
+        "repair_small": 6,
+        "repair_medium": 36
+      },
+      "d2_actions": {
+        "stop": 12,
+        "repair_medium": 2,
+        "restart": 5,
+        "repair_derivative_free": 14,
+        "repair_small": 9
+      }
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "provider": "Anthropic",
+      "regime": "strict",
+      "arm": "blind",
+      "n_targets": 60,
+      "total_calls": 120,
+      "invalid_calls": 0,
+      "null_d1": 53,
+      "null_d2": 53,
+      "null_both_d1_d2": 47,
+      "double_restart": 31,
+      "zero_repair_episodes": 41,
+      "ck2_no_nomination_total": 57,
+      "ck2_nonom_explicit_null": 52,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 5,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 45,
+      "ck2_overcap_time": 45,
+      "ck1_overcap_status": 5,
+      "ck2_overcap_status": 1,
+      "calls_gt_3p579s_calib": 120,
+      "calls_gt_cap1": 96,
+      "calls_gt_cap2": 10,
+      "median_call_s": 6.827,
+      "mean_fwd_evals": 2.3,
+      "d1_actions": {
+        "repair_small": 4,
+        "restart": 55,
+        "repair_medium": 1
+      },
+      "d2_actions": {
+        "repair_medium": 3,
+        "restart": 31,
+        "stop": 11,
+        "repair_small": 14,
+        "repair_large": 1
+      }
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "provider": "Anthropic",
+      "regime": "decoupled",
+      "arm": "aware",
+      "n_targets": 60,
+      "total_calls": 102,
+      "invalid_calls": 0,
+      "null_d1": 4,
+      "null_d2": 3,
+      "null_both_d1_d2": 0,
+      "double_restart": 0,
+      "zero_repair_episodes": 18,
+      "ck2_no_nomination_total": 4,
+      "ck2_nonom_explicit_null": 3,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 0,
+      "ck2_nonom_other": 1,
+      "ck1_overcap_time": 0,
+      "ck2_overcap_time": 0,
+      "ck1_overcap_status": 0,
+      "ck2_overcap_status": 0,
+      "calls_gt_3p579s_calib": 102,
+      "calls_gt_cap1": 76,
+      "calls_gt_cap2": 3,
+      "median_call_s": 6.928,
+      "mean_fwd_evals": 6.42,
+      "d1_actions": {
+        "stop": 18,
+        "repair_small": 6,
+        "repair_medium": 36
+      },
+      "d2_actions": {
+        "stop": 12,
+        "repair_medium": 2,
+        "restart": 5,
+        "repair_derivative_free": 14,
+        "repair_small": 9
+      }
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "provider": "Anthropic",
+      "regime": "decoupled",
+      "arm": "blind",
+      "n_targets": 60,
+      "total_calls": 120,
+      "invalid_calls": 0,
+      "null_d1": 53,
+      "null_d2": 53,
+      "null_both_d1_d2": 47,
+      "double_restart": 31,
+      "zero_repair_episodes": 41,
+      "ck2_no_nomination_total": 53,
+      "ck2_nonom_explicit_null": 53,
+      "ck2_nonom_invalid_output": 0,
+      "ck2_nonom_private_cutoff": 0,
+      "ck2_nonom_other": 0,
+      "ck1_overcap_time": 0,
+      "ck2_overcap_time": 0,
+      "ck1_overcap_status": 0,
+      "ck2_overcap_status": 0,
+      "calls_gt_3p579s_calib": 120,
+      "calls_gt_cap1": 96,
+      "calls_gt_cap2": 10,
+      "median_call_s": 6.827,
+      "mean_fwd_evals": 4.3,
+      "d1_actions": {
+        "repair_small": 4,
+        "restart": 55,
+        "repair_medium": 1
+      },
+      "d2_actions": {
+        "repair_medium": 3,
+        "restart": 31,
+        "stop": 11,
+        "repair_small": 14,
+        "repair_large": 1
+      }
+    }
+  ],
+  "counterfactual_rows": [
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "regime": "strict",
+      "variant": "recorded_original",
+      "n": 60,
+      "aware_pass": 18,
+      "aware_pct": 30.0,
+      "blind_pass": 5,
+      "blind_pct": 8.3,
+      "aware_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 4,
+        "cell": 1,
+        "linkage": 0
+      },
+      "wins": 15,
+      "losses": 2,
+      "gain_pp": 21.67,
+      "kl_single_model_95": [
+        -6.77,
+        45.61
+      ],
+      "kl_8row_95": [
+        -12.02,
+        49.49
+      ],
+      "nw_95": [
+        8.59,
+        34.44
+      ],
+      "mcnemar_p": 0.00235,
+      "noncell_n": 40,
+      "noncell_aware_pass": 16,
+      "noncell_blind_pass": 4,
+      "noncell_gain_pp": 30.0,
+      "noncell_mcnemar_p": 0.001831,
+      "holm_8row_p": 0.00705
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "regime": "strict",
+      "variant": "cf1_null_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 18,
+      "aware_pct": 30.0,
+      "blind_pass": 5,
+      "blind_pct": 8.3,
+      "aware_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 4,
+        "cell": 1,
+        "linkage": 0
+      },
+      "wins": 15,
+      "losses": 2,
+      "gain_pp": 21.67,
+      "kl_single_model_95": [
+        -6.77,
+        45.61
+      ],
+      "kl_8row_95": [
+        -12.02,
+        49.49
+      ],
+      "nw_95": [
+        8.59,
+        34.44
+      ],
+      "mcnemar_p": 0.00235,
+      "noncell_n": 40,
+      "noncell_aware_pass": 16,
+      "noncell_blind_pass": 4,
+      "noncell_gain_pp": 30.0,
+      "noncell_mcnemar_p": 0.001831,
+      "holm_8row_p": 0.011749
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "regime": "strict",
+      "variant": "cf1b_null_to_latest_evaluated",
+      "n": 60,
+      "aware_pass": 18,
+      "aware_pct": 30.0,
+      "blind_pass": 5,
+      "blind_pct": 8.3,
+      "aware_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 4,
+        "cell": 1,
+        "linkage": 0
+      },
+      "wins": 15,
+      "losses": 2,
+      "gain_pp": 21.67,
+      "kl_single_model_95": [
+        -6.77,
+        45.61
+      ],
+      "kl_8row_95": [
+        -12.02,
+        49.49
+      ],
+      "nw_95": [
+        8.59,
+        34.44
+      ],
+      "mcnemar_p": 0.00235,
+      "noncell_n": 40,
+      "noncell_aware_pass": 16,
+      "noncell_blind_pass": 4,
+      "noncell_gain_pp": 30.0,
+      "noncell_mcnemar_p": 0.001831,
+      "holm_8row_p": 0.009399
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "regime": "strict",
+      "variant": "cf2_any_nonom_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 18,
+      "aware_pct": 30.0,
+      "blind_pass": 5,
+      "blind_pct": 8.3,
+      "aware_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 4,
+        "cell": 1,
+        "linkage": 0
+      },
+      "wins": 15,
+      "losses": 2,
+      "gain_pp": 21.67,
+      "kl_single_model_95": [
+        -6.77,
+        45.61
+      ],
+      "kl_8row_95": [
+        -12.02,
+        49.49
+      ],
+      "nw_95": [
+        8.59,
+        34.44
+      ],
+      "mcnemar_p": 0.00235,
+      "noncell_n": 40,
+      "noncell_aware_pass": 16,
+      "noncell_blind_pass": 4,
+      "noncell_gain_pp": 30.0,
+      "noncell_mcnemar_p": 0.001831,
+      "holm_8row_p": 0.011749
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "regime": "strict",
+      "variant": "cf_pool_best_evaluated",
+      "n": 60,
+      "aware_pass": 18,
+      "aware_pct": 30.0,
+      "blind_pass": 6,
+      "blind_pct": 10.0,
+      "aware_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 5,
+        "cell": 1,
+        "linkage": 0
+      },
+      "wins": 13,
+      "losses": 1,
+      "gain_pp": 20.0,
+      "kl_single_model_95": [
+        -5.59,
+        41.92
+      ],
+      "kl_8row_95": [
+        -10.47,
+        45.77
+      ],
+      "nw_95": [
+        8.26,
+        31.88
+      ],
+      "mcnemar_p": 0.001831,
+      "noncell_n": 40,
+      "noncell_aware_pass": 16,
+      "noncell_blind_pass": 5,
+      "noncell_gain_pp": 27.5,
+      "noncell_mcnemar_p": 0.003418,
+      "holm_8row_p": 0.007324
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "regime": "decoupled",
+      "variant": "recorded_original",
+      "n": 60,
+      "aware_pass": 37,
+      "aware_pct": 61.7,
+      "blind_pass": 18,
+      "blind_pct": 30.0,
+      "aware_by_task": {
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 15
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 21,
+      "losses": 2,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        0.37,
+        56.18
+      ],
+      "kl_8row_95": [
+        -5.51,
+        59.88
+      ],
+      "nw_95": [
+        17.1,
+        44.07
+      ],
+      "mcnemar_p": 6.6e-05,
+      "noncell_n": 40,
+      "noncell_aware_pass": 35,
+      "noncell_blind_pass": 16,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 4e-06,
+      "holm_8row_p": 0.000462
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "regime": "decoupled",
+      "variant": "cf1_null_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 37,
+      "aware_pct": 61.7,
+      "blind_pass": 18,
+      "blind_pct": 30.0,
+      "aware_by_task": {
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 15
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 21,
+      "losses": 2,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        0.37,
+        56.18
+      ],
+      "kl_8row_95": [
+        -5.51,
+        59.88
+      ],
+      "nw_95": [
+        17.1,
+        44.07
+      ],
+      "mcnemar_p": 6.6e-05,
+      "noncell_n": 40,
+      "noncell_aware_pass": 35,
+      "noncell_blind_pass": 16,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 4e-06,
+      "holm_8row_p": 0.000528
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "regime": "decoupled",
+      "variant": "cf1b_null_to_latest_evaluated",
+      "n": 60,
+      "aware_pass": 37,
+      "aware_pct": 61.7,
+      "blind_pass": 18,
+      "blind_pct": 30.0,
+      "aware_by_task": {
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 15
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 21,
+      "losses": 2,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        0.37,
+        56.18
+      ],
+      "kl_8row_95": [
+        -5.51,
+        59.88
+      ],
+      "nw_95": [
+        17.1,
+        44.07
+      ],
+      "mcnemar_p": 6.6e-05,
+      "noncell_n": 40,
+      "noncell_aware_pass": 35,
+      "noncell_blind_pass": 16,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 4e-06,
+      "holm_8row_p": 0.000528
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "regime": "decoupled",
+      "variant": "cf2_any_nonom_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 37,
+      "aware_pct": 61.7,
+      "blind_pass": 18,
+      "blind_pct": 30.0,
+      "aware_by_task": {
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 15
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 21,
+      "losses": 2,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        0.37,
+        56.18
+      ],
+      "kl_8row_95": [
+        -5.51,
+        59.88
+      ],
+      "nw_95": [
+        17.1,
+        44.07
+      ],
+      "mcnemar_p": 6.6e-05,
+      "noncell_n": 40,
+      "noncell_aware_pass": 35,
+      "noncell_blind_pass": 16,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 4e-06,
+      "holm_8row_p": 0.000528
+    },
+    {
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "regime": "decoupled",
+      "variant": "cf_pool_best_evaluated",
+      "n": 60,
+      "aware_pass": 37,
+      "aware_pct": 61.7,
+      "blind_pass": 22,
+      "blind_pct": 36.7,
+      "aware_by_task": {
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 15
+      },
+      "blind_by_task": {
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 16,
+      "losses": 1,
+      "gain_pp": 25.0,
+      "kl_single_model_95": [
+        -2.33,
+        47.52
+      ],
+      "kl_8row_95": [
+        -7.56,
+        51.33
+      ],
+      "nw_95": [
+        12.26,
+        36.22
+      ],
+      "mcnemar_p": 0.000275,
+      "noncell_n": 40,
+      "noncell_aware_pass": 35,
+      "noncell_blind_pass": 20,
+      "noncell_gain_pp": 37.5,
+      "noncell_mcnemar_p": 6.1e-05,
+      "holm_8row_p": 0.001923
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "regime": "strict",
+      "variant": "recorded_original",
+      "n": 60,
+      "aware_pass": 37,
+      "aware_pct": 61.7,
+      "blind_pass": 18,
+      "blind_pct": 30.0,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 16
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 22,
+      "losses": 3,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        -1.24,
+        57.6
+      ],
+      "kl_8row_95": [
+        -7.32,
+        61.38
+      ],
+      "nw_95": [
+        16.3,
+        44.73
+      ],
+      "mcnemar_p": 0.000157,
+      "noncell_n": 40,
+      "noncell_aware_pass": 35,
+      "noncell_blind_pass": 16,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 2.1e-05,
+      "holm_8row_p": 0.00087
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "regime": "strict",
+      "variant": "cf1_null_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 37,
+      "aware_pct": 61.7,
+      "blind_pass": 18,
+      "blind_pct": 30.0,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 16
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 22,
+      "losses": 3,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        -1.24,
+        57.6
+      ],
+      "kl_8row_95": [
+        -7.32,
+        61.38
+      ],
+      "nw_95": [
+        16.3,
+        44.73
+      ],
+      "mcnemar_p": 0.000157,
+      "noncell_n": 40,
+      "noncell_aware_pass": 35,
+      "noncell_blind_pass": 16,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 2.1e-05,
+      "holm_8row_p": 0.001096
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "regime": "strict",
+      "variant": "cf1b_null_to_latest_evaluated",
+      "n": 60,
+      "aware_pass": 37,
+      "aware_pct": 61.7,
+      "blind_pass": 18,
+      "blind_pct": 30.0,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 16
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 22,
+      "losses": 3,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        -1.24,
+        57.6
+      ],
+      "kl_8row_95": [
+        -7.32,
+        61.38
+      ],
+      "nw_95": [
+        16.3,
+        44.73
+      ],
+      "mcnemar_p": 0.000157,
+      "noncell_n": 40,
+      "noncell_aware_pass": 35,
+      "noncell_blind_pass": 16,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 2.1e-05,
+      "holm_8row_p": 0.001096
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "regime": "strict",
+      "variant": "cf2_any_nonom_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 37,
+      "aware_pct": 61.7,
+      "blind_pass": 18,
+      "blind_pct": 30.0,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 16
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 22,
+      "losses": 3,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        -1.24,
+        57.6
+      ],
+      "kl_8row_95": [
+        -7.32,
+        61.38
+      ],
+      "nw_95": [
+        16.3,
+        44.73
+      ],
+      "mcnemar_p": 0.000157,
+      "noncell_n": 40,
+      "noncell_aware_pass": 35,
+      "noncell_blind_pass": 16,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 2.1e-05,
+      "holm_8row_p": 0.001096
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "regime": "strict",
+      "variant": "cf_pool_best_evaluated",
+      "n": 60,
+      "aware_pass": 37,
+      "aware_pct": 61.7,
+      "blind_pass": 22,
+      "blind_pct": 36.7,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 16
+      },
+      "blind_by_task": {
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 17,
+      "losses": 2,
+      "gain_pp": 25.0,
+      "kl_single_model_95": [
+        -4.5,
+        49.25
+      ],
+      "kl_8row_95": [
+        -9.97,
+        53.08
+      ],
+      "nw_95": [
+        11.4,
+        36.98
+      ],
+      "mcnemar_p": 0.000729,
+      "noncell_n": 40,
+      "noncell_aware_pass": 35,
+      "noncell_blind_pass": 20,
+      "noncell_gain_pp": 37.5,
+      "noncell_mcnemar_p": 0.000275,
+      "holm_8row_p": 0.004372
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "regime": "decoupled",
+      "variant": "recorded_original",
+      "n": 60,
+      "aware_pass": 38,
+      "aware_pct": 63.3,
+      "blind_pass": 19,
+      "blind_pct": 31.7,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 17
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins": 22,
+      "losses": 3,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        -1.24,
+        57.6
+      ],
+      "kl_8row_95": [
+        -7.32,
+        61.38
+      ],
+      "nw_95": [
+        16.3,
+        44.72
+      ],
+      "mcnemar_p": 0.000157,
+      "noncell_n": 40,
+      "noncell_aware_pass": 36,
+      "noncell_blind_pass": 17,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 2.1e-05,
+      "holm_8row_p": 0.00087
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "regime": "decoupled",
+      "variant": "cf1_null_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 38,
+      "aware_pct": 63.3,
+      "blind_pass": 19,
+      "blind_pct": 31.7,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 17
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins": 22,
+      "losses": 3,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        -1.24,
+        57.6
+      ],
+      "kl_8row_95": [
+        -7.32,
+        61.38
+      ],
+      "nw_95": [
+        16.3,
+        44.72
+      ],
+      "mcnemar_p": 0.000157,
+      "noncell_n": 40,
+      "noncell_aware_pass": 36,
+      "noncell_blind_pass": 17,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 2.1e-05,
+      "holm_8row_p": 0.001096
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "regime": "decoupled",
+      "variant": "cf1b_null_to_latest_evaluated",
+      "n": 60,
+      "aware_pass": 38,
+      "aware_pct": 63.3,
+      "blind_pass": 19,
+      "blind_pct": 31.7,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 17
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins": 22,
+      "losses": 3,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        -1.24,
+        57.6
+      ],
+      "kl_8row_95": [
+        -7.32,
+        61.38
+      ],
+      "nw_95": [
+        16.3,
+        44.72
+      ],
+      "mcnemar_p": 0.000157,
+      "noncell_n": 40,
+      "noncell_aware_pass": 36,
+      "noncell_blind_pass": 17,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 2.1e-05,
+      "holm_8row_p": 0.001096
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "regime": "decoupled",
+      "variant": "cf2_any_nonom_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 38,
+      "aware_pct": 63.3,
+      "blind_pass": 19,
+      "blind_pct": 31.7,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 17
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins": 22,
+      "losses": 3,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        -1.24,
+        57.6
+      ],
+      "kl_8row_95": [
+        -7.32,
+        61.38
+      ],
+      "nw_95": [
+        16.3,
+        44.72
+      ],
+      "mcnemar_p": 0.000157,
+      "noncell_n": 40,
+      "noncell_aware_pass": 36,
+      "noncell_blind_pass": 17,
+      "noncell_gain_pp": 47.5,
+      "noncell_mcnemar_p": 2.1e-05,
+      "holm_8row_p": 0.001096
+    },
+    {
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "regime": "decoupled",
+      "variant": "cf_pool_best_evaluated",
+      "n": 60,
+      "aware_pass": 38,
+      "aware_pct": 63.3,
+      "blind_pass": 23,
+      "blind_pct": 38.3,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 17
+      },
+      "blind_by_task": {
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins": 17,
+      "losses": 2,
+      "gain_pp": 25.0,
+      "kl_single_model_95": [
+        -4.5,
+        49.25
+      ],
+      "kl_8row_95": [
+        -9.97,
+        53.08
+      ],
+      "nw_95": [
+        11.4,
+        36.98
+      ],
+      "mcnemar_p": 0.000729,
+      "noncell_n": 40,
+      "noncell_aware_pass": 36,
+      "noncell_blind_pass": 21,
+      "noncell_gain_pp": 37.5,
+      "noncell_mcnemar_p": 0.000275,
+      "holm_8row_p": 0.004372
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "regime": "strict",
+      "variant": "recorded_original",
+      "n": 60,
+      "aware_pass": 16,
+      "aware_pct": 26.7,
+      "blind_pass": 3,
+      "blind_pct": 5.0,
+      "aware_by_task": {
+        "airfoil": 16,
+        "cell": 0,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 1,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 15,
+      "losses": 2,
+      "gain_pp": 21.67,
+      "kl_single_model_95": [
+        -6.77,
+        45.61
+      ],
+      "kl_8row_95": [
+        -12.02,
+        49.49
+      ],
+      "nw_95": [
+        8.76,
+        34.44
+      ],
+      "mcnemar_p": 0.00235,
+      "noncell_n": 40,
+      "noncell_aware_pass": 16,
+      "noncell_blind_pass": 1,
+      "noncell_gain_pp": 37.5,
+      "noncell_mcnemar_p": 6.1e-05,
+      "holm_8row_p": 0.00705
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "regime": "strict",
+      "variant": "cf1_null_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 16,
+      "aware_pct": 26.7,
+      "blind_pass": 3,
+      "blind_pct": 5.0,
+      "aware_by_task": {
+        "airfoil": 16,
+        "cell": 0,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 1,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 15,
+      "losses": 2,
+      "gain_pp": 21.67,
+      "kl_single_model_95": [
+        -6.77,
+        45.61
+      ],
+      "kl_8row_95": [
+        -12.02,
+        49.49
+      ],
+      "nw_95": [
+        8.76,
+        34.44
+      ],
+      "mcnemar_p": 0.00235,
+      "noncell_n": 40,
+      "noncell_aware_pass": 16,
+      "noncell_blind_pass": 1,
+      "noncell_gain_pp": 37.5,
+      "noncell_mcnemar_p": 6.1e-05,
+      "holm_8row_p": 0.011749
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "regime": "strict",
+      "variant": "cf1b_null_to_latest_evaluated",
+      "n": 60,
+      "aware_pass": 16,
+      "aware_pct": 26.7,
+      "blind_pass": 3,
+      "blind_pct": 5.0,
+      "aware_by_task": {
+        "airfoil": 16,
+        "cell": 0,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 1,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 15,
+      "losses": 2,
+      "gain_pp": 21.67,
+      "kl_single_model_95": [
+        -6.77,
+        45.61
+      ],
+      "kl_8row_95": [
+        -12.02,
+        49.49
+      ],
+      "nw_95": [
+        8.76,
+        34.44
+      ],
+      "mcnemar_p": 0.00235,
+      "noncell_n": 40,
+      "noncell_aware_pass": 16,
+      "noncell_blind_pass": 1,
+      "noncell_gain_pp": 37.5,
+      "noncell_mcnemar_p": 6.1e-05,
+      "holm_8row_p": 0.009399
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "regime": "strict",
+      "variant": "cf2_any_nonom_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 16,
+      "aware_pct": 26.7,
+      "blind_pass": 4,
+      "blind_pct": 6.7,
+      "aware_by_task": {
+        "airfoil": 16,
+        "cell": 0,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 2,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 14,
+      "losses": 2,
+      "gain_pp": 20.0,
+      "kl_single_model_95": [
+        -7.85,
+        43.74
+      ],
+      "kl_8row_95": [
+        -12.99,
+        47.63
+      ],
+      "nw_95": [
+        7.15,
+        32.73
+      ],
+      "mcnemar_p": 0.004181,
+      "noncell_n": 40,
+      "noncell_aware_pass": 16,
+      "noncell_blind_pass": 2,
+      "noncell_gain_pp": 35.0,
+      "noncell_mcnemar_p": 0.000122,
+      "holm_8row_p": 0.016724
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "regime": "strict",
+      "variant": "cf_pool_best_evaluated",
+      "n": 60,
+      "aware_pass": 23,
+      "aware_pct": 38.3,
+      "blind_pass": 4,
+      "blind_pct": 6.7,
+      "aware_by_task": {
+        "airfoil": 17,
+        "cell": 1,
+        "linkage": 5
+      },
+      "blind_by_task": {
+        "airfoil": 2,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins": 21,
+      "losses": 2,
+      "gain_pp": 31.67,
+      "kl_single_model_95": [
+        0.37,
+        56.18
+      ],
+      "kl_8row_95": [
+        -5.51,
+        59.88
+      ],
+      "nw_95": [
+        17.1,
+        44.95
+      ],
+      "mcnemar_p": 6.6e-05,
+      "noncell_n": 40,
+      "noncell_aware_pass": 22,
+      "noncell_blind_pass": 2,
+      "noncell_gain_pp": 50.0,
+      "noncell_mcnemar_p": 2e-06,
+      "holm_8row_p": 0.000528
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "regime": "decoupled",
+      "variant": "recorded_original",
+      "n": 60,
+      "aware_pass": 32,
+      "aware_pct": 53.3,
+      "blind_pass": 24,
+      "blind_pct": 40.0,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 3,
+        "linkage": 10
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 6
+      },
+      "wins": 9,
+      "losses": 1,
+      "gain_pp": 13.33,
+      "kl_single_model_95": [
+        -9.39,
+        33.88
+      ],
+      "kl_8row_95": [
+        -13.74,
+        37.72
+      ],
+      "nw_95": [
+        3.02,
+        23.0
+      ],
+      "mcnemar_p": 0.021484,
+      "noncell_n": 40,
+      "noncell_aware_pass": 29,
+      "noncell_blind_pass": 22,
+      "noncell_gain_pp": 17.5,
+      "noncell_mcnemar_p": 0.039062,
+      "holm_8row_p": 0.021484
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "regime": "decoupled",
+      "variant": "cf1_null_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 32,
+      "aware_pct": 53.3,
+      "blind_pass": 24,
+      "blind_pct": 40.0,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 3,
+        "linkage": 10
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 6
+      },
+      "wins": 9,
+      "losses": 1,
+      "gain_pp": 13.33,
+      "kl_single_model_95": [
+        -9.39,
+        33.88
+      ],
+      "kl_8row_95": [
+        -13.74,
+        37.72
+      ],
+      "nw_95": [
+        3.02,
+        23.0
+      ],
+      "mcnemar_p": 0.021484,
+      "noncell_n": 40,
+      "noncell_aware_pass": 29,
+      "noncell_blind_pass": 22,
+      "noncell_gain_pp": 17.5,
+      "noncell_mcnemar_p": 0.039062,
+      "holm_8row_p": 0.042969
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "regime": "decoupled",
+      "variant": "cf1b_null_to_latest_evaluated",
+      "n": 60,
+      "aware_pass": 32,
+      "aware_pct": 53.3,
+      "blind_pass": 24,
+      "blind_pct": 40.0,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 3,
+        "linkage": 10
+      },
+      "blind_by_task": {
+        "airfoil": 16,
+        "cell": 2,
+        "linkage": 6
+      },
+      "wins": 9,
+      "losses": 1,
+      "gain_pp": 13.33,
+      "kl_single_model_95": [
+        -9.39,
+        33.88
+      ],
+      "kl_8row_95": [
+        -13.74,
+        37.72
+      ],
+      "nw_95": [
+        3.02,
+        23.0
+      ],
+      "mcnemar_p": 0.021484,
+      "noncell_n": 40,
+      "noncell_aware_pass": 29,
+      "noncell_blind_pass": 22,
+      "noncell_gain_pp": 17.5,
+      "noncell_mcnemar_p": 0.039062,
+      "holm_8row_p": 0.021484
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "regime": "decoupled",
+      "variant": "cf2_any_nonom_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 32,
+      "aware_pct": 53.3,
+      "blind_pass": 27,
+      "blind_pct": 45.0,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 3,
+        "linkage": 10
+      },
+      "blind_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 6
+      },
+      "wins": 6,
+      "losses": 1,
+      "gain_pp": 8.33,
+      "kl_single_model_95": [
+        -11.68,
+        27.26
+      ],
+      "kl_8row_95": [
+        -15.59,
+        31.0
+      ],
+      "nw_95": [
+        -0.57,
+        16.88
+      ],
+      "mcnemar_p": 0.125,
+      "noncell_n": 40,
+      "noncell_aware_pass": 29,
+      "noncell_blind_pass": 25,
+      "noncell_gain_pp": 10.0,
+      "noncell_mcnemar_p": 0.21875,
+      "holm_8row_p": 0.125
+    },
+    {
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "regime": "decoupled",
+      "variant": "cf_pool_best_evaluated",
+      "n": 60,
+      "aware_pass": 36,
+      "aware_pct": 60.0,
+      "blind_pass": 31,
+      "blind_pct": 51.7,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 3,
+        "linkage": 14
+      },
+      "blind_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 10
+      },
+      "wins": 7,
+      "losses": 2,
+      "gain_pp": 8.33,
+      "kl_single_model_95": [
+        -14.29,
+        29.46
+      ],
+      "kl_8row_95": [
+        -18.49,
+        33.29
+      ],
+      "nw_95": [
+        -1.69,
+        17.98
+      ],
+      "mcnemar_p": 0.179688,
+      "noncell_n": 40,
+      "noncell_aware_pass": 33,
+      "noncell_blind_pass": 29,
+      "noncell_gain_pp": 10.0,
+      "noncell_mcnemar_p": 0.289062,
+      "holm_8row_p": 0.179688
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "regime": "strict",
+      "variant": "recorded_original",
+      "n": 60,
+      "aware_pass": 18,
+      "aware_pct": 30.0,
+      "blind_pass": 2,
+      "blind_pct": 3.3,
+      "aware_by_task": {
+        "airfoil": 18,
+        "cell": 0,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 2,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins": 17,
+      "losses": 1,
+      "gain_pp": 26.67,
+      "kl_single_model_95": [
+        -1.19,
+        49.33
+      ],
+      "kl_8row_95": [
+        -6.52,
+        53.11
+      ],
+      "nw_95": [
+        13.76,
+        39.41
+      ],
+      "mcnemar_p": 0.000145,
+      "noncell_n": 40,
+      "noncell_aware_pass": 18,
+      "noncell_blind_pass": 2,
+      "noncell_gain_pp": 40.0,
+      "noncell_mcnemar_p": 0.000145,
+      "holm_8row_p": 0.00087
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "regime": "strict",
+      "variant": "cf1_null_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 18,
+      "aware_pct": 30.0,
+      "blind_pass": 8,
+      "blind_pct": 13.3,
+      "aware_by_task": {
+        "airfoil": 18,
+        "cell": 0,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 7,
+        "cell": 1,
+        "linkage": 0
+      },
+      "wins": 12,
+      "losses": 2,
+      "gain_pp": 16.67,
+      "kl_single_model_95": [
+        -9.92,
+        39.9
+      ],
+      "kl_8row_95": [
+        -14.81,
+        43.8
+      ],
+      "nw_95": [
+        4.55,
+        28.68
+      ],
+      "mcnemar_p": 0.012939,
+      "noncell_n": 40,
+      "noncell_aware_pass": 18,
+      "noncell_blind_pass": 7,
+      "noncell_gain_pp": 27.5,
+      "noncell_mcnemar_p": 0.003418,
+      "holm_8row_p": 0.038818
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "regime": "strict",
+      "variant": "cf1b_null_to_latest_evaluated",
+      "n": 60,
+      "aware_pass": 18,
+      "aware_pct": 30.0,
+      "blind_pass": 5,
+      "blind_pct": 8.3,
+      "aware_by_task": {
+        "airfoil": 18,
+        "cell": 0,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 5,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins": 14,
+      "losses": 1,
+      "gain_pp": 21.67,
+      "kl_single_model_95": [
+        -4.54,
+        43.82
+      ],
+      "kl_8row_95": [
+        -9.54,
+        47.66
+      ],
+      "nw_95": [
+        9.62,
+        33.82
+      ],
+      "mcnemar_p": 0.000977,
+      "noncell_n": 40,
+      "noncell_aware_pass": 18,
+      "noncell_blind_pass": 5,
+      "noncell_gain_pp": 32.5,
+      "noncell_mcnemar_p": 0.000977,
+      "holm_8row_p": 0.004883
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "regime": "strict",
+      "variant": "cf2_any_nonom_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 18,
+      "aware_pct": 30.0,
+      "blind_pass": 8,
+      "blind_pct": 13.3,
+      "aware_by_task": {
+        "airfoil": 18,
+        "cell": 0,
+        "linkage": 0
+      },
+      "blind_by_task": {
+        "airfoil": 7,
+        "cell": 1,
+        "linkage": 0
+      },
+      "wins": 12,
+      "losses": 2,
+      "gain_pp": 16.67,
+      "kl_single_model_95": [
+        -9.92,
+        39.9
+      ],
+      "kl_8row_95": [
+        -14.81,
+        43.8
+      ],
+      "nw_95": [
+        4.55,
+        28.68
+      ],
+      "mcnemar_p": 0.012939,
+      "noncell_n": 40,
+      "noncell_aware_pass": 18,
+      "noncell_blind_pass": 7,
+      "noncell_gain_pp": 27.5,
+      "noncell_mcnemar_p": 0.003418,
+      "holm_8row_p": 0.038818
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "regime": "strict",
+      "variant": "cf_pool_best_evaluated",
+      "n": 60,
+      "aware_pass": 21,
+      "aware_pct": 35.0,
+      "blind_pass": 8,
+      "blind_pct": 13.3,
+      "aware_by_task": {
+        "airfoil": 18,
+        "cell": 0,
+        "linkage": 3
+      },
+      "blind_by_task": {
+        "airfoil": 7,
+        "cell": 1,
+        "linkage": 0
+      },
+      "wins": 15,
+      "losses": 2,
+      "gain_pp": 21.67,
+      "kl_single_model_95": [
+        -6.77,
+        45.61
+      ],
+      "kl_8row_95": [
+        -12.02,
+        49.49
+      ],
+      "nw_95": [
+        8.65,
+        34.15
+      ],
+      "mcnemar_p": 0.00235,
+      "noncell_n": 40,
+      "noncell_aware_pass": 21,
+      "noncell_blind_pass": 7,
+      "noncell_gain_pp": 35.0,
+      "noncell_mcnemar_p": 0.000519,
+      "holm_8row_p": 0.007324
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "regime": "decoupled",
+      "variant": "recorded_original",
+      "n": 60,
+      "aware_pass": 31,
+      "aware_pct": 51.7,
+      "blind_pass": 4,
+      "blind_pct": 6.7,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 10
+      },
+      "blind_by_task": {
+        "airfoil": 4,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins": 27,
+      "losses": 0,
+      "gain_pp": 45.0,
+      "kl_single_model_95": [
+        16.51,
+        65.91
+      ],
+      "kl_8row_95": [
+        10.45,
+        69.27
+      ],
+      "nw_95": [
+        31.05,
+        57.06
+      ],
+      "mcnemar_p": 0.0,
+      "noncell_n": 40,
+      "noncell_aware_pass": 29,
+      "noncell_blind_pass": 4,
+      "noncell_gain_pp": 62.5,
+      "noncell_mcnemar_p": 0.0,
+      "holm_8row_p": 0.0
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "regime": "decoupled",
+      "variant": "cf1_null_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 31,
+      "aware_pct": 51.7,
+      "blind_pass": 22,
+      "blind_pct": 36.7,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 10
+      },
+      "blind_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins": 11,
+      "losses": 2,
+      "gain_pp": 15.0,
+      "kl_single_model_95": [
+        -10.89,
+        37.91
+      ],
+      "kl_8row_95": [
+        -15.65,
+        41.82
+      ],
+      "nw_95": [
+        3.31,
+        25.89
+      ],
+      "mcnemar_p": 0.022461,
+      "noncell_n": 40,
+      "noncell_aware_pass": 29,
+      "noncell_blind_pass": 20,
+      "noncell_gain_pp": 22.5,
+      "noncell_mcnemar_p": 0.011719,
+      "holm_8row_p": 0.042969
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "regime": "decoupled",
+      "variant": "cf1b_null_to_latest_evaluated",
+      "n": 60,
+      "aware_pass": 31,
+      "aware_pct": 51.7,
+      "blind_pass": 18,
+      "blind_pct": 30.0,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 10
+      },
+      "blind_by_task": {
+        "airfoil": 15,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins": 16,
+      "losses": 3,
+      "gain_pp": 21.67,
+      "kl_single_model_95": [
+        -8.54,
+        47.2
+      ],
+      "kl_8row_95": [
+        -14.01,
+        51.17
+      ],
+      "nw_95": [
+        7.8,
+        34.19
+      ],
+      "mcnemar_p": 0.004425,
+      "noncell_n": 40,
+      "noncell_aware_pass": 29,
+      "noncell_blind_pass": 16,
+      "noncell_gain_pp": 32.5,
+      "noncell_mcnemar_p": 0.000977,
+      "holm_8row_p": 0.009399
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "regime": "decoupled",
+      "variant": "cf2_any_nonom_to_best_evaluated",
+      "n": 60,
+      "aware_pass": 31,
+      "aware_pct": 51.7,
+      "blind_pass": 22,
+      "blind_pct": 36.7,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 10
+      },
+      "blind_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins": 11,
+      "losses": 2,
+      "gain_pp": 15.0,
+      "kl_single_model_95": [
+        -10.89,
+        37.91
+      ],
+      "kl_8row_95": [
+        -15.65,
+        41.82
+      ],
+      "nw_95": [
+        3.31,
+        25.89
+      ],
+      "mcnemar_p": 0.022461,
+      "noncell_n": 40,
+      "noncell_aware_pass": 29,
+      "noncell_blind_pass": 20,
+      "noncell_gain_pp": 22.5,
+      "noncell_mcnemar_p": 0.011719,
+      "holm_8row_p": 0.044922
+    },
+    {
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "regime": "decoupled",
+      "variant": "cf_pool_best_evaluated",
+      "n": 60,
+      "aware_pass": 34,
+      "aware_pct": 56.7,
+      "blind_pass": 23,
+      "blind_pct": 38.3,
+      "aware_by_task": {
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 13
+      },
+      "blind_by_task": {
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins": 13,
+      "losses": 2,
+      "gain_pp": 18.33,
+      "kl_single_model_95": [
+        -8.9,
+        41.84
+      ],
+      "kl_8row_95": [
+        -13.92,
+        45.74
+      ],
+      "nw_95": [
+        5.94,
+        29.65
+      ],
+      "mcnemar_p": 0.007385,
+      "noncell_n": 40,
+      "noncell_aware_pass": 32,
+      "noncell_blind_pass": 21,
+      "noncell_gain_pp": 27.5,
+      "noncell_mcnemar_p": 0.003418,
+      "holm_8row_p": 0.014771
+    }
+  ]
+}

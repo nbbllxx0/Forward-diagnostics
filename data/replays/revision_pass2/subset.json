@@ -1,0 +1,54 @@
+{
+  "metrics": {
+    "verified_handoff_rate": 0.3333,
+    "paired_verified_handoff_gain": -0.1667,
+    "decision_failure_and_timeout_rate": 0.6667
+  },
+  "per_dataset": {
+    "airfoil": {
+      "verified_handoff_rate": 1.0,
+      "paired_verified_handoff_gain": 0.0,
+      "paired_verified_handoff_gain_vs_masked": 1.0,
+      "decision_failure_and_timeout_rate": 0.0
+    },
+    "cell": {
+      "verified_handoff_rate": 0.0,
+      "paired_verified_handoff_gain": 0.0,
+      "paired_verified_handoff_gain_vs_masked": 0.0,
+      "decision_failure_and_timeout_rate": 1.0
+    },
+    "linkage": {
+      "verified_handoff_rate": 0.0,
+      "paired_verified_handoff_gain": -0.5,
+      "paired_verified_handoff_gain_vs_masked": 0.0,
+      "decision_failure_and_timeout_rate": 1.0
+    }
+  },
+  "comparators": {
+    "numerical_2step": {
+      "metrics": {
+        "verified_handoff_rate": 0.5,
+        "paired_verified_handoff_gain": 0.0,
+        "decision_failure_and_timeout_rate": 0.0
+      },
+      "notes": "Registered 2-step numerical trust-region controller."
+    },
+    "multistart_numerical_ceiling": {
+      "metrics": {
+        "verified_handoff_rate": 0.6667,
+        "paired_verified_handoff_gain": 0.1667,
+        "decision_failure_and_timeout_rate": 0.0
+      },
+      "notes": "Deterministic time-matched multi-start numerical ceiling inside higher cap."
+    },
+    "gpt6_astra_medium_decoupled_aware": {
+      "metrics": {
+        "verified_handoff_rate": 0.5833,
+        "paired_verified_handoff_gain": 0.0833,
+        "decision_failure_and_timeout_rate": 0.0
+      },
+      "notes": "Best tested LLM agent configuration (latency-decoupled 2-decision regime)."
+    }
+  },
+  "notes": "Deterministic revision analysis (subset mode, n=12 targets, zero LLM calls, elapsed=54.3s). Primary metrics reflect registered GPT-6.1-Sol strict higher-cap aware arm vs numerical comparator (aware-vs-masked gain=+33.33 pp)."
+}

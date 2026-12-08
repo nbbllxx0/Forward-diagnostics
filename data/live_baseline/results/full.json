@@ -1,0 +1,41 @@
+{
+  "metrics": {
+    "Verified handoff rate by cost cap": 0.3,
+    "Paired verified-handoff gain": 21.666666666666668,
+    "Witness attainability and demonstrated recoverability": 0.3103448275862069,
+    "Independent-check and handoff failure rates": 0.28,
+    "Decision evidence on discordant cases": 1.0,
+    "Repeatability at fixed anchors": 0.4,
+    "End-to-end deployment cost and study effort": 0.20359882750017277
+  },
+  "per_dataset": {
+    "airfoil": {
+      "Verified handoff rate by cost cap": 0.8,
+      "Paired verified-handoff gain": 60.0,
+      "Witness attainability and demonstrated recoverability": 1.0,
+      "Independent-check and handoff failure rates": 0.0,
+      "Decision evidence on discordant cases": "NA: no aggregated high-cap aware\u2013blind evidence for this scope",
+      "Repeatability at fixed anchors": 1.0,
+      "End-to-end deployment cost and study effort": 0.1420160200001798
+    },
+    "cell": {
+      "Verified handoff rate by cost cap": 0.1,
+      "Paired verified-handoff gain": 5.0,
+      "Witness attainability and demonstrated recoverability": 0.15789473684210525,
+      "Independent-check and handoff failure rates": 0.75,
+      "Decision evidence on discordant cases": "NA: no aggregated high-cap aware\u2013blind evidence for this scope",
+      "Repeatability at fixed anchors": 0.0,
+      "End-to-end deployment cost and study effort": 0.21431980249993407
+    },
+    "linkage": {
+      "Verified handoff rate by cost cap": 0.0,
+      "Paired verified-handoff gain": 0.0,
+      "Witness attainability and demonstrated recoverability": 0.5555555555555556,
+      "Independent-check and handoff failure rates": 1.0,
+      "Decision evidence on discordant cases": "NA: no aggregated high-cap aware\u2013blind evidence for this scope",
+      "Repeatability at fixed anchors": 0.2,
+      "End-to-end deployment cost and study effort": 0.2800380683331848
+    }
+  },
+  "notes": "Estimation at the higher cap. Paired gain is aware minus blind in percentage points. Cost is median serialized active minutes for aware deployment prefixes. The detailed scores report both caps, all arms, coverage, costs and denominators."
+}

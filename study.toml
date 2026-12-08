@@ -1,0 +1,39 @@
+[study]
+cap_multiplier = 1.5
+opportunities = 2
+pilot_targets_per_task = 4
+confirmation_targets = 60
+pilot_max_model_calls = 3
+practical_margin = 0.10
+
+[airfoil]
+incidence = 3.0
+forward_panels = 128
+checker_panels = [256, 384]
+reference_forward_error = 0.015
+reference_checker_error = 0.001
+checker_CL_resolution_limit = 0.002
+equation_residual_limit = 1e-9
+
+[cell]
+raster_resolution = 52
+checker_resolutions = [24, 42]
+poisson = 0.30
+
+[models]
+cli = "C:/Users/nbbll/AppData/Local/OpenAI/Codex/bin/5449c1f0f26f1f98/codex.exe"
+cli_version = "codex-cli 0.167.0-alpha.3.2"
+repair = "gpt-6.1-sol"
+repair_effort = "high"
+recipe = "gpt-6-astra"
+recipe_effort = "low"
+timeout_seconds = 60
+
+[controller]
+probe_fraction = 0.04
+regularization = 0.05
+minimum_agreement = 0.10
+good_agreement = 0.65
+stop_residual = 0.60
+maximum_condition = 10000.0
+radii = [0.10, 0.22, 0.40]

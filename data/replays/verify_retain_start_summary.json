@@ -1,0 +1,829 @@
+{
+  "elapsed_s": 11.138,
+  "gpu_min": 0,
+  "llm_calls": 0,
+  "shared_starts_passing": 18,
+  "shared_starts_passing_by_task": {
+    "airfoil": 16,
+    "cell": 2,
+    "linkage": 0
+  },
+  "rows": [
+    {
+      "regime": "strict_measured_with_start_check",
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "preserved_starts": 18,
+      "aware_total": 19,
+      "masked_total": 19,
+      "aware_new_repairs_of_42": 1,
+      "masked_new_repairs_of_42": 1,
+      "aware_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 1
+      },
+      "masked_new_by_task": {
+        "airfoil": 1,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 1,
+      "losses_vs_masked": 1,
+      "gain_vs_masked_pp": 0.0,
+      "kl95_vs_masked_pp": [
+        -13.51,
+        13.51
+      ],
+      "mcnemar_p_vs_masked": 1.0,
+      "gain_vs_start_pp": 1.67,
+      "kl95_vs_start_pp": [
+        -8.73,
+        13.51
+      ],
+      "mcnemar_p_vs_start": 1.0
+    },
+    {
+      "regime": "strict_measured_with_start_check",
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "preserved_starts": 18,
+      "aware_total": 37,
+      "masked_total": 24,
+      "aware_new_repairs_of_42": 19,
+      "masked_new_repairs_of_42": 6,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 0,
+        "linkage": 16
+      },
+      "masked_new_by_task": {
+        "airfoil": 4,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins_vs_masked": 16,
+      "losses_vs_masked": 3,
+      "gain_vs_masked_pp": 21.67,
+      "kl95_vs_masked_pp": [
+        -8.54,
+        47.2
+      ],
+      "mcnemar_p_vs_masked": 0.004425048828125,
+      "gain_vs_start_pp": 31.67,
+      "kl95_vs_start_pp": [
+        5.98,
+        52.85
+      ],
+      "mcnemar_p_vs_start": 3.814697265625e-06
+    },
+    {
+      "regime": "strict_measured_with_start_check",
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "preserved_starts": 18,
+      "aware_total": 20,
+      "masked_total": 18,
+      "aware_new_repairs_of_42": 2,
+      "masked_new_repairs_of_42": 0,
+      "aware_new_by_task": {
+        "airfoil": 2,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 2,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 3.33,
+      "kl95_vs_masked_pp": [
+        -8.65,
+        16.82
+      ],
+      "mcnemar_p_vs_masked": 0.5,
+      "gain_vs_start_pp": 3.33,
+      "kl95_vs_start_pp": [
+        -8.65,
+        16.82
+      ],
+      "mcnemar_p_vs_start": 0.5
+    },
+    {
+      "regime": "strict_measured_with_start_check",
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "preserved_starts": 18,
+      "aware_total": 20,
+      "masked_total": 19,
+      "aware_new_repairs_of_42": 2,
+      "masked_new_repairs_of_42": 1,
+      "aware_new_by_task": {
+        "airfoil": 2,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 1,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 2,
+      "losses_vs_masked": 1,
+      "gain_vs_masked_pp": 1.67,
+      "kl95_vs_masked_pp": [
+        -13.43,
+        16.82
+      ],
+      "mcnemar_p_vs_masked": 1.0,
+      "gain_vs_start_pp": 3.33,
+      "kl95_vs_start_pp": [
+        -8.65,
+        16.82
+      ],
+      "mcnemar_p_vs_start": 0.5
+    },
+    {
+      "regime": "strict_measured_with_start_check",
+      "model_key": "gemini4_hydrogen_medium",
+      "label": "Gemini 4 Hydrogen (medium)",
+      "preserved_starts": 18,
+      "aware_total": 18,
+      "masked_total": 18,
+      "aware_new_repairs_of_42": 0,
+      "masked_new_repairs_of_42": 0,
+      "aware_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 0,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 0.0,
+      "kl95_vs_masked_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_masked": 1.0,
+      "gain_vs_start_pp": 0.0,
+      "kl95_vs_start_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_start": 1.0
+    },
+    {
+      "regime": "strict_measured_with_start_check",
+      "model_key": "gemini4_neon_low",
+      "label": "Gemini 4 Neon (low)",
+      "preserved_starts": 18,
+      "aware_total": 18,
+      "masked_total": 18,
+      "aware_new_repairs_of_42": 0,
+      "masked_new_repairs_of_42": 0,
+      "aware_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 0,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 0.0,
+      "kl95_vs_masked_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_masked": 1.0,
+      "gain_vs_start_pp": 0.0,
+      "kl95_vs_start_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_start": 1.0
+    },
+    {
+      "regime": "common_6.9s_orig_reserve_with_start_check",
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "preserved_starts": 18,
+      "aware_total": 18,
+      "masked_total": 18,
+      "aware_new_repairs_of_42": 0,
+      "masked_new_repairs_of_42": 0,
+      "aware_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 0,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 0.0,
+      "kl95_vs_masked_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_masked": 1.0,
+      "gain_vs_start_pp": 0.0,
+      "kl95_vs_start_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_start": 1.0
+    },
+    {
+      "regime": "common_6.9s_orig_reserve_with_start_check",
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "preserved_starts": 18,
+      "aware_total": 18,
+      "masked_total": 18,
+      "aware_new_repairs_of_42": 0,
+      "masked_new_repairs_of_42": 0,
+      "aware_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 0,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 0.0,
+      "kl95_vs_masked_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_masked": 1.0,
+      "gain_vs_start_pp": 0.0,
+      "kl95_vs_start_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_start": 1.0
+    },
+    {
+      "regime": "common_6.9s_orig_reserve_with_start_check",
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "preserved_starts": 18,
+      "aware_total": 18,
+      "masked_total": 18,
+      "aware_new_repairs_of_42": 0,
+      "masked_new_repairs_of_42": 0,
+      "aware_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 0,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 0.0,
+      "kl95_vs_masked_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_masked": 1.0,
+      "gain_vs_start_pp": 0.0,
+      "kl95_vs_start_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_start": 1.0
+    },
+    {
+      "regime": "common_6.9s_orig_reserve_with_start_check",
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "preserved_starts": 18,
+      "aware_total": 18,
+      "masked_total": 18,
+      "aware_new_repairs_of_42": 0,
+      "masked_new_repairs_of_42": 0,
+      "aware_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 0,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 0.0,
+      "kl95_vs_masked_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_masked": 1.0,
+      "gain_vs_start_pp": 0.0,
+      "kl95_vs_start_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_start": 1.0
+    },
+    {
+      "regime": "common_6.9s_orig_reserve_with_start_check",
+      "model_key": "gemini4_hydrogen_medium",
+      "label": "Gemini 4 Hydrogen (medium)",
+      "preserved_starts": 18,
+      "aware_total": 18,
+      "masked_total": 18,
+      "aware_new_repairs_of_42": 0,
+      "masked_new_repairs_of_42": 0,
+      "aware_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 0,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 0.0,
+      "kl95_vs_masked_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_masked": 1.0,
+      "gain_vs_start_pp": 0.0,
+      "kl95_vs_start_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_start": 1.0
+    },
+    {
+      "regime": "common_6.9s_orig_reserve_with_start_check",
+      "model_key": "gemini4_neon_low",
+      "label": "Gemini 4 Neon (low)",
+      "preserved_starts": 18,
+      "aware_total": 18,
+      "masked_total": 18,
+      "aware_new_repairs_of_42": 0,
+      "masked_new_repairs_of_42": 0,
+      "aware_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 0,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 0,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 0.0,
+      "kl95_vs_masked_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_masked": 1.0,
+      "gain_vs_start_pp": 0.0,
+      "kl95_vs_start_pp": [
+        -8.73,
+        8.73
+      ],
+      "mcnemar_p_vs_start": 1.0
+    },
+    {
+      "regime": "common_6.9s_matched_reserve_with_start_check",
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "preserved_starts": 18,
+      "aware_total": 28,
+      "masked_total": 24,
+      "aware_new_repairs_of_42": 10,
+      "masked_new_repairs_of_42": 6,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 0,
+        "linkage": 7
+      },
+      "masked_new_by_task": {
+        "airfoil": 4,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins_vs_masked": 7,
+      "losses_vs_masked": 3,
+      "gain_vs_masked_pp": 6.67,
+      "kl95_vs_masked_pp": [
+        -17.19,
+        29.22
+      ],
+      "mcnemar_p_vs_masked": 0.34375,
+      "gain_vs_start_pp": 16.67,
+      "kl95_vs_start_pp": [
+        -3.72,
+        35.97
+      ],
+      "mcnemar_p_vs_start": 0.001953125
+    },
+    {
+      "regime": "common_6.9s_matched_reserve_with_start_check",
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "preserved_starts": 18,
+      "aware_total": 30,
+      "masked_total": 24,
+      "aware_new_repairs_of_42": 12,
+      "masked_new_repairs_of_42": 6,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 0,
+        "linkage": 9
+      },
+      "masked_new_by_task": {
+        "airfoil": 4,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins_vs_masked": 9,
+      "losses_vs_masked": 3,
+      "gain_vs_masked_pp": 10.0,
+      "kl95_vs_masked_pp": [
+        -15.6,
+        33.56
+      ],
+      "mcnemar_p_vs_masked": 0.14599609375,
+      "gain_vs_start_pp": 20.0,
+      "kl95_vs_start_pp": [
+        -1.82,
+        39.98
+      ],
+      "mcnemar_p_vs_start": 0.00048828125
+    },
+    {
+      "regime": "common_6.9s_matched_reserve_with_start_check",
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "preserved_starts": 18,
+      "aware_total": 21,
+      "masked_total": 24,
+      "aware_new_repairs_of_42": 3,
+      "masked_new_repairs_of_42": 6,
+      "aware_new_by_task": {
+        "airfoil": 2,
+        "cell": 0,
+        "linkage": 1
+      },
+      "masked_new_by_task": {
+        "airfoil": 2,
+        "cell": 0,
+        "linkage": 4
+      },
+      "wins_vs_masked": 1,
+      "losses_vs_masked": 4,
+      "gain_vs_masked_pp": -5.0,
+      "kl95_vs_masked_pp": [
+        -22.38,
+        12.8
+      ],
+      "mcnemar_p_vs_masked": 0.375,
+      "gain_vs_start_pp": 5.0,
+      "kl95_vs_start_pp": [
+        -8.41,
+        19.72
+      ],
+      "mcnemar_p_vs_start": 0.25
+    },
+    {
+      "regime": "common_6.9s_matched_reserve_with_start_check",
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "preserved_starts": 18,
+      "aware_total": 21,
+      "masked_total": 19,
+      "aware_new_repairs_of_42": 3,
+      "masked_new_repairs_of_42": 1,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 0,
+        "linkage": 0
+      },
+      "masked_new_by_task": {
+        "airfoil": 1,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 2,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 3.33,
+      "kl95_vs_masked_pp": [
+        -8.65,
+        16.82
+      ],
+      "mcnemar_p_vs_masked": 0.5,
+      "gain_vs_start_pp": 5.0,
+      "kl95_vs_start_pp": [
+        -8.41,
+        19.72
+      ],
+      "mcnemar_p_vs_start": 0.25
+    },
+    {
+      "regime": "common_6.9s_matched_reserve_with_start_check",
+      "model_key": "gemini4_hydrogen_medium",
+      "label": "Gemini 4 Hydrogen (medium)",
+      "preserved_starts": 18,
+      "aware_total": 32,
+      "masked_total": 25,
+      "aware_new_repairs_of_42": 14,
+      "masked_new_repairs_of_42": 7,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 0,
+        "linkage": 11
+      },
+      "masked_new_by_task": {
+        "airfoil": 4,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins_vs_masked": 10,
+      "losses_vs_masked": 3,
+      "gain_vs_masked_pp": 11.67,
+      "kl95_vs_masked_pp": [
+        -14.72,
+        35.64
+      ],
+      "mcnemar_p_vs_masked": 0.09228515625,
+      "gain_vs_start_pp": 23.33,
+      "kl95_vs_start_pp": [
+        0.24,
+        43.82
+      ],
+      "mcnemar_p_vs_start": 0.0001220703125
+    },
+    {
+      "regime": "common_6.9s_matched_reserve_with_start_check",
+      "model_key": "gemini4_neon_low",
+      "label": "Gemini 4 Neon (low)",
+      "preserved_starts": 18,
+      "aware_total": 31,
+      "masked_total": 25,
+      "aware_new_repairs_of_42": 13,
+      "masked_new_repairs_of_42": 7,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 0,
+        "linkage": 10
+      },
+      "masked_new_by_task": {
+        "airfoil": 4,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins_vs_masked": 9,
+      "losses_vs_masked": 3,
+      "gain_vs_masked_pp": 10.0,
+      "kl95_vs_masked_pp": [
+        -15.6,
+        33.56
+      ],
+      "mcnemar_p_vs_masked": 0.14599609375,
+      "gain_vs_start_pp": 21.67,
+      "kl95_vs_start_pp": [
+        -0.81,
+        41.92
+      ],
+      "mcnemar_p_vs_start": 0.000244140625
+    },
+    {
+      "regime": "cutoff_suspended_with_start_check",
+      "model_key": "gpt61_sol_high",
+      "label": "GPT-6.1-Sol (high)",
+      "preserved_starts": 18,
+      "aware_total": 37,
+      "masked_total": 24,
+      "aware_new_repairs_of_42": 19,
+      "masked_new_repairs_of_42": 6,
+      "aware_new_by_task": {
+        "airfoil": 4,
+        "cell": 0,
+        "linkage": 15
+      },
+      "masked_new_by_task": {
+        "airfoil": 4,
+        "cell": 2,
+        "linkage": 0
+      },
+      "wins_vs_masked": 15,
+      "losses_vs_masked": 2,
+      "gain_vs_masked_pp": 21.67,
+      "kl95_vs_masked_pp": [
+        -6.77,
+        45.61
+      ],
+      "mcnemar_p_vs_masked": 0.002349853515625,
+      "gain_vs_start_pp": 31.67,
+      "kl95_vs_start_pp": [
+        5.98,
+        52.85
+      ],
+      "mcnemar_p_vs_start": 3.814697265625e-06
+    },
+    {
+      "regime": "cutoff_suspended_with_start_check",
+      "model_key": "gpt6_astra_medium",
+      "label": "GPT-6-Astra (medium)",
+      "preserved_starts": 18,
+      "aware_total": 38,
+      "masked_total": 25,
+      "aware_new_repairs_of_42": 20,
+      "masked_new_repairs_of_42": 7,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 0,
+        "linkage": 17
+      },
+      "masked_new_by_task": {
+        "airfoil": 4,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins_vs_masked": 16,
+      "losses_vs_masked": 3,
+      "gain_vs_masked_pp": 21.67,
+      "kl95_vs_masked_pp": [
+        -8.54,
+        47.2
+      ],
+      "mcnemar_p_vs_masked": 0.004425048828125,
+      "gain_vs_start_pp": 33.33,
+      "kl95_vs_start_pp": [
+        7.21,
+        54.57
+      ],
+      "mcnemar_p_vs_start": 1.9073486328125e-06
+    },
+    {
+      "regime": "cutoff_suspended_with_start_check",
+      "model_key": "claude_opus_5_5_high",
+      "label": "Claude Opus 5.5 (high)",
+      "preserved_starts": 18,
+      "aware_total": 32,
+      "masked_total": 27,
+      "aware_new_repairs_of_42": 14,
+      "masked_new_repairs_of_42": 9,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 1,
+        "linkage": 10
+      },
+      "masked_new_by_task": {
+        "airfoil": 3,
+        "cell": 0,
+        "linkage": 6
+      },
+      "wins_vs_masked": 6,
+      "losses_vs_masked": 1,
+      "gain_vs_masked_pp": 8.33,
+      "kl95_vs_masked_pp": [
+        -11.68,
+        27.26
+      ],
+      "mcnemar_p_vs_masked": 0.125,
+      "gain_vs_start_pp": 23.33,
+      "kl95_vs_start_pp": [
+        0.24,
+        43.82
+      ],
+      "mcnemar_p_vs_start": 0.0001220703125
+    },
+    {
+      "regime": "cutoff_suspended_with_start_check",
+      "model_key": "claude_sonnet_5_5_high",
+      "label": "Claude Sonnet 5.5 (high)",
+      "preserved_starts": 18,
+      "aware_total": 31,
+      "masked_total": 19,
+      "aware_new_repairs_of_42": 13,
+      "masked_new_repairs_of_42": 1,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 0,
+        "linkage": 10
+      },
+      "masked_new_by_task": {
+        "airfoil": 1,
+        "cell": 0,
+        "linkage": 0
+      },
+      "wins_vs_masked": 12,
+      "losses_vs_masked": 0,
+      "gain_vs_masked_pp": 20.0,
+      "kl95_vs_masked_pp": [
+        -1.82,
+        39.98
+      ],
+      "mcnemar_p_vs_masked": 0.00048828125,
+      "gain_vs_start_pp": 21.67,
+      "kl95_vs_start_pp": [
+        -0.81,
+        41.92
+      ],
+      "mcnemar_p_vs_start": 0.000244140625
+    },
+    {
+      "regime": "cutoff_suspended_with_start_check",
+      "model_key": "gemini4_hydrogen_medium",
+      "label": "Gemini 4 Hydrogen (medium)",
+      "preserved_starts": 18,
+      "aware_total": 34,
+      "masked_total": 25,
+      "aware_new_repairs_of_42": 16,
+      "masked_new_repairs_of_42": 7,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 0,
+        "linkage": 13
+      },
+      "masked_new_by_task": {
+        "airfoil": 4,
+        "cell": 2,
+        "linkage": 1
+      },
+      "wins_vs_masked": 12,
+      "losses_vs_masked": 3,
+      "gain_vs_masked_pp": 15.0,
+      "kl95_vs_masked_pp": [
+        -12.81,
+        39.66
+      ],
+      "mcnemar_p_vs_masked": 0.03515625,
+      "gain_vs_start_pp": 26.67,
+      "kl95_vs_start_pp": [
+        2.45,
+        47.53
+      ],
+      "mcnemar_p_vs_start": 3.0517578125e-05
+    },
+    {
+      "regime": "cutoff_suspended_with_start_check",
+      "model_key": "gemini4_neon_low",
+      "label": "Gemini 4 Neon (low)",
+      "preserved_starts": 18,
+      "aware_total": 38,
+      "masked_total": 26,
+      "aware_new_repairs_of_42": 20,
+      "masked_new_repairs_of_42": 8,
+      "aware_new_by_task": {
+        "airfoil": 3,
+        "cell": 1,
+        "linkage": 16
+      },
+      "masked_new_by_task": {
+        "airfoil": 4,
+        "cell": 2,
+        "linkage": 2
+      },
+      "wins_vs_masked": 14,
+      "losses_vs_masked": 2,
+      "gain_vs_masked_pp": 20.0,
+      "kl95_vs_masked_pp": [
+        -7.85,
+        43.74
+      ],
+      "mcnemar_p_vs_masked": 0.004180908203125,
+      "gain_vs_start_pp": 33.33,
+      "kl95_vs_start_pp": [
+        7.21,
+        54.57
+      ],
+      "mcnemar_p_vs_start": 1.9073486328125e-06
+    }
+  ]
+}

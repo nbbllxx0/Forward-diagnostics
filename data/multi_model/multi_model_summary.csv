@@ -1,0 +1,13 @@
+model_key,label,provider,regime,median_call_s,aware_pass_60,aware_pct,blind_pass_60,blind_pct,aware_airfoil_20,aware_cell_20,aware_linkage_20,blind_airfoil_20,blind_cell_20,blind_linkage_20,aware_vs_blind_pp,aware_vs_blind_ci_lo,aware_vs_blind_ci_hi,aware_vs_num_pp,aware_vs_num_ci_lo,aware_vs_num_ci_hi,aware_vs_lrn_pp,aware_vs_lrn_ci_lo,aware_vs_lrn_ci_hi
+gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,strict,7.11,18,30.0,5,8.3,16,2,0,4,1,0,21.67,-6.77,45.61,-21.67,-43.82,4.54,-18.33,-39.98,6.6
+gpt61_sol_high,GPT-6.1-Sol (high),OpenAI,decoupled,7.11,37,61.7,18,30.0,20,2,15,16,2,0,31.67,0.37,56.18,10.0,-6.89,27.26,13.33,-5.43,31.75
+gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,strict,3.63,37,61.7,18,30.0,19,2,16,16,2,0,31.67,-1.24,57.6,10.0,-6.89,27.26,13.33,-5.43,31.75
+gpt6_astra_medium,GPT-6-Astra (medium),OpenAI,decoupled,3.63,38,63.3,19,31.7,19,2,17,16,2,1,31.67,-1.24,57.6,11.67,-6.2,29.54,15.0,-4.61,33.89
+claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,strict,11.29,16,26.7,3,5.0,16,0,0,1,2,0,21.67,-6.77,45.61,-25.0,-45.69,-1.33,-21.67,-45.61,6.77
+claude_opus_5_5_high,Claude Opus 5.5 (high),Anthropic,decoupled,11.29,32,53.3,24,40.0,19,3,10,16,2,6,13.33,-9.39,33.88,1.67,-16.5,19.64,5.0,-15.6,24.8
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,strict,7.0,18,30.0,2,3.3,18,0,0,2,0,0,26.67,-1.19,49.33,-21.67,-41.92,0.81,-18.33,-41.84,8.9
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),Anthropic,decoupled,7.0,31,51.7,4,6.7,19,2,10,4,0,0,45.0,16.51,65.91,0.0,-19.4,19.4,3.33,-18.5,24.56
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,strict,16.6,9,15.0,3,5.0,9,0,0,3,0,0,10.0,-10.98,29.54,-36.67,-57.93,-9.75,-33.33,-54.57,-7.21
+gemini4_hydrogen_medium,Gemini 4 Hydrogen (medium),Google,decoupled,16.6,34,56.7,19,31.7,19,2,13,16,2,1,25.0,-6.22,50.78,5.0,-12.8,22.38,8.33,-11.68,27.26
+gemini4_neon_low,Gemini 4 Neon (low),Google,strict,15.86,7,11.7,2,3.3,7,0,0,2,0,0,8.33,-14.29,29.46,-40.0,-61.19,-12.39,-36.67,-57.93,-9.75
+gemini4_neon_low,Gemini 4 Neon (low),Google,decoupled,15.86,38,63.3,20,33.3,19,3,16,16,2,2,30.0,-0.88,54.48,11.67,-6.2,29.54,15.0,-4.61,33.89

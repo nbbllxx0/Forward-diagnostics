@@ -1,0 +1,539 @@
+{
+ "purpose": "Zero-model-call replays for the latency-decoupling (PE-11) and worked-case (PE-14, PE-19) figures.",
+ "llm_calls": 0,
+ "upfront_start_check": {
+  "totals": {
+   "aware": 19,
+   "blind": 19
+  },
+  "failing_start_by_task": {
+   "aware": {
+    "airfoil": 1,
+    "cell": 0,
+    "linkage": 0
+   },
+   "blind": {
+    "airfoil": 1,
+    "cell": 0,
+    "linkage": 0
+   }
+  },
+  "starts_verified_by_task": {
+   "airfoil": 16,
+   "cell": 2,
+   "linkage": 0
+  },
+  "check_charge_s": {
+   "airfoil": 0.017722800010233186,
+   "cell": 0.40958200000750367,
+   "linkage": 0.0001480999926570803
+  },
+  "discordance": {
+   "live/airfoil": {
+    "aware": 16,
+    "masked": 4,
+    "aware_only": 13,
+    "masked_only": 1
+   },
+   "live/cell": {
+    "aware": 2,
+    "masked": 1,
+    "aware_only": 2,
+    "masked_only": 1
+   },
+   "live/linkage": {
+    "aware": 0,
+    "masked": 0,
+    "aware_only": 0,
+    "masked_only": 0
+   },
+   "upfront/airfoil": {
+    "aware": 17,
+    "masked": 17,
+    "aware_only": 1,
+    "masked_only": 1
+   },
+   "upfront/cell": {
+    "aware": 2,
+    "masked": 2,
+    "aware_only": 0,
+    "masked_only": 0
+   },
+   "upfront/linkage": {
+    "aware": 0,
+    "masked": 0,
+    "aware_only": 0,
+    "masked_only": 0
+   }
+  },
+  "masked_cell_pass_lost": {
+   "blind_charged_s": 12.214,
+   "cap_s": 12.5245,
+   "check_charge_s": 0.40958
+  }
+ },
+ "rib_cell": {
+  "target_id": "target-022",
+  "label": "Axial-dominant strips 2",
+  "raster_n": 52,
+  "pixel_pitch": 0.019230769230769232,
+  "probe_fraction": 0.04,
+  "target": [
+   0.12859393124889035,
+   0.1282713404831885,
+   0.03223961151063654
+  ],
+  "tolerance": 0.01,
+  "start": {
+   "widths": [
+    0.10227075456877627,
+    0.10889965611197924,
+    0.035,
+    0.12
+   ],
+   "forward": [
+    0.1572377615033116,
+    0.15723776150331237,
+    0.0570780784057262
+   ],
+   "forward_scaled_error": 2.8966421020123865,
+   "independent": [
+    0.13918233179896605,
+    0.14504612320749016,
+    0.052182799061402524
+   ],
+   "independent_status": "property_or_path_failure"
+  },
+  "probes": [
+   {
+    "strip": 1,
+    "width_before": 0.10227075456877627,
+    "width_after": 0.10567075456877627,
+    "step": 0.0034000000000000002,
+    "pixels_changed": 0,
+    "response": [
+     0.1572377615033116,
+     0.15723776150331237,
+     0.0570780784057262
+    ],
+    "response_change": 0.0
+   },
+   {
+    "strip": 2,
+    "width_before": 0.10889965611197924,
+    "width_after": 0.11229965611197924,
+    "step": 0.0034000000000000002,
+    "pixels_changed": 0,
+    "response": [
+     0.1572377615033116,
+     0.15723776150331237,
+     0.0570780784057262
+    ],
+    "response_change": 0.0
+   },
+   {
+    "strip": 3,
+    "width_before": 0.035,
+    "width_after": 0.038400000000000004,
+    "step": 0.0034000000000000002,
+    "pixels_changed": 0,
+    "response": [
+     0.1572377615033116,
+     0.15723776150331237,
+     0.0570780784057262
+    ],
+    "response_change": 0.0
+   },
+   {
+    "strip": 4,
+    "width_before": 0.12,
+    "width_after": 0.1166,
+    "step": -0.0034000000000000002,
+    "pixels_changed": 0,
+    "response": [
+     0.1572377615033116,
+     0.15723776150331237,
+     0.0570780784057262
+    ],
+    "response_change": 0.0
+   }
+  ],
+  "reference": {
+   "widths": [
+    0.1019456898758333,
+    0.10159736830800152,
+    0.04388265088859072,
+    0.03848162635842349
+   ],
+   "forward": [
+    0.143780536881659,
+    0.14378053688165915,
+    0.03296497421393704
+   ],
+   "forward_scaled_error": 1.5509196398470648,
+   "independent": [
+    0.12859393124889035,
+    0.1282713404831885,
+    0.03223961151063654
+   ],
+   "independent_error": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "guard": [
+    0.0004025336647091038,
+    0.0003973287253526969,
+    0.0002467634121787396
+   ],
+   "independent_status": "verified_pass"
+  }
+ },
+ "linkage": {
+  "tolerance": 0.015,
+  "transmission_limits": [
+   25,
+   155
+  ],
+  "index_angles_degrees": [
+   0,
+   30,
+   60,
+   90,
+   120,
+   150,
+   180,
+   210,
+   240,
+   270,
+   300,
+   330
+  ],
+  "misses": [
+   {
+    "target_id": "target-043",
+    "family": "low",
+    "numerical": {
+     "geometry": [
+      0.12094558720206136,
+      0.9746273988289375,
+      0.7902372900453691,
+      0.270823323015063,
+      -0.08673896136534864
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.022674416368746644,
+     "transmission": [
+      58.63976612160073,
+      78.09152293747252
+     ]
+    },
+    "replay": {
+     "route": "restart",
+     "geometry": [
+      0.11999825276545421,
+      0.8793547417575133,
+      0.7529724162753941,
+      0.31590133492414135,
+      -0.06824714545996585
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.016893413955217946,
+     "transmission": [
+      64.7049608092115,
+      86.28358509819772
+     ]
+    },
+    "recovered": false
+   },
+   {
+    "target_id": "target-044",
+    "family": "low",
+    "numerical": {
+     "geometry": [
+      0.12161866014381309,
+      0.9519107027577597,
+      0.8558908334523909,
+      0.28424532746907344,
+      0.22076234587515142
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.01950394622685206,
+     "transmission": [
+      57.848729445242355,
+      76.49045188631946
+     ]
+    },
+    "replay": {
+     "route": "restart",
+     "geometry": [
+      0.12712332071781446,
+      0.7927854192290118,
+      0.862,
+      0.38104389735318595,
+      0.2011402240620318
+     ],
+     "status": "verified_pass",
+     "error": 0.014926890005346005,
+     "transmission": [
+      63.509706246260265,
+      85.75600832817715
+     ]
+    },
+    "recovered": true
+   },
+   {
+    "target_id": "target-046",
+    "family": "low",
+    "numerical": {
+     "geometry": [
+      0.1211935144192614,
+      1.052764623410226,
+      0.6396878216355116,
+      0.4759065952305645,
+      -0.2093439011766722
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.025719742763959212,
+     "transmission": [
+      56.407138236598534,
+      78.85080572898619
+     ]
+    },
+    "replay": {
+     "route": "restart",
+     "geometry": [
+      0.12350087684794768,
+      1.0592813606492397,
+      0.7049440162102896,
+      0.445705046375773,
+      -0.23397096952614804
+     ],
+     "status": "verified_pass",
+     "error": 0.011422260519686622,
+     "transmission": [
+      55.27332563285348,
+      76.17919067364026
+     ]
+    },
+    "recovered": true
+   },
+   {
+    "target_id": "target-050",
+    "family": "low",
+    "numerical": {
+     "geometry": [
+      0.12836055659995274,
+      0.9661384031562741,
+      0.571687942765161,
+      0.7176889590981678,
+      0.22505775408972828
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.016754738749130773,
+     "transmission": [
+      63.05875867745544,
+      90.67154370200231
+     ]
+    },
+    "replay": {
+     "route": "restart",
+     "geometry": [
+      0.1301255940326025,
+      1.0781826632504319,
+      0.862,
+      0.6916496058770834,
+      0.0401402650990309
+     ],
+     "status": "verified_pass",
+     "error": 0.0051439770700974115,
+     "transmission": [
+      51.82545406808167,
+      70.24270214925524
+     ]
+    },
+    "recovered": true
+   },
+   {
+    "target_id": "target-051",
+    "family": "high",
+    "numerical": {
+     "geometry": [
+      0.21188686352294395,
+      0.7767167686390577,
+      0.95,
+      0.51173564697178,
+      -0.3198672856871483
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.03288415281716545,
+     "transmission": [
+      53.168455912911476,
+      88.55871324679804
+     ]
+    },
+    "replay": {
+     "route": "restart",
+     "geometry": [
+      0.20245692215028468,
+      0.7913763380473025,
+      0.6582031706157718,
+      0.5880847913895852,
+      -0.1541403676808767
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.02511774172467472,
+     "transmission": [
+      66.0177119058859,
+      111.7712034904664
+     ]
+    },
+    "recovered": false
+   },
+   {
+    "target_id": "target-052",
+    "family": "high",
+    "numerical": {
+     "geometry": [
+      0.22760369729371724,
+      0.7767167686390591,
+      0.7669042727682978,
+      0.49728679563522016,
+      -0.18543842169078895
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.03608383422622852,
+     "transmission": [
+      60.046213150018815,
+      105.36076858571862
+     ]
+    },
+    "replay": {
+     "route": "restart",
+     "geometry": [
+      0.2177904776999345,
+      0.8511115659735492,
+      0.6379999999999797,
+      0.5085282764546957,
+      -0.09814329202393451
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.015530461993181997,
+     "transmission": [
+      61.41712322284967,
+      108.88876318260156
+     ]
+    },
+    "recovered": false
+   },
+   {
+    "target_id": "target-054",
+    "family": "high",
+    "numerical": {
+     "geometry": [
+      0.2212934835801952,
+      0.8420170474837595,
+      0.6733238923077506,
+      0.25,
+      0.12328148673747386
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.048523778238802114,
+     "transmission": [
+      60.63838976075125,
+      106.87743381513314
+     ]
+    },
+    "replay": {
+     "route": "restart",
+     "geometry": [
+      0.22117835952691026,
+      0.8865530689969434,
+      0.5887150519986115,
+      0.2568352311200023,
+      0.1205617125381862
+     ],
+     "status": "verified_pass",
+     "error": 0.0012972123238512122,
+     "transmission": [
+      59.741612862712124,
+      110.09907586097798
+     ]
+    },
+    "recovered": true
+   },
+   {
+    "target_id": "target-055",
+    "family": "high",
+    "numerical": {
+     "geometry": [
+      0.2366008570732406,
+      0.9149239413046019,
+      0.609759664879512,
+      0.7145514555322952,
+      0.30491181994810257
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.028140629917239222,
+     "transmission": [
+      55.86454033384989,
+      106.68185329312715
+     ]
+    },
+    "replay": {
+     "route": "restart",
+     "geometry": [
+      0.23524651197854,
+      1.0062389362232782,
+      0.7914296043873363,
+      0.6746421404064878,
+      0.1867490862394443
+     ],
+     "status": "verified_pass",
+     "error": 0.009717679636837976,
+     "transmission": [
+      48.56472026752606,
+      85.9300341062715
+     ]
+    },
+    "recovered": true
+   },
+   {
+    "target_id": "target-056",
+    "family": "high",
+    "numerical": {
+     "geometry": [
+      0.22864960659517317,
+      1.1,
+      0.6413679954577797,
+      0.5532603038041922,
+      -0.21724037468335378
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.04478026398613394,
+     "transmission": [
+      43.33094910159627,
+      85.45655770090765
+     ]
+    },
+    "replay": {
+     "route": "restart",
+     "geometry": [
+      0.22231167867247037,
+      1.0584007544854321,
+      0.6379999999999951,
+      0.5823519553680996,
+      -0.18282813173105417
+     ],
+     "status": "property_or_path_failure",
+     "error": 0.022623320979171895,
+     "transmission": [
+      46.91844098975241,
+      88.59091036045139
+     ]
+    },
+    "recovered": false
+   }
+  ]
+ }
+}

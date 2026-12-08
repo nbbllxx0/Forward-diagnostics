@@ -1,0 +1,59 @@
+{
+  "metrics": {
+    "verified_handoff_rate": 0.3,
+    "paired_verified_handoff_gain": 21.67,
+    "decision_failure_and_timeout_rate": 0.85
+  },
+  "per_dataset": {
+    "airfoil": {
+      "verified_handoff_rate": 0.8,
+      "paired_verified_handoff_gain": 60.0,
+      "decision_failure_and_timeout_rate": 0.55
+    },
+    "cell": {
+      "verified_handoff_rate": 0.1,
+      "paired_verified_handoff_gain": 5.0,
+      "decision_failure_and_timeout_rate": 0.95
+    },
+    "linkage": {
+      "verified_handoff_rate": 0.0,
+      "paired_verified_handoff_gain": 0.0,
+      "decision_failure_and_timeout_rate": 1.0
+    }
+  },
+  "comparators": {
+    "numerical": {
+      "metrics": {
+        "verified_handoff_rate": 0.516667,
+        "paired_verified_handoff_gain": -21.67,
+        "decision_failure_and_timeout_rate": 0.0
+      },
+      "notes": "Higher-cap canonical 60-target numerical comparator from frozen runs/full."
+    },
+    "learned": {
+      "metrics": {
+        "verified_handoff_rate": 0.483333,
+        "paired_verified_handoff_gain": -18.33,
+        "decision_failure_and_timeout_rate": 0.0
+      },
+      "notes": "Higher-cap canonical 60-target learned comparator from frozen runs/full."
+    },
+    "masked": {
+      "metrics": {
+        "verified_handoff_rate": 0.083333,
+        "paired_verified_handoff_gain": 21.67,
+        "decision_failure_and_timeout_rate": 0.35
+      },
+      "notes": "Higher-cap canonical 60-target masked comparator from frozen runs/full."
+    },
+    "time_matched_numerical_ceiling": {
+      "metrics": {
+        "verified_handoff_rate": 0.7,
+        "paired_verified_handoff_gain": -40.0,
+        "decision_failure_and_timeout_rate": 0.0
+      },
+      "notes": "B4.3 time-matched adaptive trust-region + multi-start numerical ceiling within exact 10.8-12.5 s higher cap."
+    }
+  },
+  "notes": "Aggregated from frozen baseline runs/full and verified zero-LLM revision analyses (B3, B4, B5) without modifying evaluation protocol or splits."
+}

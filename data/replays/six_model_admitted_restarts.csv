@@ -1,0 +1,13 @@
+model_key,regime,arm,double_restart_full_record,double_restart_admitted,admitted_calls,explicit_abstention_no_nomination
+gpt61_sol_high,strict,blind,39,39,107,0
+gpt61_sol_high,decoupled,blind,58,58,120,0
+gpt6_astra_medium,strict,blind,59,59,120,0
+gpt6_astra_medium,decoupled,blind,59,59,120,0
+claude_opus_5_5_high,strict,blind,2,0,62,2
+claude_opus_5_5_high,decoupled,blind,2,2,119,2
+claude_sonnet_5_5_high,strict,blind,31,28,108,52
+claude_sonnet_5_5_high,decoupled,blind,31,31,120,53
+gemini4_hydrogen_medium,strict,blind,36,0,60,0
+gemini4_hydrogen_medium,decoupled,blind,36,36,120,0
+gemini4_neon_low,strict,blind,36,0,60,0
+gemini4_neon_low,decoupled,blind,36,36,120,0

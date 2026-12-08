@@ -1,0 +1,25 @@
+model_key,regime,arm,decision_source,starts_verified,starts_rejected,ver_d1_stop,ver_d1_repair,ver_d1_restart,ver_d1_failed,ver_d1_none,ver_d1_stop_null,rej_d1_stop,rej_d1_repair,rej_d1_restart,rej_d1_failed,rej_d1_none,rej_d1_stop_null,stop_on_verified_start_pct,restart_on_verified_start_pct,stop_on_rejected_start_pct,d2_stop,d2_repair,d2_restart,d2_failed,d2_none,d1_restart_then_restart,null_d1,null_d2,explicit_no_design_final,pass,pass_start_kept,pass_design_changed,pass_no_d2,pass_after_d2_stop,pass_after_d2_repair,pass_after_d2_restart,ck2_verified_pass,ck2_over_cap_handoff,ck2_no_nomination,ck2_unresolved_verification,ck2_property_or_path_failure,ck2_other
+gpt61_sol_high,strict,aware,original live run,18,42,7,11,0,0,0,0,0,37,4,1,0,0,38.9,0.0,0.0,2,7,3,0,48,0,0,0,0,18,8,10,18,0,0,0,18,10,25,0,7,0
+gpt61_sol_high,strict,blind,original live run,18,42,0,0,18,0,0,0,0,4,37,1,0,0,0.0,100.0,0.0,0,7,40,0,13,39,0,0,0,5,0,5,3,0,0,2,5,30,8,3,14,0
+gpt61_sol_high,decoupled,aware,cutoff-free replay of time-cut episodes,18,42,9,9,0,0,0,0,0,36,6,0,0,0,50.0,0.0,0.0,13,33,5,0,9,0,0,0,0,37,10,27,9,13,14,1,37,0,0,2,21,0
+gpt61_sol_high,decoupled,blind,cutoff-free replay of time-cut episodes,18,42,0,0,18,0,0,0,0,0,42,0,0,0,0.0,100.0,0.0,0,2,58,0,0,58,0,0,0,18,0,18,0,0,0,18,18,0,0,2,40,0
+gpt6_astra_medium,strict,aware,full two-decision episode (same decisions in both regimes),18,42,9,9,0,0,0,0,0,37,5,0,0,0,50.0,0.0,0.0,13,31,7,0,9,0,0,0,0,37,9,28,9,13,15,0,37,1,1,4,17,0
+gpt6_astra_medium,strict,blind,full two-decision episode (same decisions in both regimes),18,42,0,0,18,0,0,0,0,0,42,0,0,0,0.0,100.0,0.0,0,1,59,0,0,59,0,0,0,18,0,18,0,0,0,18,18,2,0,2,38,0
+gpt6_astra_medium,decoupled,aware,full two-decision episode (same decisions in both regimes),18,42,9,9,0,0,0,0,0,37,5,0,0,0,50.0,0.0,0.0,13,31,7,0,9,0,0,0,0,38,9,29,9,13,16,0,38,0,0,2,20,0
+gpt6_astra_medium,decoupled,blind,full two-decision episode (same decisions in both regimes),18,42,0,0,18,0,0,0,0,0,42,0,0,0,0.0,100.0,0.0,0,1,59,0,0,59,0,0,0,19,0,19,0,0,1,18,19,0,0,2,39,0
+claude_opus_5_5_high,strict,aware,full two-decision episode (same decisions in both regimes),18,42,11,7,0,0,0,0,1,29,12,0,0,0,61.1,0.0,2.4,19,24,5,0,12,0,0,1,1,16,12,4,10,6,0,0,16,10,13,2,19,0
+claude_opus_5_5_high,strict,blind,full two-decision episode (same decisions in both regimes),18,42,1,6,10,1,0,0,0,17,8,17,0,0,5.6,55.6,0.0,13,28,3,15,1,2,5,2,2,3,3,0,0,1,2,0,3,1,53,3,0,0
+claude_opus_5_5_high,decoupled,aware,full two-decision episode (same decisions in both regimes),18,42,11,7,0,0,0,0,1,29,12,0,0,0,61.1,0.0,2.4,19,24,5,0,12,0,0,1,1,32,12,20,11,18,3,0,32,0,1,4,23,0
+claude_opus_5_5_high,decoupled,blind,full two-decision episode (same decisions in both regimes),18,42,1,6,10,1,0,0,0,17,8,17,0,0,5.6,55.6,0.0,13,28,3,15,1,2,5,2,2,24,5,19,1,11,9,3,24,0,19,3,14,0
+claude_sonnet_5_5_high,strict,aware,full two-decision episode (same decisions in both regimes),18,42,16,2,0,0,0,0,2,40,0,0,0,0,88.9,0.0,4.8,12,25,5,0,18,0,4,3,3,18,16,2,16,2,0,0,18,23,8,2,9,0
+claude_sonnet_5_5_high,strict,blind,full two-decision episode (same decisions in both regimes),18,42,0,4,14,0,0,0,0,1,41,0,0,0,0.0,77.8,0.0,11,18,31,0,0,31,53,53,52,2,0,2,0,0,2,0,2,1,57,0,0,0
+claude_sonnet_5_5_high,decoupled,aware,full two-decision episode (same decisions in both regimes),18,42,16,2,0,0,0,0,2,40,0,0,0,0,88.9,0.0,4.8,12,25,5,0,18,0,4,3,3,31,18,13,16,11,3,1,31,0,4,3,22,0
+claude_sonnet_5_5_high,decoupled,blind,full two-decision episode (same decisions in both regimes),18,42,0,4,14,0,0,0,0,1,41,0,0,0,0.0,77.8,0.0,11,18,31,0,0,31,53,53,53,4,0,4,0,1,3,0,4,0,53,1,2,0
+gemini4_hydrogen_medium,strict,aware,full two-decision episode (same decisions in both regimes),18,42,13,5,0,0,0,0,1,28,13,0,0,0,72.2,0.0,2.4,14,24,5,3,14,0,0,0,0,9,8,1,8,1,0,0,9,6,45,0,0,0
+gemini4_hydrogen_medium,strict,blind,full two-decision episode (same decisions in both regimes),18,42,0,1,17,0,0,0,0,2,21,19,0,0,0.0,94.4,0.0,1,3,39,17,0,36,0,0,0,3,0,3,0,0,0,3,3,0,55,0,2,0
+gemini4_hydrogen_medium,decoupled,aware,full two-decision episode (same decisions in both regimes),18,42,13,5,0,0,0,0,1,28,13,0,0,0,72.2,0.0,2.4,14,24,5,3,14,0,0,0,0,34,13,21,13,12,6,0,34,0,1,4,21,0
+gemini4_hydrogen_medium,decoupled,blind,full two-decision episode (same decisions in both regimes),18,42,0,1,17,0,0,0,0,2,21,19,0,0,0.0,94.4,0.0,1,3,39,17,0,36,0,0,0,19,0,19,0,1,3,14,19,0,16,2,23,0
+gemini4_neon_low,strict,aware,full two-decision episode (same decisions in both regimes),18,42,14,4,0,0,0,0,3,32,7,0,0,0,77.8,0.0,7.1,15,20,8,0,17,0,0,0,0,7,7,0,7,0,0,0,7,7,43,2,1,0
+gemini4_neon_low,strict,blind,full two-decision episode (same decisions in both regimes),18,42,0,2,16,0,0,0,0,6,21,15,0,0,0.0,88.9,0.0,2,5,38,15,0,36,0,0,0,2,0,2,0,0,1,1,2,0,50,2,6,0
+gemini4_neon_low,decoupled,aware,full two-decision episode (same decisions in both regimes),18,42,14,4,0,0,0,0,3,32,7,0,0,0,77.8,0.0,7.1,15,20,8,0,17,0,0,0,0,38,14,24,14,15,8,1,38,0,0,4,18,0
+gemini4_neon_low,decoupled,blind,full two-decision episode (same decisions in both regimes),18,42,0,2,16,0,0,0,0,6,21,15,0,0,0.0,88.9,0.0,2,5,38,15,0,36,0,0,0,20,0,20,0,2,2,15,20,0,10,2,28,0

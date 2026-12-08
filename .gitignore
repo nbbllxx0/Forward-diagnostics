@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/multi_model/runs/
+.pytest_cache/

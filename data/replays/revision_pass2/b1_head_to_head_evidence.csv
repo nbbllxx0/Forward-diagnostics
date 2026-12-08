@@ -1,0 +1,9 @@
+model_key,label,regime,aware_pass,aware_pct,aware_airfoil,aware_cell,aware_linkage,aware_noncell_40,aware_noncell_pct,vs_blind_pp,vs_blind_kl12_lo,vs_blind_kl12_hi,vs_num_pp,vs_num_kl12_lo,vs_num_kl12_hi,vs_num_mcnemar_p,vs_frozen_inv_pp,vs_multistart_pp,vs_multistart_kl12_lo,vs_multistart_kl12_hi,vs_multistart_mcnemar_p
+gpt61_sol_high,GPT-6.1-Sol (high),strict,18,30.0,16,2,0,16,40.0,21.67,-6.77,45.61,-21.67,-43.82,4.54,0.000977,-31.67,-41.67,-65.83,-8.42,2e-06
+gpt61_sol_high,GPT-6.1-Sol (high),decoupled,37,61.67,20,2,15,35,87.5,31.67,0.37,56.18,10.0,-6.89,27.26,0.03125,0.0,-10.0,-31.67,13.53,0.109375
+gpt6_astra_medium,GPT-6-Astra (medium),strict,37,61.67,19,2,16,35,87.5,31.67,-1.24,57.6,10.0,-6.89,27.26,0.03125,0.0,-10.0,-31.67,13.53,0.109375
+gpt6_astra_medium,GPT-6-Astra (medium),decoupled,38,63.33,19,2,17,36,90.0,31.67,-1.24,57.6,11.67,-6.2,29.54,0.015625,1.67,-8.33,-29.46,14.29,0.179688
+claude_opus_5_5_high,Claude Opus 5.5 (high),strict,16,26.67,16,0,0,16,40.0,21.67,-6.77,45.61,-25.0,-45.69,-1.33,6.1e-05,-35.0,-45.0,-65.91,-16.51,0.0
+claude_opus_5_5_high,Claude Opus 5.5 (high),decoupled,32,53.33,19,3,10,29,72.5,13.33,-9.39,33.88,1.67,-16.5,19.64,1.0,-8.33,-18.33,-41.84,8.9,0.007385
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),strict,18,30.0,18,0,0,18,45.0,26.67,-1.19,49.33,-21.67,-41.92,0.81,0.000244,-31.67,-41.67,-62.78,-13.74,0.0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),decoupled,31,51.67,19,2,10,29,72.5,45.0,16.51,65.91,0.0,-19.4,19.4,1.0,-10.0,-20.0,-43.74,7.85,0.004181

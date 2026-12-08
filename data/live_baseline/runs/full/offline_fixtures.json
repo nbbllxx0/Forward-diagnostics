@@ -1,0 +1,134 @@
+{
+  "passed": true,
+  "lock_hash": "229d037c5235d448a9eb2a7f188e2d312cc375b78051e09e5d0c740e9757de40",
+  "live_model_calls": 0,
+  "common": {
+    "packet_masking": true,
+    "action_menu_parity": true,
+    "private_cutoff": true,
+    "verifier_isolation": true,
+    "checkpoint_cost": true,
+    "cell_reference": true,
+    "linkage_reference": true,
+    "guard_outcomes": true,
+    "zero_discordance_uncertainty": true,
+    "issued_decision_failure_handling": true,
+    "session_event_validation": true,
+    "checkpoint_precommitment": [
+      {
+        "case": "distinct_action_results",
+        "request_count": 2,
+        "public_caps": [
+          0.3,
+          1.0
+        ],
+        "nomination_hashes": [
+          "6895a7f4cde9e01f8e743b97facc38b7149654a6742079026a5151a728ec7b7e",
+          "0fec5db7716fd1cc5ea814444ed4c059adcd7228a6800aedfdf286b1f100544e"
+        ],
+        "prefix_minutes": [
+          1.811666637271022e-06,
+          3.8991666224319486e-05
+        ],
+        "charged_event_ids": [
+          [
+            "e000001",
+            "e000002",
+            "e000003",
+            "e000004",
+            "e000014"
+          ],
+          [
+            "e000001",
+            "e000002",
+            "e000003",
+            "e000004",
+            "e000005",
+            "e000006",
+            "e000007",
+            "e000008",
+            "e000009",
+            "e000010",
+            "e000011",
+            "e000012",
+            "e000013",
+            "e000015"
+          ]
+        ],
+        "outcomes": [
+          "property_or_path_failure",
+          "verified_pass"
+        ]
+      },
+      {
+        "case": "first_prefix_over_lower_cap",
+        "request_count": 2,
+        "public_caps": [
+          0.3,
+          1.0
+        ],
+        "nomination_hashes": [
+          "6895a7f4cde9e01f8e743b97facc38b7149654a6742079026a5151a728ec7b7e",
+          "0fec5db7716fd1cc5ea814444ed4c059adcd7228a6800aedfdf286b1f100544e"
+        ],
+        "prefix_minutes": [
+          0.4166686250001173,
+          0.4167040650000369
+        ],
+        "charged_event_ids": [
+          [
+            "e000001",
+            "e000002",
+            "e000003",
+            "e000004"
+          ],
+          [
+            "e000001",
+            "e000002",
+            "e000003",
+            "e000004",
+            "e000005",
+            "e000006",
+            "e000007",
+            "e000008",
+            "e000009",
+            "e000010",
+            "e000011",
+            "e000012",
+            "e000013",
+            "e000014"
+          ]
+        ],
+        "outcomes": [
+          "over_cap_handoff",
+          "verified_pass"
+        ]
+      }
+    ]
+  },
+  "transport": {
+    "passed": true,
+    "one_packet_and_common_schema": true,
+    "no_credentialed_calls": true,
+    "nested_tool_declarations_rejected": true,
+    "resumed_context_rejected": true,
+    "malformed_output_rejected": true,
+    "trickling_stream_deadline": true,
+    "privately_ineligible_nomination": true,
+    "charged_issued_failures": true,
+    "scored_outcomes": [
+      "no_nomination",
+      "verified_pass"
+    ]
+  },
+  "scheduled_episodes": 516,
+  "maximum_model_calls": 336,
+  "resume": {
+    "exclusive_writer": true,
+    "receipt_reused": true,
+    "orphan_issue_never_reissued": true,
+    "journal_exact_costs": true,
+    "packet_changes_rejected": true
+  },
+  "paired_interval_retains_uncertainty": true
+}

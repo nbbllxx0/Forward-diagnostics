@@ -1,0 +1,41 @@
+{
+  "metrics": {
+    "Witness attainability and demonstrated recoverability": 1.0,
+    "Verified handoff rate by cost cap": 0.6666666666666666,
+    "Independent-check and handoff failure rates": 0.3333333333333333,
+    "End-to-end deployment cost and study effort": 0.0003560699999070494,
+    "Paired verified-handoff gain": "NA: no paired matched-arm episodes",
+    "Decision evidence on discordant cases": "NA: no paired discordances",
+    "Repeatability at fixed anchors": "NA: anchors are held out"
+  },
+  "per_dataset": {
+    "airfoil": {
+      "Witness attainability and demonstrated recoverability": 1.0,
+      "Verified handoff rate by cost cap": 0.75,
+      "Independent-check and handoff failure rates": 0.25,
+      "End-to-end deployment cost and study effort": 0.0003560699999070494,
+      "Paired verified-handoff gain": "NA: no paired matched-arm episodes",
+      "Decision evidence on discordant cases": "NA: no paired discordances",
+      "Repeatability at fixed anchors": "NA: anchors are held out"
+    },
+    "cell": {
+      "Witness attainability and demonstrated recoverability": 1.0,
+      "Verified handoff rate by cost cap": 0.5,
+      "Independent-check and handoff failure rates": 0.5,
+      "End-to-end deployment cost and study effort": 0.016839884999838736,
+      "Paired verified-handoff gain": "NA: no paired matched-arm episodes",
+      "Decision evidence on discordant cases": "NA: no paired discordances",
+      "Repeatability at fixed anchors": "NA: anchors are held out"
+    },
+    "linkage": {
+      "Witness attainability and demonstrated recoverability": 1.0,
+      "Verified handoff rate by cost cap": 0.75,
+      "Independent-check and handoff failure rates": 0.25,
+      "End-to-end deployment cost and study effort": 0.00011386499985140593,
+      "Paired verified-handoff gain": "NA: no paired matched-arm episodes",
+      "Decision evidence on discordant cases": "NA: no paired discordances",
+      "Repeatability at fixed anchors": "NA: anchors are held out"
+    }
+  },
+  "notes": "The witness metric is independently passing witnesses per accepted target. The failure metric is independent-check failures per checked high-checkpoint numerical nomination. Without registered caps, checkpoint and replay counts below are mechanics-only. Registered same-cap recoverability is unavailable where the caps are unmeasured. {\"overall\": {\"verified_witnesses\": 12, \"accepted_witnesses\": 12, \"checkpoints\": {\"1\": {\"scheduled\": 12, \"checked\": 11, \"outcomes\": {\"verified_pass\": 8, \"no_nomination\": 1, \"unresolved_verification\": 1, \"property_or_path_failure\": 2}, \"nominal_forward_passes_checked\": 8, \"forward_passes_rejected\": 1, \"independent_check_failures\": 3, \"numerical_misses\": 4, \"mechanics_recoveries\": 2, \"recovery_per_miss\": 0.5, \"recovery_per_scheduled\": 0.16666666666666666, \"median_active_prefix_minutes\": 0.0003427574999174491}, \"2\": {\"scheduled\": 12, \"checked\": 12, \"outcomes\": {\"verified_pass\": 8, \"property_or_path_failure\": 3, \"unresolved_verification\": 1}, \"nominal_forward_passes_checked\": 7, \"forward_passes_rejected\": 0, \"independent_check_failures\": 4, \"numerical_misses\": 4, \"mechanics_recoveries\": 2, \"recovery_per_miss\": 0.5, \"recovery_per_scheduled\": 0.16666666666666666, \"median_active_prefix_minutes\": 0.0003560699999070494}}, \"issued_numerical_and_replay_decisions\": 41, \"failed_issued_decisions\": 0}, \"by_task\": {\"airfoil\": {\"verified_witnesses\": 4, \"accepted_witnesses\": 4, \"checkpoints\": {\"1\": {\"scheduled\": 4, \"checked\": 3, \"outcomes\": {\"verified_pass\": 3, \"no_nomination\": 1}, \"nominal_forward_passes_checked\": 3, \"forward_passes_rejected\": 0, \"independent_check_failures\": 0, \"numerical_misses\": 1, \"mechanics_recoveries\": 1, \"recovery_per_miss\": 1.0, \"recovery_per_scheduled\": 0.25, \"median_active_prefix_minutes\": 0.0003427574999174491}, \"2\": {\"scheduled\": 4, \"checked\": 4, \"outcomes\": {\"verified_pass\": 3, \"property_or_path_failure\": 1}, \"nominal_forward_passes_checked\": 3, \"forward_passes_rejected\": 0, \"independent_check_failures\": 1, \"numerical_misses\": 1, \"mechanics_recoveries\": 1, \"recovery_per_miss\": 1.0, \"recovery_per_scheduled\": 0.25, \"median_active_prefix_minutes\": 0.0003560699999070494}}, \"issued_numerical_and_replay_decisions\": 9, \"failed_issued_decisions\": 0}, \"cell\": {\"verified_witnesses\": 4, \"accepted_witnesses\": 4, \"checkpoints\": {\"1\": {\"scheduled\": 4, \"checked\": 4, \"outcomes\": {\"unresolved_verification\": 1, \"verified_pass\": 1, \"property_or_path_failure\": 2}, \"nominal_forward_passes_checked\": 1, \"forward_passes_rejected\": 1, \"independent_check_failures\": 3, \"numerical_misses\": 3, \"mechanics_recoveries\": 1, \"recovery_per_miss\": 0.3333333333333333, \"recovery_per_scheduled\": 0.25, \"median_active_prefix_minutes\": 0.015347404166459456}, \"2\": {\"scheduled\": 4, \"checked\": 4, \"outcomes\": {\"verified_pass\": 2, \"unresolved_verification\": 1, \"property_or_path_failure\": 1}, \"nominal_forward_passes_checked\": 1, \"forward_passes_rejected\": 0, \"independent_check_failures\": 2, \"numerical_misses\": 2, \"mechanics_recoveries\": 0, \"recovery_per_miss\": 0.0, \"recovery_per_scheduled\": 0.0, \"median_active_prefix_minutes\": 0.016839884999838736}}, \"issued_numerical_and_replay_decisions\": 20, \"failed_issued_decisions\": 0}, \"linkage\": {\"verified_witnesses\": 4, \"accepted_witnesses\": 4, \"checkpoints\": {\"1\": {\"scheduled\": 4, \"checked\": 4, \"outcomes\": {\"verified_pass\": 4}, \"nominal_forward_passes_checked\": 4, \"forward_passes_rejected\": 0, \"independent_check_failures\": 0, \"numerical_misses\": 0, \"mechanics_recoveries\": 0, \"recovery_per_miss\": null, \"recovery_per_scheduled\": 0.0, \"median_active_prefix_minutes\": 0.0001051649998165279}, \"2\": {\"scheduled\": 4, \"checked\": 4, \"outcomes\": {\"verified_pass\": 3, \"property_or_path_failure\": 1}, \"nominal_forward_passes_checked\": 3, \"forward_passes_rejected\": 0, \"independent_check_failures\": 1, \"numerical_misses\": 1, \"mechanics_recoveries\": 1, \"recovery_per_miss\": 1.0, \"recovery_per_scheduled\": 0.25, \"median_active_prefix_minutes\": 0.00011386499985140593}}, \"issued_numerical_and_replay_decisions\": 12, \"failed_issued_decisions\": 0}}}"
+}

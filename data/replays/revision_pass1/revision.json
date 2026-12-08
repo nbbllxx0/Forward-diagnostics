@@ -1,0 +1,1096 @@
+{
+  "B3": {
+    "metrics": {
+      "sol61_strict_vs_masked_mcnemar_p": 0.00235,
+      "sol61_strict_vs_masked_holm_p": 0.0047,
+      "sol61_strict_vs_masked_nw95_ci_pp": [
+        8.59,
+        34.44
+      ],
+      "sol61_strict_vs_numerical_mcnemar_p": 0.000977,
+      "sol61_strict_vs_numerical_holm_p": 0.00293,
+      "sol61_strict_vs_numerical_nw95_ci_pp": [
+        -32.67,
+        -9.53
+      ],
+      "sol61_strict_vs_learned_mcnemar_p": 0.003418,
+      "sol61_strict_vs_learned_holm_p": 0.0047,
+      "sol61_strict_vs_learned_nw95_ci_pp": [
+        -28.97,
+        -6.86
+      ],
+      "astra_strict_vs_masked_mcnemar_p": 0.000157,
+      "astra_strict_vs_masked_holm_p": 0.00047,
+      "astra_strict_vs_masked_nw95_ci_pp": [
+        16.3,
+        44.73
+      ],
+      "astra_strict_vs_numerical_mcnemar_p": 0.03125,
+      "astra_strict_vs_numerical_holm_p": 0.03125,
+      "astra_strict_vs_numerical_nw95_ci_pp": [
+        1.78,
+        17.88
+      ],
+      "sol61_decoupled_vs_masked_mcnemar_p": 6.6e-05,
+      "sol61_decoupled_vs_numerical_mcnemar_p": 0.03125,
+      "diagnostic_primary_kl_power_n60_pct": 0.4,
+      "diagnostic_primary_mcnemar_power_n60_pct": 30.75
+    },
+    "per_dataset": {
+      "airfoil": {
+        "sol61_strict_vs_masked": {
+          "model_key": "gpt61_sol_high",
+          "label": "GPT-6.1-Sol (high)",
+          "regime": "strict",
+          "checkpoint": 2,
+          "task": "airfoil",
+          "contrast": "vs_masked",
+          "n": 20,
+          "aware_pass": 16,
+          "comp_pass": 4,
+          "both_pass": 3,
+          "wins": 13,
+          "losses": 1,
+          "both_fail": 3,
+          "gain_pp": 60.0,
+          "kl_ci_low_pp": -6.64,
+          "kl_ci_high_pp": 91.52,
+          "nw95_ci_low_pp": 28.51,
+          "nw95_ci_high_pp": 77.4,
+          "nw95_bonf3_ci_low_pp": 21.07,
+          "nw95_bonf3_ci_high_pp": 79.45,
+          "mcnemar_p": 0.0018310546875,
+          "mcnemar_p_str": "0.00183105",
+          "holm_p": 0.0054931640625,
+          "holm_p_str": "0.00549316"
+        },
+        "sol61_decoupled_vs_masked": {
+          "model_key": "gpt61_sol_high",
+          "label": "GPT-6.1-Sol (high)",
+          "regime": "decoupled",
+          "checkpoint": 2,
+          "task": "airfoil",
+          "contrast": "vs_masked",
+          "n": 20,
+          "aware_pass": 20,
+          "comp_pass": 16,
+          "both_pass": 16,
+          "wins": 4,
+          "losses": 0,
+          "both_fail": 0,
+          "gain_pp": 20.0,
+          "kl_ci_low_pp": -21.69,
+          "kl_ci_high_pp": 56.12,
+          "nw95_ci_low_pp": -0.05,
+          "nw95_ci_high_pp": 41.6,
+          "nw95_bonf3_ci_low_pp": -5.96,
+          "nw95_bonf3_ci_high_pp": 46.71,
+          "mcnemar_p": 0.125,
+          "mcnemar_p_str": "0.125",
+          "holm_p": 0.375,
+          "holm_p_str": "0.375"
+        },
+        "astra_strict_vs_masked": {
+          "model_key": "gpt6_astra_medium",
+          "label": "GPT-6-Astra (medium)",
+          "regime": "strict",
+          "checkpoint": 2,
+          "task": "airfoil",
+          "contrast": "vs_masked",
+          "n": 20,
+          "aware_pass": 19,
+          "comp_pass": 16,
+          "both_pass": 15,
+          "wins": 4,
+          "losses": 1,
+          "both_fail": 0,
+          "gain_pp": 15.0,
+          "kl_ci_low_pp": -33.53,
+          "kl_ci_high_pp": 56.11,
+          "nw95_ci_low_pp": -8.23,
+          "nw95_ci_high_pp": 37.45,
+          "nw95_bonf3_ci_low_pp": -14.11,
+          "nw95_bonf3_ci_high_pp": 42.54,
+          "mcnemar_p": 0.375,
+          "mcnemar_p_str": "0.375",
+          "holm_p": 0.75,
+          "holm_p_str": "0.75"
+        }
+      },
+      "cell": {
+        "sol61_strict_vs_masked": {
+          "model_key": "gpt61_sol_high",
+          "label": "GPT-6.1-Sol (high)",
+          "regime": "strict",
+          "checkpoint": 2,
+          "task": "cell",
+          "contrast": "vs_masked",
+          "n": 20,
+          "aware_pass": 2,
+          "comp_pass": 1,
+          "both_pass": 0,
+          "wins": 2,
+          "losses": 1,
+          "both_fail": 17,
+          "gain_pp": 5.0,
+          "kl_ci_low_pp": -35.56,
+          "kl_ci_high_pp": 43.64,
+          "nw95_ci_low_pp": -15.47,
+          "nw95_ci_high_pp": 25.83,
+          "nw95_bonf3_ci_low_pp": -21.17,
+          "nw95_bonf3_ci_high_pp": 31.33,
+          "mcnemar_p": 1.0,
+          "mcnemar_p_str": "1",
+          "holm_p": 1.0,
+          "holm_p_str": "1"
+        },
+        "sol61_decoupled_vs_masked": {
+          "model_key": "gpt61_sol_high",
+          "label": "GPT-6.1-Sol (high)",
+          "regime": "decoupled",
+          "checkpoint": 2,
+          "task": "cell",
+          "contrast": "vs_masked",
+          "n": 20,
+          "aware_pass": 2,
+          "comp_pass": 2,
+          "both_pass": 0,
+          "wins": 2,
+          "losses": 2,
+          "both_fail": 16,
+          "gain_pp": 0.0,
+          "kl_ci_low_pp": -43.39,
+          "kl_ci_high_pp": 43.39,
+          "nw95_ci_low_pp": -22.1,
+          "nw95_ci_high_pp": 22.1,
+          "nw95_bonf3_ci_low_pp": -27.62,
+          "nw95_bonf3_ci_high_pp": 27.62,
+          "mcnemar_p": 1.0,
+          "mcnemar_p_str": "1",
+          "holm_p": 1.0,
+          "holm_p_str": "1"
+        },
+        "astra_strict_vs_masked": {
+          "model_key": "gpt6_astra_medium",
+          "label": "GPT-6-Astra (medium)",
+          "regime": "strict",
+          "checkpoint": 2,
+          "task": "cell",
+          "contrast": "vs_masked",
+          "n": 20,
+          "aware_pass": 2,
+          "comp_pass": 2,
+          "both_pass": 0,
+          "wins": 2,
+          "losses": 2,
+          "both_fail": 16,
+          "gain_pp": 0.0,
+          "kl_ci_low_pp": -43.39,
+          "kl_ci_high_pp": 43.39,
+          "nw95_ci_low_pp": -22.1,
+          "nw95_ci_high_pp": 22.1,
+          "nw95_bonf3_ci_low_pp": -27.62,
+          "nw95_bonf3_ci_high_pp": 27.62,
+          "mcnemar_p": 1.0,
+          "mcnemar_p_str": "1",
+          "holm_p": 1.0,
+          "holm_p_str": "1"
+        }
+      },
+      "linkage": {
+        "sol61_strict_vs_masked": {
+          "model_key": "gpt61_sol_high",
+          "label": "GPT-6.1-Sol (high)",
+          "regime": "strict",
+          "checkpoint": 2,
+          "task": "linkage",
+          "contrast": "vs_masked",
+          "n": 20,
+          "aware_pass": 0,
+          "comp_pass": 0,
+          "both_pass": 0,
+          "wins": 0,
+          "losses": 0,
+          "both_fail": 20,
+          "gain_pp": 0.0,
+          "kl_ci_low_pp": -23.97,
+          "kl_ci_high_pp": 23.97,
+          "nw95_ci_low_pp": -16.11,
+          "nw95_ci_high_pp": 16.11,
+          "nw95_bonf3_ci_low_pp": -22.27,
+          "nw95_bonf3_ci_high_pp": 22.27,
+          "mcnemar_p": 1.0,
+          "mcnemar_p_str": "1",
+          "holm_p": 1.0,
+          "holm_p_str": "1"
+        },
+        "sol61_decoupled_vs_masked": {
+          "model_key": "gpt61_sol_high",
+          "label": "GPT-6.1-Sol (high)",
+          "regime": "decoupled",
+          "checkpoint": 2,
+          "task": "linkage",
+          "contrast": "vs_masked",
+          "n": 20,
+          "aware_pass": 15,
+          "comp_pass": 0,
+          "both_pass": 0,
+          "wins": 15,
+          "losses": 0,
+          "both_fail": 5,
+          "gain_pp": 75.0,
+          "kl_ci_low_pp": 14.6,
+          "kl_ci_high_pp": 96.02,
+          "nw95_ci_low_pp": 47.84,
+          "nw95_ci_high_pp": 88.81,
+          "nw95_bonf3_ci_low_pp": 40.19,
+          "nw95_bonf3_ci_high_pp": 90.61,
+          "mcnemar_p": 6.103515625e-05,
+          "mcnemar_p_str": "6.10352e-05",
+          "holm_p": 0.00018310546875,
+          "holm_p_str": "0.000183105"
+        },
+        "astra_strict_vs_masked": {
+          "model_key": "gpt6_astra_medium",
+          "label": "GPT-6-Astra (medium)",
+          "regime": "strict",
+          "checkpoint": 2,
+          "task": "linkage",
+          "contrast": "vs_masked",
+          "n": 20,
+          "aware_pass": 16,
+          "comp_pass": 0,
+          "both_pass": 0,
+          "wins": 16,
+          "losses": 0,
+          "both_fail": 4,
+          "gain_pp": 80.0,
+          "kl_ci_low_pp": 19.92,
+          "kl_ci_high_pp": 97.72,
+          "nw95_ci_low_pp": 53.05,
+          "nw95_ci_high_pp": 91.93,
+          "nw95_bonf3_ci_low_pp": 45.22,
+          "nw95_bonf3_ci_high_pp": 93.34,
+          "mcnemar_p": 3.0517578125e-05,
+          "mcnemar_p_str": "3.05176e-05",
+          "holm_p": 9.1552734375e-05,
+          "holm_p_str": "9.15527e-05"
+        }
+      }
+    },
+    "planning_power_n60": {
+      "diagnostic_primary": {
+        "p_win": 0.15,
+        "p_loss": 0.05,
+        "margin": 0.0,
+        "registered_kl_power_n60_pct": 0.4,
+        "exact_mcnemar_power_alpha005_n60_pct": 30.75,
+        "exact_mcnemar_power_bonf3_n60_pct": 16.54
+      },
+      "diagnostic_sensitivity": {
+        "p_win": 0.2,
+        "p_loss": 0.1,
+        "margin": 0.0,
+        "registered_kl_power_n60_pct": 0.2,
+        "exact_mcnemar_power_alpha005_n60_pct": 22.08,
+        "exact_mcnemar_power_bonf3_n60_pct": 10.44
+      },
+      "incumbent_primary": {
+        "p_win": 0.25,
+        "p_loss": 0.05,
+        "margin": 0.1,
+        "registered_kl_power_n60_pct": 0.17,
+        "exact_mcnemar_power_alpha005_n60_pct": 79.73,
+        "exact_mcnemar_power_bonf3_n60_pct": 62.87
+      },
+      "incumbent_sensitivity": {
+        "p_win": 0.3,
+        "p_loss": 0.1,
+        "margin": 0.1,
+        "registered_kl_power_n60_pct": 0.15,
+        "exact_mcnemar_power_alpha005_n60_pct": 63.49,
+        "exact_mcnemar_power_bonf3_n60_pct": 45.6
+      }
+    },
+    "all_rows_file": "results/b3_paired_statistics.json",
+    "notes": "Retained prespecified simultaneous Bernoulli-KL bounds (0.05/12 per tail) alongside exact two-sided McNemar p-values, Holm-Bonferroni adjusted p-values across the 3 contrasts within each model x regime, and Newcombe (1998) Method 10 paired Wilson score 95% CIs (both nominal alpha=0.05 and Bonferroni-simultaneous alpha=0.05/3). Under exact McNemar, all 8 model x regime aware-vs-masked contrasts have raw p <= 0.0215 (7 of 8 have Holm-Bonferroni p <= 0.0047; Claude Opus 5.5 decoupled 9-1 has raw p=0.0215, Holm p=0.0645, nominal NW 95% CI [+3.0, +23.0] pp). Strict-cap GPT-6.1-Sol aware-vs-numerical (1 vs 14, p=0.000977, Holm p=0.00293) and aware-vs-learned (1 vs 12, p=0.003418, Holm p=0.00470) are decisively negative, whereas GPT-6-Astra strict (37 vs 31, 6-0, p=0.03125; vs learned 8-0, p=0.00781) and GPT-6.1-Sol decoupled (6-0, p=0.03125; vs learned 8-0, p=0.00781) are positive."
+  },
+  "B4": {
+    "metrics": {
+      "calibration_call_s": 3.5789,
+      "numerical_2step_median_wall_s": 0.02294,
+      "numerical_2step_pass_60": 31,
+      "unbounded_numerical_policy_pass_60": 40,
+      "unbounded_numerical_policy_pct": 66.7,
+      "time_matched_numerical_ceiling_pass_60": 42,
+      "time_matched_numerical_ceiling_pct": 70.0,
+      "time_matched_numerical_ceiling_all_within_cap": true,
+      "sol61_breakeven_cap_mult_vs_num31": 3.5,
+      "opus_breakeven_cap_mult_vs_num31": 1.75,
+      "sonnet_breakeven_cap_mult_vs_num31": 2.0,
+      "sol61_solver_time_for_10pct_llm_share_s": 13.95,
+      "opus_solver_time_for_10pct_llm_share_s": 22.13
+    },
+    "per_dataset": {
+      "airfoil": {
+        "calibration": {
+          "lower_cap_s": 5.4204,
+          "higher_cap_s": 10.813,
+          "calibration_call_s": 3.5789,
+          "calibration_forward_ms": 1.8387,
+          "calibration_checker_ms": 17.7228,
+          "decision_to_checker_ratio": 201.94
+        },
+        "numerical_2step_wall_s": {
+          "n": 20,
+          "min": 0.02,
+          "q25": 0.021,
+          "median": 0.0216,
+          "mean": 0.0329,
+          "q75": 0.0467,
+          "q95": 0.0519,
+          "max": 0.068
+        },
+        "mean_aware_forward_evals": 5.2,
+        "ref_budget_forward_evals": 19,
+        "unbounded_numerical_policy": {
+          "verified_pass": 19,
+          "total": 20,
+          "rate_pct": 95.0,
+          "median_total_s": 0.0211,
+          "max_total_s": 0.0561,
+          "all_within_cap": true,
+          "median_fwd_evals": 1.0,
+          "statuses": {
+            "verified_pass": 19,
+            "property_or_path_failure": 1
+          }
+        },
+        "time_matched_numerical_ceiling": {
+          "verified_pass": 20,
+          "total": 20,
+          "rate_pct": 100.0,
+          "median_total_s": 0.0298,
+          "max_total_s": 0.0818,
+          "all_within_cap": true,
+          "median_fwd_evals": 10.0,
+          "statuses": {
+            "verified_pass": 20
+          }
+        }
+      },
+      "cell": {
+        "calibration": {
+          "lower_cap_s": 6.5495,
+          "higher_cap_s": 12.5245,
+          "calibration_call_s": 3.5789,
+          "calibration_forward_ms": 45.3464,
+          "calibration_checker_ms": 409.582,
+          "decision_to_checker_ratio": 8.74
+        },
+        "numerical_2step_wall_s": {
+          "n": 20,
+          "min": 0.2122,
+          "q25": 0.6131,
+          "median": 0.6304,
+          "mean": 0.7692,
+          "q75": 1.0568,
+          "q95": 1.1994,
+          "max": 1.4531
+        },
+        "mean_aware_forward_evals": 8.61,
+        "ref_budget_forward_evals": 11,
+        "unbounded_numerical_policy": {
+          "verified_pass": 1,
+          "total": 20,
+          "rate_pct": 5.0,
+          "median_total_s": 0.896,
+          "max_total_s": 1.768,
+          "all_within_cap": true,
+          "median_fwd_evals": 16.5,
+          "statuses": {
+            "unresolved_verification": 3,
+            "property_or_path_failure": 16,
+            "verified_pass": 1
+          }
+        },
+        "time_matched_numerical_ceiling": {
+          "verified_pass": 2,
+          "total": 20,
+          "rate_pct": 10.0,
+          "median_total_s": 12.0574,
+          "max_total_s": 12.0747,
+          "all_within_cap": true,
+          "median_fwd_evals": 265.5,
+          "statuses": {
+            "property_or_path_failure": 15,
+            "verified_pass": 2,
+            "unresolved_verification": 3
+          }
+        }
+      },
+      "linkage": {
+        "calibration": {
+          "lower_cap_s": 5.3789,
+          "higher_cap_s": 10.7567,
+          "calibration_call_s": 3.5789,
+          "calibration_forward_ms": 0.264,
+          "calibration_checker_ms": 0.1481,
+          "decision_to_checker_ratio": 24165.4
+        },
+        "numerical_2step_wall_s": {
+          "n": 20,
+          "min": 0.0105,
+          "q25": 0.0128,
+          "median": 0.0143,
+          "mean": 0.0153,
+          "q75": 0.0157,
+          "q95": 0.02,
+          "max": 0.0374
+        },
+        "mean_aware_forward_evals": 7.72,
+        "ref_budget_forward_evals": 13,
+        "unbounded_numerical_policy": {
+          "verified_pass": 20,
+          "total": 20,
+          "rate_pct": 100.0,
+          "median_total_s": 0.0035,
+          "max_total_s": 0.0087,
+          "all_within_cap": true,
+          "median_fwd_evals": 9.0,
+          "statuses": {
+            "verified_pass": 20
+          }
+        },
+        "time_matched_numerical_ceiling": {
+          "verified_pass": 20,
+          "total": 20,
+          "rate_pct": 100.0,
+          "median_total_s": 0.0032,
+          "max_total_s": 0.0152,
+          "all_within_cap": true,
+          "median_fwd_evals": 14.5,
+          "statuses": {
+            "verified_pass": 20
+          }
+        }
+      }
+    },
+    "cap_multiplier_summary": {
+      "gpt61_sol_high": {
+        "decoupled_pass": 37,
+        "strict_1x_pass": 16,
+        "at_2x_pass": 22,
+        "at_3x_pass": 28,
+        "at_5x_pass": 37,
+        "first_multiplier_matching_num31": 3.5,
+        "first_multiplier_90pct_decoupled": 4.0
+      },
+      "gpt6_astra_medium": {
+        "decoupled_pass": 38,
+        "strict_1x_pass": 37,
+        "at_2x_pass": 38,
+        "at_3x_pass": 38,
+        "at_5x_pass": 38,
+        "first_multiplier_matching_num31": 1.0,
+        "first_multiplier_90pct_decoupled": 1.0
+      },
+      "claude_opus_5_5_high": {
+        "decoupled_pass": 32,
+        "strict_1x_pass": 16,
+        "at_2x_pass": 32,
+        "at_3x_pass": 32,
+        "at_5x_pass": 32,
+        "first_multiplier_matching_num31": 1.75,
+        "first_multiplier_90pct_decoupled": 1.75
+      },
+      "claude_sonnet_5_5_high": {
+        "decoupled_pass": 31,
+        "strict_1x_pass": 18,
+        "at_2x_pass": 31,
+        "at_3x_pass": 31,
+        "at_5x_pass": 31,
+        "first_multiplier_matching_num31": 2.0,
+        "first_multiplier_90pct_decoupled": 1.5
+      }
+    },
+    "solver_runtime_crossover": {
+      "gpt61_sol_high": {
+        "median_call_s": 7.11,
+        "aware_median_call_s": 8.78,
+        "q95_call_s": 24.02,
+        "two_call_overhead_s": 14.22,
+        "mean_forward_evals_per_ep": 7.18,
+        "t_fwd_for_50pct_llm_share_s": 1.55,
+        "t_fwd_for_10pct_llm_share_s": 13.95,
+        "t_fwd_for_5pct_llm_share_s": 29.44,
+        "t_fwd_for_1pct_llm_share_s": 153.4,
+        "t_fwd_cap_absorbs_q95_s": 8.13
+      },
+      "gpt6_astra_medium": {
+        "median_call_s": 3.63,
+        "aware_median_call_s": 4.06,
+        "q95_call_s": 6.76,
+        "two_call_overhead_s": 7.26,
+        "mean_forward_evals_per_ep": 7.18,
+        "t_fwd_for_50pct_llm_share_s": 0.791,
+        "t_fwd_for_10pct_llm_share_s": 7.12,
+        "t_fwd_for_5pct_llm_share_s": 15.03,
+        "t_fwd_for_1pct_llm_share_s": 78.3,
+        "t_fwd_cap_absorbs_q95_s": 0.61
+      },
+      "claude_opus_5_5_high": {
+        "median_call_s": 11.29,
+        "aware_median_call_s": 8.75,
+        "q95_call_s": 20.86,
+        "two_call_overhead_s": 22.57,
+        "mean_forward_evals_per_ep": 7.18,
+        "t_fwd_for_50pct_llm_share_s": 2.459,
+        "t_fwd_for_10pct_llm_share_s": 22.13,
+        "t_fwd_for_5pct_llm_share_s": 46.73,
+        "t_fwd_for_1pct_llm_share_s": 243.5,
+        "t_fwd_cap_absorbs_q95_s": 6.75
+      },
+      "claude_sonnet_5_5_high": {
+        "median_call_s": 7.0,
+        "aware_median_call_s": 7.07,
+        "q95_call_s": 11.93,
+        "two_call_overhead_s": 14.0,
+        "mean_forward_evals_per_ep": 7.18,
+        "t_fwd_for_50pct_llm_share_s": 1.525,
+        "t_fwd_for_10pct_llm_share_s": 13.73,
+        "t_fwd_for_5pct_llm_share_s": 28.98,
+        "t_fwd_for_1pct_llm_share_s": 151.0,
+        "t_fwd_cap_absorbs_q95_s": 2.86
+      }
+    },
+    "unbounded_yield_by_step": {
+      "1": {
+        "overall": 31,
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 10
+      },
+      "2": {
+        "overall": 31,
+        "airfoil": 19,
+        "cell": 1,
+        "linkage": 11
+      },
+      "3": {
+        "overall": 33,
+        "airfoil": 19,
+        "cell": 1,
+        "linkage": 13
+      },
+      "5": {
+        "overall": 36,
+        "airfoil": 19,
+        "cell": 1,
+        "linkage": 16
+      },
+      "10": {
+        "overall": 40,
+        "airfoil": 19,
+        "cell": 1,
+        "linkage": 20
+      },
+      "20": {
+        "overall": 40,
+        "airfoil": 19,
+        "cell": 1,
+        "linkage": 20
+      },
+      "50": {
+        "overall": 40,
+        "airfoil": 19,
+        "cell": 1,
+        "linkage": 20
+      }
+    },
+    "ceiling_yield_by_wall_time_s": {
+      "0.05": {
+        "overall": 41,
+        "airfoil": 19,
+        "cell": 2,
+        "linkage": 20
+      },
+      "0.1": {
+        "overall": 42,
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 20
+      },
+      "0.25": {
+        "overall": 41,
+        "airfoil": 20,
+        "cell": 1,
+        "linkage": 20
+      },
+      "0.5": {
+        "overall": 41,
+        "airfoil": 20,
+        "cell": 1,
+        "linkage": 20
+      },
+      "1.0": {
+        "overall": 41,
+        "airfoil": 20,
+        "cell": 1,
+        "linkage": 20
+      },
+      "2.0": {
+        "overall": 40,
+        "airfoil": 20,
+        "cell": 0,
+        "linkage": 20
+      },
+      "5.0": {
+        "overall": 41,
+        "airfoil": 20,
+        "cell": 1,
+        "linkage": 20
+      },
+      "full_cap": {
+        "overall": 42,
+        "airfoil": 20,
+        "cell": 2,
+        "linkage": 20
+      }
+    },
+    "files": {
+      "cap_multiplier_grid": "results/b4_cap_multiplier_grid.csv",
+      "latency_breakeven_grid": "results/b4_latency_breakeven_grid.csv",
+      "solver_runtime_scaling": "results/b4_solver_runtime_scaling.csv",
+      "time_matched_numerical": "results/b4_time_matched_numerical.json"
+    },
+    "notes": "Three zero-LLM analyses completed: (1) Cap-multiplier rescoring (1x-5x) shows strict-cap yield recovers rapidly once caps accommodate real 2-call latency (at 2x cap, GPT-6.1-Sol/Sonnet reach 22/60 and 31/60; at 3x cap, Sol/Opus/Sonnet reach 28/32/31 of 60). (2) Solver-runtime scaling shows LLM latency drops below 10% of total wall time once a single forward solve exceeds 7.12 s (Astra) to 22.13 s (Opus) and below 1% in industrial 60-600 s CFD/FEA regimes. (3) Removing the artificial 2-step limit on the exact unmodified numerical_policy within the 10.8-12.5 s cap yields 40/60 (66.7%), while a time-matched adaptive trust-region + multi-start numerical ceiling within the exact same 10.8-12.5 s cap (including independent verification) reaches 42/60 (70.0%: 20/20 airfoil, 2/20 rib cell, 20/20 four-bar), confirming that micro-solver wall-time competition is dominated by classical multi-start optimization and that the strict matched-cap comparison evaluates a tight-latency two-decision regime."
+  },
+  "B5": {
+    "metrics": {
+      "opus_total_invalid_replies": 43,
+      "opus_total_calls": 311,
+      "opus_overall_invalid_rate_pct": 13.83,
+      "opus_aware_invalid_replies": 0,
+      "opus_blind_invalid_replies": 43,
+      "opus_canonical_both_valid_targets": 42,
+      "opus_decoupled_full60_gain_pp": 13.33,
+      "opus_decoupled_valid_json_subset_gain_pp": 9.52,
+      "opus_decoupled_valid_json_subset_mcnemar_p": 0.21875,
+      "opus_strict_valid_json_subset_gain_pp": 26.19,
+      "opus_strict_valid_json_subset_mcnemar_p": 0.007385,
+      "sol61_algorithmic_replay_status_parity_pct": 100.0,
+      "sol61_algorithmic_replay_pass_parity_pct": 100.0,
+      "sol61_71_cutoff_live_vs_fresh_pass_agreement_pct": 91.55,
+      "astra_medium_median_call_s": 3.6298,
+      "sonnet_high_median_call_s": 6.9994,
+      "sol61_high_median_call_s": 7.1122,
+      "opus_high_median_call_s": 11.2869
+    },
+    "per_dataset": {
+      "airfoil": {
+        "opus_invalid_breakdown": {
+          "aware_ep_with_invalid": 0,
+          "blind_ep_with_invalid": 3,
+          "blind_invalid_calls": 4,
+          "blind_total_calls": 39,
+          "both_valid_targets": 17
+        },
+        "median_call_s_by_model": {
+          "gpt61_sol_high": 6.6334,
+          "gpt6_astra_medium": 3.4371,
+          "claude_opus_5_5_high": 10.7389,
+          "claude_sonnet_5_5_high": 7.0649
+        }
+      },
+      "cell": {
+        "opus_invalid_breakdown": {
+          "aware_ep_with_invalid": 0,
+          "blind_ep_with_invalid": 6,
+          "blind_invalid_calls": 11,
+          "blind_total_calls": 40,
+          "both_valid_targets": 14
+        },
+        "median_call_s_by_model": {
+          "gpt61_sol_high": 6.3783,
+          "gpt6_astra_medium": 3.9441,
+          "claude_opus_5_5_high": 11.3501,
+          "claude_sonnet_5_5_high": 7.1146
+        }
+      },
+      "linkage": {
+        "opus_invalid_breakdown": {
+          "aware_ep_with_invalid": 0,
+          "blind_ep_with_invalid": 9,
+          "blind_invalid_calls": 18,
+          "blind_total_calls": 40,
+          "both_valid_targets": 11
+        },
+        "median_call_s_by_model": {
+          "gpt61_sol_high": 12.3995,
+          "gpt6_astra_medium": 3.6275,
+          "claude_opus_5_5_high": 11.8031,
+          "claude_sonnet_5_5_high": 6.8268
+        }
+      }
+    },
+    "valid_json_sensitivity": {
+      "claude_opus_5_5_high": {
+        "canonical_aware_episodes_with_invalid_reply": 0,
+        "canonical_blind_episodes_with_invalid_reply": 18,
+        "canonical_both_valid_targets": 42,
+        "by_task": {
+          "airfoil": {
+            "aware_ep_with_invalid": 0,
+            "blind_ep_with_invalid": 3,
+            "blind_invalid_calls": 4,
+            "blind_total_calls": 39,
+            "both_valid_targets": 17
+          },
+          "cell": {
+            "aware_ep_with_invalid": 0,
+            "blind_ep_with_invalid": 6,
+            "blind_invalid_calls": 11,
+            "blind_total_calls": 40,
+            "both_valid_targets": 14
+          },
+          "linkage": {
+            "aware_ep_with_invalid": 0,
+            "blind_ep_with_invalid": 9,
+            "blind_invalid_calls": 18,
+            "blind_total_calls": 40,
+            "both_valid_targets": 11
+          }
+        },
+        "regimes": {
+          "strict": {
+            "full_60_vs_masked": {
+              "n": 60,
+              "aware_pass": 16,
+              "comp_pass": 3,
+              "both_pass": 1,
+              "wins": 15,
+              "losses": 2,
+              "both_fail": 42,
+              "gain_pp": 21.67,
+              "kl_ci_low_pp": -6.77,
+              "kl_ci_high_pp": 45.61,
+              "nw95_ci_low_pp": 8.76,
+              "nw95_ci_high_pp": 34.44,
+              "nw95_bonf3_ci_low_pp": 5.66,
+              "nw95_bonf3_ci_high_pp": 37.34,
+              "mcnemar_p": 0.002349853515625,
+              "mcnemar_p_str": "0.00234985"
+            },
+            "both_valid_json_subset_vs_masked": {
+              "n": 42,
+              "aware_pass": 14,
+              "comp_pass": 3,
+              "both_pass": 1,
+              "wins": 13,
+              "losses": 2,
+              "both_fail": 26,
+              "gain_pp": 26.19,
+              "kl_ci_low_pp": -11.55,
+              "kl_ci_high_pp": 56.16,
+              "nw95_ci_low_pp": 9.08,
+              "nw95_ci_high_pp": 42.01,
+              "nw95_bonf3_ci_low_pp": 5.03,
+              "nw95_bonf3_ci_high_pp": 45.36,
+              "mcnemar_p": 0.00738525390625,
+              "mcnemar_p_str": "0.00738525"
+            },
+            "blind_invalid_subset_vs_masked": {
+              "n": 18,
+              "aware_pass": 2,
+              "comp_pass": 0,
+              "both_pass": 0,
+              "wins": 2,
+              "losses": 0,
+              "both_fail": 16,
+              "gain_pp": 11.11,
+              "kl_ci_low_pp": -25.96,
+              "kl_ci_high_pp": 47.35,
+              "nw95_ci_low_pp": -8.21,
+              "nw95_ci_high_pp": 32.8,
+              "nw95_bonf3_ci_low_pp": -14.55,
+              "nw95_bonf3_ci_high_pp": 38.58,
+              "mcnemar_p": 0.5,
+              "mcnemar_p_str": "0.5"
+            },
+            "both_valid_json_subset_vs_numerical": {
+              "n": 42,
+              "aware_pass": 14,
+              "comp_pass": 27,
+              "both_pass": 14,
+              "wins": 0,
+              "losses": 13,
+              "both_fail": 15,
+              "gain_pp": -30.95,
+              "kl_ci_low_pp": -56.28,
+              "kl_ci_high_pp": 0.49,
+              "nw95_ci_low_pp": -43.8,
+              "nw95_ci_high_pp": -15.45,
+              "nw95_bonf3_ci_low_pp": -46.05,
+              "nw95_bonf3_ci_high_pp": -12.05,
+              "mcnemar_p": 0.000244140625,
+              "mcnemar_p_str": "0.000244141"
+            }
+          },
+          "decoupled": {
+            "full_60_vs_masked": {
+              "n": 60,
+              "aware_pass": 32,
+              "comp_pass": 24,
+              "both_pass": 23,
+              "wins": 9,
+              "losses": 1,
+              "both_fail": 27,
+              "gain_pp": 13.33,
+              "kl_ci_low_pp": -9.39,
+              "kl_ci_high_pp": 33.88,
+              "nw95_ci_low_pp": 3.02,
+              "nw95_ci_high_pp": 23.0,
+              "nw95_bonf3_ci_low_pp": 0.83,
+              "nw95_bonf3_ci_high_pp": 24.9,
+              "mcnemar_p": 0.021484375,
+              "mcnemar_p_str": "0.0214844"
+            },
+            "both_valid_json_subset_vs_masked": {
+              "n": 42,
+              "aware_pass": 27,
+              "comp_pass": 23,
+              "both_pass": 22,
+              "wins": 5,
+              "losses": 1,
+              "both_fail": 14,
+              "gain_pp": 9.52,
+              "kl_ci_low_pp": -17.01,
+              "kl_ci_high_pp": 34.1,
+              "nw95_ci_low_pp": -2.35,
+              "nw95_ci_high_pp": 20.87,
+              "nw95_bonf3_ci_low_pp": -4.81,
+              "nw95_bonf3_ci_high_pp": 23.1,
+              "mcnemar_p": 0.21875,
+              "mcnemar_p_str": "0.21875"
+            },
+            "blind_invalid_subset_vs_masked": {
+              "n": 18,
+              "aware_pass": 5,
+              "comp_pass": 1,
+              "both_pass": 1,
+              "wins": 4,
+              "losses": 0,
+              "both_fail": 13,
+              "gain_pp": 22.22,
+              "kl_ci_low_pp": -23.68,
+              "kl_ci_high_pp": 60.5,
+              "nw95_ci_low_pp": -1.59,
+              "nw95_ci_high_pp": 45.22,
+              "nw95_bonf3_ci_low_pp": -7.45,
+              "nw95_bonf3_ci_high_pp": 50.08,
+              "mcnemar_p": 0.125,
+              "mcnemar_p_str": "0.125"
+            },
+            "both_valid_json_subset_vs_numerical": {
+              "n": 42,
+              "aware_pass": 27,
+              "comp_pass": 27,
+              "both_pass": 26,
+              "wins": 1,
+              "losses": 1,
+              "both_fail": 14,
+              "gain_pp": 0.0,
+              "kl_ci_low_pp": -18.79,
+              "kl_ci_high_pp": 18.79,
+              "nw95_ci_low_pp": -8.1,
+              "nw95_ci_high_pp": 8.1,
+              "nw95_bonf3_ci_low_pp": -9.88,
+              "nw95_bonf3_ci_high_pp": 9.88,
+              "mcnemar_p": 1.0,
+              "mcnemar_p_str": "1"
+            }
+          }
+        }
+      },
+      "gpt61_sol_high_strict": {
+        "canonical_aware_episodes_with_invalid_reply": 1,
+        "canonical_blind_episodes_with_invalid_reply": 1,
+        "affected_targets": {
+          "aware": [
+            "target-042"
+          ],
+          "blind": [
+            "target-037"
+          ]
+        },
+        "canonical_both_valid_targets": 58,
+        "full_60_vs_masked": {
+          "n": 60,
+          "aware_pass": 18,
+          "comp_pass": 5,
+          "both_pass": 3,
+          "wins": 15,
+          "losses": 2,
+          "both_fail": 40,
+          "gain_pp": 21.67,
+          "kl_ci_low_pp": -6.77,
+          "kl_ci_high_pp": 45.61,
+          "nw95_ci_low_pp": 8.59,
+          "nw95_ci_high_pp": 34.44,
+          "nw95_bonf3_ci_low_pp": 5.54,
+          "nw95_bonf3_ci_high_pp": 37.27,
+          "mcnemar_p": 0.002349853515625,
+          "mcnemar_p_str": "0.00234985"
+        },
+        "both_valid_json_subset_vs_masked": {
+          "n": 58,
+          "aware_pass": 18,
+          "comp_pass": 5,
+          "both_pass": 3,
+          "wins": 15,
+          "losses": 2,
+          "both_fail": 38,
+          "gain_pp": 22.41,
+          "kl_ci_low_pp": -6.92,
+          "kl_ci_high_pp": 46.93,
+          "nw95_ci_low_pp": 8.9,
+          "nw95_ci_high_pp": 35.5,
+          "nw95_bonf3_ci_low_pp": 5.75,
+          "nw95_bonf3_ci_high_pp": 38.36,
+          "mcnemar_p": 0.002349853515625,
+          "mcnemar_p_str": "0.00234985"
+        },
+        "both_valid_json_subset_vs_numerical": {
+          "n": 58,
+          "aware_pass": 18,
+          "comp_pass": 30,
+          "both_pass": 17,
+          "wins": 1,
+          "losses": 13,
+          "both_fail": 27,
+          "gain_pp": -20.69,
+          "kl_ci_low_pp": -43.15,
+          "kl_ci_high_pp": 5.73,
+          "nw95_ci_low_pp": -31.78,
+          "nw95_ci_high_pp": -8.49,
+          "nw95_bonf3_ci_low_pp": -33.93,
+          "nw95_bonf3_ci_high_pp": -5.84,
+          "mcnemar_p": 0.0018310546875,
+          "mcnemar_p_str": "0.00183105"
+        }
+      }
+    },
+    "prefix_replay_parity": {
+      "algorithmic_replay_parity_on_v3_sol61_ledger": {
+        "episodes_checked": 168,
+        "checkpoint_handoffs_checked": 336,
+        "exact_status_matches": 336,
+        "exact_verified_pass_matches": 336,
+        "exact_stop_cause_matches": 336,
+        "status_parity_pct": 100.0,
+        "pass_parity_pct": 100.0,
+        "mismatches": []
+      },
+      "live_vs_fresh_reconstructed_parity_71_cutoff_episodes": {
+        "episodes_compared": 71,
+        "live_strict_verified_pass_by_arm": {
+          "aware": 11,
+          "blind": 3
+        },
+        "reconstructed_strict_verified_pass_by_arm": {
+          "aware": 9,
+          "blind": 1
+        },
+        "pass_agreement_count": 65,
+        "pass_agreement_pct": 91.55,
+        "exact_status_agreement_count": 34,
+        "pass_differences": [
+          {
+            "target_id": "target-003",
+            "task": "airfoil",
+            "arm": "blind",
+            "live_status": "verified_pass",
+            "live_deploy_s": 8.64,
+            "replay_strict_status": "over_cap_handoff",
+            "replay_strict_deploy_s": 15.88,
+            "replay_d1_s": 5.93
+          },
+          {
+            "target_id": "target-007",
+            "task": "airfoil",
+            "arm": "blind",
+            "live_status": "verified_pass",
+            "live_deploy_s": 7.58,
+            "replay_strict_status": "over_cap_handoff",
+            "replay_strict_deploy_s": 13.91,
+            "replay_d1_s": 5.34
+          },
+          {
+            "target_id": "target-010",
+            "task": "airfoil",
+            "arm": "aware",
+            "live_status": "verified_pass",
+            "live_deploy_s": 8.11,
+            "replay_strict_status": "no_nomination",
+            "replay_strict_deploy_s": 19.39,
+            "replay_d1_s": 19.38
+          },
+          {
+            "target_id": "target-019",
+            "task": "airfoil",
+            "arm": "aware",
+            "live_status": "verified_pass",
+            "live_deploy_s": 7.4,
+            "replay_strict_status": "over_cap_handoff",
+            "replay_strict_deploy_s": 11.33,
+            "replay_d1_s": 5.43
+          },
+          {
+            "target_id": "target-024",
+            "task": "cell",
+            "arm": "aware",
+            "live_status": "verified_pass",
+            "live_deploy_s": 8.83,
+            "replay_strict_status": "no_nomination",
+            "replay_strict_deploy_s": 17.34,
+            "replay_d1_s": 17.07
+          },
+          {
+            "target_id": "target-041",
+            "task": "linkage",
+            "arm": "aware",
+            "live_status": "no_nomination",
+            "live_deploy_s": 35.31,
+            "replay_strict_status": "verified_pass",
+            "replay_strict_deploy_s": 7.58,
+            "replay_d1_s": 7.58
+          }
+        ],
+        "implied_full60_aware_pass_if_reconstructed": 16,
+        "implied_full60_blind_pass_if_reconstructed": 3
+      },
+      "extension_models_rescorer_1x_self_parity": {
+        "gpt6_astra_medium": {
+          "exact_matches": 240,
+          "total": 240
+        },
+        "claude_opus_5_5_high": {
+          "exact_matches": 240,
+          "total": 240
+        },
+        "claude_sonnet_5_5_high": {
+          "exact_matches": 240,
+          "total": 240
+        }
+      }
+    },
+    "files": {
+      "failure_audit": "results/b5_failure_audit.csv",
+      "valid_json_sensitivity": "results/b5_valid_json_sensitivity.json",
+      "prefix_replay_parity": "results/b5_prefix_replay_parity.json",
+      "latency_effort_audit": "results/b5_latency_effort_audit.json"
+    },
+    "notes": "All 43/311 (13.83%) invalid replies for Claude Opus 5.5 occurred exclusively in the diagnostic-masked arm (0/145 aware vs 43/166 masked; canonical: 0/108 aware vs 33/119 masked affecting 18/60 masked targets, concentrated in linkage [18 calls] and cell [11 calls]); zero timeouts or route failures occurred. Restricting Claude Opus 5.5 to the 42/60 canonical targets where both arms produced valid JSON on every decision reduces the decoupled aware-vs-masked gain from +13.3 pp (p=0.0215) to +9.5 pp (5W/1L, p=0.2188), while the strict-cap valid-JSON gain remains +26.2 pp (13W/2L, p=0.0074). Algorithmic prefix-replay parity on GPT-6.1-Sol's original 168-episode (336-handoff) ledger is 100.0% exact status match (100.0% verified-pass match, 336/336 exact stop-cause match); on the 71 freshly re-executed cutoff episodes, live-vs-reconstructed strict verified-pass agreement is 91.55% (65/71). GPT-6-Astra ran at medium reasoning effort (median 3.6298 s) while GPT-6.1-Sol, Claude Opus 5.5, and Claude Sonnet 5.5 ran at high effort (medians 7.1122, 11.2869, 6.9994 s), so comparisons reflect tested model-effort configurations rather than isolated model or effort effects."
+  }
+}

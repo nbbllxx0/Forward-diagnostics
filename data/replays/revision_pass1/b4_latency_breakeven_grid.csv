@@ -1,0 +1,129 @@
+model_key,label,reserve_mode,policy_latency_s,aware_pass,aware_pct,blind_pass,aware_airfoil,aware_cell,aware_linkage
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,0.5,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,0.5,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,1.0,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,1.0,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,2.0,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,2.0,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,3.0,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,3.0,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,3.579,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,3.579,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,4.0,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,4.0,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,5.0,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,5.0,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,5.3,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,5.3,37,61.7,18,20,2,15
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,5.5,11,18.3,2,9,2,0
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,5.5,28,46.7,18,19,2,7
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,6.0,9,15.0,2,9,0,0
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,6.0,28,46.7,18,19,2,7
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,7.0,9,15.0,0,9,0,0
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,7.0,28,46.7,18,19,2,7
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,8.0,26,43.3,16,19,0,7
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,8.0,28,46.7,18,19,2,7
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,10.0,28,46.7,18,19,2,7
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,10.0,28,46.7,18,19,2,7
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,11.0,2,3.3,2,0,2,0
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,11.0,2,3.3,2,0,2,0
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,12.0,0,0.0,2,0,0,0
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,12.0,0,0.0,2,0,0,0
+gpt61_sol_high,GPT-6.1-Sol (high),fixed_3p579s_reserve,15.0,0,0.0,0,0,0,0
+gpt61_sol_high,GPT-6.1-Sol (high),matched_latency_reserve,15.0,0,0.0,0,0,0,0
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,0.5,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,0.5,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,1.0,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,1.0,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,2.0,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,2.0,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,3.0,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,3.0,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,3.579,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,3.579,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,4.0,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,4.0,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,5.0,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,5.0,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,5.3,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,5.3,38,63.3,19,19,2,17
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,5.5,11,18.3,2,9,2,0
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,5.5,30,50.0,18,19,2,9
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,6.0,9,15.0,2,9,0,0
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,6.0,30,50.0,18,19,2,9
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,7.0,9,15.0,0,9,0,0
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,7.0,30,50.0,18,19,2,9
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,8.0,28,46.7,16,19,0,9
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,8.0,30,50.0,18,19,2,9
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,10.0,30,50.0,18,19,2,9
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,10.0,30,50.0,18,19,2,9
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,11.0,2,3.3,2,0,2,0
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,11.0,2,3.3,2,0,2,0
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,12.0,0,0.0,2,0,0,0
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,12.0,0,0.0,2,0,0,0
+gpt6_astra_medium,GPT-6-Astra (medium),fixed_3p579s_reserve,15.0,0,0.0,0,0,0,0
+gpt6_astra_medium,GPT-6-Astra (medium),matched_latency_reserve,15.0,0,0.0,0,0,0,0
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,0.5,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,0.5,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,1.0,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,1.0,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,2.0,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,2.0,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,3.0,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,3.0,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,3.579,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,3.579,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,4.0,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,4.0,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,5.0,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,5.0,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,5.3,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,5.3,32,53.3,24,19,3,10
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,5.5,14,23.3,3,11,3,0
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,5.5,22,36.7,19,18,3,1
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,6.0,11,18.3,1,11,0,0
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,6.0,21,35.0,19,18,2,1
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,7.0,11,18.3,1,11,0,0
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,7.0,21,35.0,19,18,2,1
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,8.0,19,31.7,17,18,0,1
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,8.0,21,35.0,19,18,2,1
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,10.0,21,35.0,19,18,2,1
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,10.0,21,35.0,19,18,2,1
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,11.0,2,3.3,2,0,2,0
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,11.0,2,3.3,2,0,2,0
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,12.0,0,0.0,0,0,0,0
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,12.0,0,0.0,0,0,0,0
+claude_opus_5_5_high,Claude Opus 5.5 (high),fixed_3p579s_reserve,15.0,0,0.0,0,0,0,0
+claude_opus_5_5_high,Claude Opus 5.5 (high),matched_latency_reserve,15.0,0,0.0,0,0,0,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,0.5,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,0.5,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,1.0,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,1.0,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,2.0,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,2.0,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,3.0,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,3.0,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,3.579,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,3.579,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,4.0,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,4.0,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,5.0,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,5.0,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,5.3,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,5.3,31,51.7,4,19,2,10
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,5.5,18,30.0,0,16,2,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,5.5,21,35.0,2,19,2,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,6.0,16,26.7,0,16,0,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,6.0,21,35.0,2,19,2,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,7.0,16,26.7,0,16,0,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,7.0,21,35.0,2,19,2,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,8.0,19,31.7,2,19,0,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,8.0,21,35.0,2,19,2,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,10.0,21,35.0,2,19,2,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,10.0,21,35.0,2,19,2,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,11.0,2,3.3,0,0,2,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,11.0,2,3.3,0,0,2,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,12.0,0,0.0,0,0,0,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,12.0,0,0.0,0,0,0,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),fixed_3p579s_reserve,15.0,0,0.0,0,0,0,0
+claude_sonnet_5_5_high,Claude Sonnet 5.5 (high),matched_latency_reserve,15.0,0,0.0,0,0,0,0

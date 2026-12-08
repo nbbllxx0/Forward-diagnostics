@@ -1,0 +1,3 @@
+# Data and code availability
+
+The held-out release includes accepted and rejected witness draws, derived streams, the evaluator salt, design briefs, starting candidates, decisions, independent checks, cost events and scoring outputs. Raw tool-free subscription events and their issued packets are under `private/requests`. The pilot inputs, controller, geometry rules and physical solvers are provided in the baseline repository. The registered analysis can be reproduced from recorded events without inference. Fresh model calls require the authorized subscription host and an available pinned model.
